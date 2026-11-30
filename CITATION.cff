@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Cite this versioned 28-population dataset and analysis code; this is not a manuscript preprint."
 type: dataset
 title: "Public reconstructibility of suicide-related outcomes in 28 liraglutide, semaglutide and tirzepatide trial populations: data and code"
-version: 2.0.0
-date-released: 2026-11-11
+version: 2.1.0
+date-released: 2026-11-30
 authors:
   - family-names: "Motta Cabello dos Santos"
     given-names: "Vitor"
@@ -12,6 +12,6 @@ authors:
     given-names: "Guilherme"
     orcid: "https://orcid.org/0009-0007-5415-0572"
 repository-code: "https://github.com/vmcabello/incretin-suicide-reporting-audit"
-url: "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.0.0"
+url: "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.1.0"
 license: "CC-BY-4.0"
 abstract: "Bounded retrospective documentary audit of 28 randomized populations from 27 trial registry identifiers. Four population/window references and ascertainment modalities are analyzed separately. Direct and derived proofs remain distinct and unknowns remain in denominators. The current data and code are separate from the historical 182/159-unit corpus and do not estimate clinical suicide risk or treatment effects."

@@ -1,38 +1,34 @@
 # Public reconstruction of suicide-related trial outcomes
 
-Current data/code support: **v2.0.0**, 11 November 2026 — **28 randomized populations, 27 trial registry identifiers**. The current module is [core28](core28/README_PUBLIC_RELEASE.txt).
+**Current release v2.1.0.** Code and data from the 26 November 2026 ESM 2 for **28 randomized populations in 27 trial registrations**, including the consensus for all **784 applicable positions**.
 
-- [Download the current Online Resource 2 ZIP](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/download/v2.0.0/ESM_2.zip)
-- [Versioned release](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.0.0)
-- [Frozen roster](core28/dados/NUCLEO_CONGELADO_28.json), [coded judgments](core28/dados/JULGAMENTOS_CONGELADOS.json), [source catalogue](core28/evidencias/CATALOGO_FONTES_VERIFICADAS.json) and [complete results](core28/RESULTADOS_COMPLETOS.json)
-- [Current-versus-historical status](CURRENT_STATUS_INDEX.json) and [public projection record](core28/PUBLIC_RELEASE.json)
+- [Download ESM 2](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/download/v2.1.0/ESM_2.zip) or open the [versioned release](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.1.0).
+- [Consensus and pre-consensus ratings](consensus784/data/author_consensus.json), [position-level decisions](consensus784/results/current_position_ledger.json), [source catalog](consensus784/evidence/review_source_catalog.json), and [results with sensitivity analyses](consensus784/results/current_documentary_results.json).
+- [Pre-consensus agreement](consensus784/results/pre_consensus_agreement.json), [changes from the preceding analysis](consensus784/results/consensus_impact.json), and [reviewer clarification](consensus784/data/r1_provenance_correction.json).
+- [Status index](CURRENT_STATUS_INDEX.json) and [release metadata and archive hash](RELEASE_METADATA.json).
 
 ## Reproduce
 
-Python 3.10 or newer; standard library only:
+Use Python 3.10 or newer with the standard library.
 
 ```console
-python core28/reproduce.py --check
+python consensus784/reproduce.py --check
 ```
 
-The current check verifies the public file manifest, reproduces the frozen CORE28 results byte for byte, and runs 28 synthetic tests. To check current and historical versions together:
+This verifies the ESM 2 manifest, reproduces five result files byte for byte, independently checks 516 aggregate rows, and runs 28 synthetic tests. It also reproduces the archived 227-position and R2 analyses. From the extracted release ZIP, run `python reproduce.py --check`. From the repository root, the same command checks the current package and the previous public analyses.
 
-```console
-python reproduce.py --check
-```
+## Scope
 
-## Scope and interpretation
+The audit records 16 directly complete positions, 224 complete with derivation, 129 incomplete within the bounded source scope, and 415 unknown. An additional 224 positions are structurally inapplicable. The pre-consensus assessments agreed on 720 of 784 classifications (nominal κ = 0.865). Both reviewers reported no prior exposure to proposed classifications for this round. The timing of the first reviewer's assessment relative to seeing the second reviewer's assessment remains unconfirmed.
 
-Four population/window references and three ascertainment modalities are kept separate. Mortality derivation is applicable only to death, leaving 784 applicable positions. Unknowns remain in denominators; direct reports and derived proofs remain distinct. Modality-specific tables are primary; any-modality unions are secondary. The historical-treated secondary unions are ideation 3 complete/25 unknown, attempt 5/23 and death 20/8. Nineteen of those 20 death confirmations require derivation; one has direct support. All applicable identification intervals have a conditional upper endpoint of 100%.
+Modality-specific results are primary. Secondary summaries count each population once across applicable modalities. For historically treated participants, these summaries identify 10 of 28 populations with reconstructible ideation results, 12 with reconstructible attempt results, and 22 with reconstructible death results. All 22 death reconstructions in this summary require derivation. The unit of analysis is documentary reconstructibility within the enumerated populations.
 
-These are documentary reconstruction results, not patients with events, clinical suicide risks or treatment effects. The core was enumerated retrospectively and is not an exhaustive trial census. No new source classifications or statistical analyses were added for this release.
+## Earlier versions
 
-## Historical releases
+- [v2.1.0](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.1.0) contains the full consensus from ESM 2.
+- [v2.0.0](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.0.0) preserves the original public 28-population analysis in `core28/`.
+- [v1.6.1](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v1.6.1) preserves results for the earlier 182/159-unit historical corpus.
 
-The earlier [v1.6.1 release](https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v1.6.1) concerns a different 182/159-unit historical corpus. Its inputs, decisions, result files and tags remain unchanged. The dated root README, status, citation and release metadata are preserved in [history/v1.6.1](history/v1.6.1/). Existing directories such as `current_input`, `current_analysis` and `negative117` remain historical; they do not define the current 28-population dataset. `reproduce_v1_6_1.py` retains the previous root replay and is also run by the combined check.
+## Licenses
 
-## Availability and rights
-
-This release distributes author-owned data and code, not a manuscript preprint. The editorial source file containing full manuscript prose is excluded from the public projection; all frozen scientific data, locators and numerical results are unchanged. The projection, original archive hash and retained source manifest are recorded in [core28/PUBLIC_RELEASE.json](core28/PUBLIC_RELEASE.json).
-
-Author-owned software uses MIT; original documentary classifications and documentation use CC BY 4.0. Third-party rights remain with their owners. Original publisher full texts, raw personal reviewer returns and licensed native bibliographic exports are excluded. No archival DOI has been assigned. This release does not perform a journal submission.
+Author-owned software uses the MIT license. Author-owned classifications and documentation use CC BY 4.0. Third-party rights remain with their owners. This is a data and code release.

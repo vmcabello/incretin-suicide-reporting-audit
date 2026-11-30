@@ -1,0 +1,22 @@
+{
+  "source": "history/consensus227_edition.zip → history/r2_review_edition.zip → evidence/judgment_evidence.json",
+  "PMDA_K104": {
+    "agency": "Pharmaceuticals and Medical Devices Agency",
+    "document_label": "K104",
+    "locator": "PDF page 87, printed page 320, Table 7",
+    "source_id": "SRC-c13a9abba373faf6a1ab50e0",
+    "archived_source_records": [
+      {
+        "evidence_id": "STEP-CLOSE-EV-0118",
+        "source_id": "SRC-c13a9abba373faf6a1ab50e0",
+        "sha256": "c13a9abba373faf6a1ab50e0b97fadfd66a71d3cb2931879545c989c9b11d59f",
+        "path": "[local source archive]\\work\\fechamento_2026-09-24\\step\\K104.pdf",
+        "page_or_section": "PDF75 identity; PDF87/printed320, STEP3 Table7; original file, not only excerpt",
+        "source_role": "current_primary_content_witness",
+        "exact_text_short": "Fatal events (IT) 0 0 ————————————————————————————————————————————————————————————————————————————————————————————————— Severity Severe (OT) 62 (15.2) 120 22.8 12 ( 5.9) 13 5.0 Moderate (OT) 281 (69.0) 1326 252.0 132",
+        "public_url": "https://www.pmda.go.jp/drugs/2023/P20230303002/620023000_30500AMX00105_K104_1.pdf",
+        "quote_whitespace_normalized": true
+      }
+    ]
+  }
+}

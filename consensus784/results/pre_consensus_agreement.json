@@ -1,0 +1,556 @@
+{
+  "scope": "Descriptive agreement between the two reviewers’ recorded assessments before joint consensus. R1 confirmed authorship and corrected the original AI-assisted-draft label. R1 reported no prior exposure to proposed classifications in this review. The order of R1’s completion relative to viewing the peer assessment remains unconfirmed. R2 affirmed separate completion and reported no prior exposure.",
+  "rater_metadata": {
+    "R1": {
+      "archival_file_metadata": {
+        "status": "draft",
+        "reviewed_without_other_rater": false,
+        "previous_exposure": "uncertain",
+        "original_sha256": "4b33a7a6bcc7e67892618898ef91607f7b9a9e46401ee791b65633ddb6fa3986"
+      },
+      "current_procedure": {
+        "assessment_authorship": "first_reviewer_confirmed",
+        "draft_label_and_ai_attribution": "erroneous_according_to_first_reviewer",
+        "separate_assessment_before_viewing_peer_ratings": "not_confirmed",
+        "previous_exposure_to_proposed_classifications": "no_as_declared"
+      }
+    },
+    "R2": {
+      "archival_file_metadata": {
+        "status": "final",
+        "reviewed_without_other_rater": true,
+        "previous_exposure": "no",
+        "original_sha256": "5a38d1b39764857b1a7f9b3ad7d36752c6d9e4055e964b62749661ec9324def3"
+      },
+      "current_procedure": {
+        "assessment_authorship": "second_reviewer_recorded",
+        "separate_assessment_before_viewing_peer_ratings": "affirmed_by_reviewer",
+        "previous_exposure_to_proposed_classifications": "no_as_declared"
+      }
+    }
+  },
+  "original_comparison": {
+    "match": 708,
+    "both_complete": 198,
+    "counts_differ_among_both_complete": 0,
+    "classification": 64,
+    "reasons": 12
+  },
+  "overall": {
+    "N": 784,
+    "same_classification": 720,
+    "observed_agreement": 0.9183673469387755,
+    "chance_agreement": 0.3952357090795502,
+    "cohen_kappa_nominal": 0.8650174054804397,
+    "matrix_R1_rows_R2_columns": {
+      "complete_direct": {
+        "complete_direct": 14,
+        "complete_derived": 4,
+        "bounded_not_complete": 0,
+        "unknown": 4
+      },
+      "complete_derived": {
+        "complete_direct": 4,
+        "complete_derived": 176,
+        "bounded_not_complete": 0,
+        "unknown": 8
+      },
+      "bounded_not_complete": {
+        "complete_direct": 0,
+        "complete_derived": 0,
+        "bounded_not_complete": 129,
+        "unknown": 0
+      },
+      "unknown": {
+        "complete_direct": 0,
+        "complete_derived": 44,
+        "bounded_not_complete": 0,
+        "unknown": 401
+      }
+    },
+    "marginals_R1": {
+      "complete_direct": 22,
+      "complete_derived": 188,
+      "bounded_not_complete": 129,
+      "unknown": 445
+    },
+    "marginals_R2": {
+      "complete_direct": 18,
+      "complete_derived": 224,
+      "bounded_not_complete": 129,
+      "unknown": 413
+    }
+  },
+  "strata": [
+    {
+      "dimension": "component",
+      "value": "suicidal_ideation",
+      "N": 224,
+      "same_classification": 208,
+      "observed_agreement": 0.9285714285714286,
+      "chance_agreement": 0.4549984056122449,
+      "cohen_kappa_nominal": 0.8689387844657355,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 10,
+          "complete_derived": 2,
+          "bounded_not_complete": 0,
+          "unknown": 2
+        },
+        "complete_derived": {
+          "complete_direct": 0,
+          "complete_derived": 20,
+          "bounded_not_complete": 0,
+          "unknown": 1
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 43,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 11,
+          "bounded_not_complete": 0,
+          "unknown": 135
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 14,
+        "complete_derived": 21,
+        "bounded_not_complete": 43,
+        "unknown": 146
+      },
+      "marginals_R2": {
+        "complete_direct": 10,
+        "complete_derived": 33,
+        "bounded_not_complete": 43,
+        "unknown": 138
+      }
+    },
+    {
+      "dimension": "component",
+      "value": "suicide_attempt",
+      "N": 224,
+      "same_classification": 202,
+      "observed_agreement": 0.9017857142857143,
+      "chance_agreement": 0.4258609693877551,
+      "cohen_kappa_nominal": 0.8289364065537351,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 4,
+          "complete_derived": 2,
+          "bounded_not_complete": 0,
+          "unknown": 2
+        },
+        "complete_derived": {
+          "complete_direct": 2,
+          "complete_derived": 30,
+          "bounded_not_complete": 0,
+          "unknown": 1
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 43,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 15,
+          "bounded_not_complete": 0,
+          "unknown": 125
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 8,
+        "complete_derived": 33,
+        "bounded_not_complete": 43,
+        "unknown": 140
+      },
+      "marginals_R2": {
+        "complete_direct": 6,
+        "complete_derived": 47,
+        "bounded_not_complete": 43,
+        "unknown": 128
+      }
+    },
+    {
+      "dimension": "component",
+      "value": "suicide_death",
+      "N": 336,
+      "same_classification": 310,
+      "observed_agreement": 0.9226190476190477,
+      "chance_agreement": 0.39432752267573695,
+      "cohen_kappa_nominal": 0.8722396092310393,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "complete_derived": {
+          "complete_direct": 2,
+          "complete_derived": 126,
+          "bounded_not_complete": 0,
+          "unknown": 6
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 43,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 18,
+          "bounded_not_complete": 0,
+          "unknown": 141
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 0,
+        "complete_derived": 134,
+        "bounded_not_complete": 43,
+        "unknown": 159
+      },
+      "marginals_R2": {
+        "complete_direct": 2,
+        "complete_derived": 144,
+        "bounded_not_complete": 43,
+        "unknown": 147
+      }
+    },
+    {
+      "dimension": "modality",
+      "value": "adverse_event_reports",
+      "N": 336,
+      "same_classification": 275,
+      "observed_agreement": 0.8184523809523809,
+      "chance_agreement": 0.4612740929705215,
+      "cohen_kappa_nominal": 0.6630055902663596,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 12,
+          "complete_derived": 4,
+          "bounded_not_complete": 0,
+          "unknown": 4
+        },
+        "complete_derived": {
+          "complete_direct": 4,
+          "complete_derived": 101,
+          "bounded_not_complete": 0,
+          "unknown": 7
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 42,
+          "bounded_not_complete": 0,
+          "unknown": 162
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 20,
+        "complete_derived": 112,
+        "bounded_not_complete": 0,
+        "unknown": 204
+      },
+      "marginals_R2": {
+        "complete_direct": 16,
+        "complete_derived": 147,
+        "bounded_not_complete": 0,
+        "unknown": 173
+      }
+    },
+    {
+      "dimension": "modality",
+      "value": "all_cause_mortality_derivation",
+      "N": 112,
+      "same_classification": 111,
+      "observed_agreement": 0.9910714285714286,
+      "chance_agreement": 0.5605867346938775,
+      "cohen_kappa_nominal": 0.9796806966618288,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "complete_derived": {
+          "complete_direct": 0,
+          "complete_derived": 75,
+          "bounded_not_complete": 0,
+          "unknown": 1
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 36
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 0,
+        "complete_derived": 76,
+        "bounded_not_complete": 0,
+        "unknown": 36
+      },
+      "marginals_R2": {
+        "complete_direct": 0,
+        "complete_derived": 75,
+        "bounded_not_complete": 0,
+        "unknown": 37
+      }
+    },
+    {
+      "dimension": "modality",
+      "value": "suicidality_specific_structured_assessment",
+      "N": 336,
+      "same_classification": 334,
+      "observed_agreement": 0.9940476190476191,
+      "chance_agreement": 0.5160501700680272,
+      "cohen_kappa_nominal": 0.98770041730727,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 2,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "complete_derived": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 129,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 2,
+          "bounded_not_complete": 0,
+          "unknown": 203
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 2,
+        "complete_derived": 0,
+        "bounded_not_complete": 129,
+        "unknown": 205
+      },
+      "marginals_R2": {
+        "complete_direct": 2,
+        "complete_derived": 2,
+        "bounded_not_complete": 129,
+        "unknown": 203
+      }
+    },
+    {
+      "dimension": "reference",
+      "value": "REF_HISTORICAL_TREATED",
+      "N": 196,
+      "same_classification": 177,
+      "observed_agreement": 0.9030612244897959,
+      "chance_agreement": 0.3959548104956268,
+      "cohen_kappa_nominal": 0.8395173453996981,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 2,
+          "complete_derived": 2,
+          "bounded_not_complete": 0,
+          "unknown": 2
+        },
+        "complete_derived": {
+          "complete_direct": 2,
+          "complete_derived": 42,
+          "bounded_not_complete": 0,
+          "unknown": 4
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 33,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 9,
+          "bounded_not_complete": 0,
+          "unknown": 100
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 6,
+        "complete_derived": 48,
+        "bounded_not_complete": 33,
+        "unknown": 109
+      },
+      "marginals_R2": {
+        "complete_direct": 4,
+        "complete_derived": 53,
+        "bounded_not_complete": 33,
+        "unknown": 106
+      }
+    },
+    {
+      "dimension": "reference",
+      "value": "REF_ITT",
+      "N": 196,
+      "same_classification": 183,
+      "observed_agreement": 0.9336734693877551,
+      "chance_agreement": 0.46642024156601414,
+      "cohen_kappa_nominal": 0.8756951897746121,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 0,
+          "complete_derived": 2,
+          "bounded_not_complete": 0,
+          "unknown": 2
+        },
+        "complete_derived": {
+          "complete_direct": 0,
+          "complete_derived": 34,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 30,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 9,
+          "bounded_not_complete": 0,
+          "unknown": 119
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 4,
+        "complete_derived": 34,
+        "bounded_not_complete": 30,
+        "unknown": 128
+      },
+      "marginals_R2": {
+        "complete_direct": 0,
+        "complete_derived": 45,
+        "bounded_not_complete": 30,
+        "unknown": 121
+      }
+    },
+    {
+      "dimension": "reference",
+      "value": "REF_ON_TREATMENT",
+      "N": 196,
+      "same_classification": 183,
+      "observed_agreement": 0.9336734693877551,
+      "chance_agreement": 0.3761453561016243,
+      "cohen_kappa_nominal": 0.8936827171826754,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 3,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "complete_derived": {
+          "complete_direct": 0,
+          "complete_derived": 56,
+          "bounded_not_complete": 0,
+          "unknown": 1
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 33,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 12,
+          "bounded_not_complete": 0,
+          "unknown": 91
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 3,
+        "complete_derived": 57,
+        "bounded_not_complete": 33,
+        "unknown": 103
+      },
+      "marginals_R2": {
+        "complete_direct": 3,
+        "complete_derived": 68,
+        "bounded_not_complete": 33,
+        "unknown": 92
+      }
+    },
+    {
+      "dimension": "reference",
+      "value": "REF_SAFETY_SOURCE",
+      "N": 196,
+      "same_classification": 177,
+      "observed_agreement": 0.9030612244897959,
+      "chance_agreement": 0.3618284048313203,
+      "cohen_kappa_nominal": 0.848099200522108,
+      "matrix_R1_rows_R2_columns": {
+        "complete_direct": {
+          "complete_direct": 9,
+          "complete_derived": 0,
+          "bounded_not_complete": 0,
+          "unknown": 0
+        },
+        "complete_derived": {
+          "complete_direct": 2,
+          "complete_derived": 44,
+          "bounded_not_complete": 0,
+          "unknown": 3
+        },
+        "bounded_not_complete": {
+          "complete_direct": 0,
+          "complete_derived": 0,
+          "bounded_not_complete": 33,
+          "unknown": 0
+        },
+        "unknown": {
+          "complete_direct": 0,
+          "complete_derived": 14,
+          "bounded_not_complete": 0,
+          "unknown": 91
+        }
+      },
+      "marginals_R1": {
+        "complete_direct": 9,
+        "complete_derived": 49,
+        "bounded_not_complete": 33,
+        "unknown": 105
+      },
+      "marginals_R2": {
+        "complete_direct": 11,
+        "complete_derived": 58,
+        "bounded_not_complete": 33,
+        "unknown": 94
+      }
+    }
+  ]
+}

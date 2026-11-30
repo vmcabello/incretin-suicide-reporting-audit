@@ -1,10 +1,10 @@
 {
-  "version": "v2.0.0",
+  "version": "v2.1.0",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 112,
-      "sha256": "9ecd0401344ccde8476dd9376efefe32793c5e2797bfa57ab6b608900952b04a"
+      "bytes": 188,
+      "sha256": "29def0f05e76cc79a8e00403c8aef65becb076c45624f69b13acf361e6b3ea60"
     },
     {
       "path": ".github/workflows/reproduce.yml",
@@ -19,7 +19,107 @@
     {
       "path": "CITATION.cff",
       "bytes": 1194,
-      "sha256": "b422a23657de53019bbe0d08120f58fccb3da29ab007137179dfefbf26acf5c8"
+      "sha256": "e0acf4534bc4fb45e120dfe0e431eb3ee4a123b4ae1d364a260a0f4df4739b9e"
+    },
+    {
+      "path": "consensus784/analysis/analysis_core.py",
+      "bytes": 12536,
+      "sha256": "f3bf2202ebe2da26e269581132788576c29ccbdb23db901efeb73113f6ab1571"
+    },
+    {
+      "path": "consensus784/analysis/integral_replay.py",
+      "bytes": 13717,
+      "sha256": "3e9a03ffcdc3411441537f24ace24fd0b5d9f788a65b3b64a0d47db16ad8d014"
+    },
+    {
+      "path": "consensus784/analysis/test_analysis.py",
+      "bytes": 6051,
+      "sha256": "11d6098281c36af55554c2f69045025f5c50cfaafa5245ed517d3d4283d105fd"
+    },
+    {
+      "path": "consensus784/data/author_consensus.json",
+      "bytes": 4089406,
+      "sha256": "44f97dae62d514848268dad848e112c1fd03f49a0da69eb367d266663edb3994"
+    },
+    {
+      "path": "consensus784/data/r1_provenance_correction.json",
+      "bytes": 1789,
+      "sha256": "d160c145c15a3689089eab0e2a13a036d1b59729fa15c8105973a31ae1f7ecf6"
+    },
+    {
+      "path": "consensus784/DATA_LICENSE.md",
+      "bytes": 531,
+      "sha256": "bdadcc9279b6e1836a90509034c2dfc3f139af84c986e3314e088ff9ccb3b995"
+    },
+    {
+      "path": "consensus784/evidence/adjudication_targets.json",
+      "bytes": 397852,
+      "sha256": "ecb08196d114f0bcdadcd85bdddb9145a2057389855227e1c86cc7fee9a65dba"
+    },
+    {
+      "path": "consensus784/evidence/document_locators.json",
+      "bytes": 1426,
+      "sha256": "a470ef17d07dad959f4d4c27de2fb0fcb268711c9c14e3a781f3cdb98dfe8b48"
+    },
+    {
+      "path": "consensus784/evidence/review_source_catalog.json",
+      "bytes": 101588,
+      "sha256": "d36af5b1f7aa945b32d050ac1bbb1a68c39e7451ac8afe1df4fc60a2852bb9de"
+    },
+    {
+      "path": "consensus784/history/consensus227_edition.zip",
+      "bytes": 1153485,
+      "sha256": "01f2535b4bc83f7ed2d3d821c0a5c1c66b4cc538a01fb510d477e656a6d4b31e"
+    },
+    {
+      "path": "consensus784/LICENSE",
+      "bytes": 1103,
+      "sha256": "e449a6083dbf68745848f249a82f201ced1d4a622f9b20b14a3ebac37a19eef7"
+    },
+    {
+      "path": "consensus784/MANIFEST.json",
+      "bytes": 3270,
+      "sha256": "7e126ae0a26035a6abfb943d87edb33975050a594c3e8ff08ef51463da4b07f0"
+    },
+    {
+      "path": "consensus784/README.txt",
+      "bytes": 1814,
+      "sha256": "ee541ea3c8851ba7dbfe0518a2f7e3542fa9334233492c26854944a3b1c92dd5"
+    },
+    {
+      "path": "consensus784/reproduce.py",
+      "bytes": 2420,
+      "sha256": "9966c8e289f5a24e8b68fa24758e94c78f0fcc7d861f882441487f26b7531b8e"
+    },
+    {
+      "path": "consensus784/results/consensus_impact.json",
+      "bytes": 262205,
+      "sha256": "52c6d1409eb1c5a44dac3c39009d1e49c5b32f6cdb5d6629e2325b48a4bf427c"
+    },
+    {
+      "path": "consensus784/results/current_documentary_results.json",
+      "bytes": 1953810,
+      "sha256": "ffb5104b2ec98083792df1e587cf854f8780bab1930bbe7a9b09747b50add063"
+    },
+    {
+      "path": "consensus784/results/current_position_ledger.json",
+      "bytes": 3718310,
+      "sha256": "0d570fd7dfac4858a65bc121f916affd10821a796d4760b03f63d941a78b622c"
+    },
+    {
+      "path": "consensus784/results/current_unknown_reasons.json",
+      "bytes": 386861,
+      "sha256": "50cf87a783822f1141e93600250a99ef41a400985f55db3560cab24fe42513bc"
+    },
+    {
+      "path": "consensus784/results/pre_consensus_agreement.json",
+      "bytes": 15812,
+      "sha256": "aac15e817af830edb2a4a804cbae697cff48c483311424d48c0d8c1dcc906651"
+    },
+    {
+      "path": "consensus784/validation/independent_checks.py",
+      "bytes": 4465,
+      "sha256": "f8e76b8c0512996c2d74bb638c417b6a3c4d4d5db4b655907d17cc4060ff2784"
     },
     {
       "path": "core28/auditoria/auditoria_independente/audit_counts.py",
@@ -443,8 +543,8 @@
     },
     {
       "path": "CURRENT_STATUS_INDEX.json",
-      "bytes": 4928,
-      "sha256": "5961d71b01b21828a5859c906b2bb149a4e8778cef77a0609d76006cb3ac597c"
+      "bytes": 5850,
+      "sha256": "e3d5f2cf6de9045699ba2d19e2837b07b1b6e045fa9ef6dd299af65caa791246"
     },
     {
       "path": "DATA_DICTIONARY.md",
@@ -703,8 +803,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3512,
-      "sha256": "cc5361d9180f5138bdd9524e4a873b91e49b492f792dd3bb177f7f955a6d0896"
+      "bytes": 3335,
+      "sha256": "6cf37661548fa9bde6de08155d72a60ebf9a1cbe761b39ef0ee7199c0c3e2976"
     },
     {
       "path": "reason_inventory/ALTERNATIVE_REFERENCE_PILOT_FEASIBILITY.json",
@@ -838,13 +938,13 @@
     },
     {
       "path": "RELEASE_METADATA.json",
-      "bytes": 1150,
-      "sha256": "55fc945fe8a98eae6c3fb154ad39d27825b243768b159507a6004aa2037030b5"
+      "bytes": 1473,
+      "sha256": "389cb493c8fccc9a7e0cf2f153b029102b21a7f4c693f9b0562f9718c0f977a9"
     },
     {
       "path": "reproduce.py",
-      "bytes": 782,
-      "sha256": "bb02455ac3eefe2ce2e3c265a05b7c951f9dc0bc5ef53a4063a6f07a0dce5f8e"
+      "bytes": 1273,
+      "sha256": "57b4d6be5f237338b765b821a79f84c397ca6d6b802f025c7c4e0b6d27783eb4"
     },
     {
       "path": "reproduce_v1_5_0.py",

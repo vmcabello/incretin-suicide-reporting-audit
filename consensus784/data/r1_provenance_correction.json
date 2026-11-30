@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-26",
+  "authority": "subsequent clarification by the first reviewer provided to the editorial workflow",
+  "clarification": "The first reviewer performed the assessment and reported that the draft and AI attribution were erroneous.",
+  "scope": "Assessment authorship and correction of the historical label for the 784-position round.",
+  "procedure_fields_left_undetermined_for_R1": [
+    "whether the assessment was recorded before viewing the second reviewer’s ratings"
+  ],
+  "prior_reproduction_snapshot": {
+    "edition": "JPH28-20261126-CONSENSO-INTEGRAL-784",
+    "file_name": "ESM_2.zip",
+    "sha256": "064726f8d184fc3a705ab7cae671eb5240ec22a76451dc8711a60496d294b724"
+  },
+  "unchanged_inputs": [
+    "rater-level classifications",
+    "consensus decisions",
+    "coded documentary outcomes"
+  ],
+  "procedure_fields_undetermined_after_initial_provenance_correction": [
+    "exposure to previously proposed classifications",
+    "whether the assessment was recorded before viewing the second reviewer’s ratings"
+  ],
+  "784_position_exposure_declaration": {
+    "date": "2026-11-26",
+    "scope": "The integral 784-position review round.",
+    "authority": "subsequent reviewer declaration supplied to the editorial workflow",
+    "declaration": "The first reviewer did not see previously proposed classifications before recording their own.",
+    "archival_exposure_field": "uncertain",
+    "current_exposure_status": "no_as_declared",
+    "separate_assessment_before_viewing_peer_ratings": "not_confirmed",
+    "previous_release_snapshot": {
+      "edition": "JPH28-20261126-CONSENSO-INTEGRAL-784-R1-PROVENANCE-CORRECTION",
+      "file_name": "ESM_2.zip",
+      "sha256": "18e70825221e9b572be56319772c670af903cb3e1233c164088db029a768832c"
+    }
+  }
+}

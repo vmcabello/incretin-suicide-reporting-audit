@@ -2,3 +2,6 @@
 
 # Preserve frozen CORE28 scientific bytes, including original line endings.
 core28/** -text
+
+# Preserve the archived ESM 2 payload byte for byte.
+consensus784/** -text
