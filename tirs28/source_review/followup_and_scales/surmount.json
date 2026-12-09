@@ -1,0 +1,365 @@
+{
+  "title": "SURMOUNT-J structured outcomes and SURMOUNT-1 phase-aligned adverse-event outcomes",
+  "edition_date": "2026-12-08",
+  "sources": {
+    "JP-POP": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K100_1.pdf#page=222",
+      "locator": "K100 PDF pp. 217, 222 (printed pp. 17, 22), §2.7.4.1.2.1.1",
+      "sha256": "b58c09e66a8f82ed600fcba4e5adf12e39806049837850105cf3cb33a59f1df1"
+    },
+    "JP-AE": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K101_1.pdf#page=102",
+      "locator": "K101 PDF pp. 39–40, 102–103, 106–107 (printed pp. 68–69, 131–132, 135–136); §§2.7.4.4.2.5.1.1–2; Tables 2.7.4.4-37, -39",
+      "sha256": "559837cdcbd1479d43fd2d87185b3bd39ea1a201b44b4e1c0e9605a74fa64c84"
+    },
+    "WMAIN": {
+      "title": "Wadden et al. Psychiatric safety of tirzepatide in the SURMOUNT trials. Obesity, 2026",
+      "url": "https://doi.org/10.1002/oby.70122",
+      "locator": "Table 6, cases 16 and 17, together with Supplement 1, Table S4, and the regulatory documents.",
+      "sha256": "2beda1e5ae1e8b0a65b108e9b5cf7e53dec6b100b97e22535e5fdde63d9ad8e8"
+    },
+    "WS2": {
+      "title": "Wadden et al., Supporting Information 2",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0002-Suppl2.pdf",
+      "locator": "Supporting Information 2, p. 3 (subset, assignments and schedule), p. 9 Table S4 (C-SSRS), p. 14 Table S7 (treatment-emergent adverse events).",
+      "sha256": "7f36800d69255768fa2e500df497a216f434181b13f688a9771e64be54688e46"
+    },
+    "WS4": {
+      "title": "Wadden et al., Supporting Information 1",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0001-Suppl1.pdf",
+      "locator": "Table S4, PDF p. 9; beside the severe/serious subset and the broader category",
+      "sha256": "afb53f40423bbc64bbd6ef1bf8318c731a6e4301640c6aa91219b674876868ba"
+    },
+    "FDA": {
+      "title": "FDA clinical review, NDA 217806, Reference ID 5274339",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf#page=196",
+      "locator": "PDF pp. 44, 50–52, 123 and 196–197 (printed pp. 43, 49–51, 122 and 195–196)",
+      "sha256": "4ffc5bea39958298693d4c7c340173b79647651c940c95b7cf4b4233e7ddda4e"
+    },
+    "EMA": {
+      "title": "EMA/539700/2023. Mounjaro variation assessment report, 9 November 2023",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0007-epar-assessment-report-variation_en.pdf#page=144",
+      "locator": "pp. 143–144, text immediately before Table 65 and continuation of Table 65",
+      "sha256": "893fa42c3f1a887aeb26f714200a9958a0a3f4681c1ba258e58005eb156dcb94"
+    },
+    "GPHK-REG": {
+      "title": "SURMOUNT-1, ClinicalTrials.gov results snapshot, 2025-07-24",
+      "url": "https://clinicaltrials.gov/study/NCT04184622?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules",
+      "sha256": "d950bdc421e488550d5f2642d3660311a726114cf377969c858f3767df10b0e3"
+    },
+    "GPHK-SAP": {
+      "title": "SURMOUNT-1 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/22/NCT04184622/SAP_001.pdf",
+      "locator": "p. 19, analysis sets and assigned treatment",
+      "sha256": "a52afc983946e5a33d8ec4273f0cb2fce17ea9b078e989291d5daab5b68193fa"
+    },
+    "JP-CSSRS39": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K101_1.pdf#page=107",
+      "locator": "CTD 2.7.4, section 2.7.4.4.2.5.2.1 (GPHZ), K101, PDF pp. 106-107 (printed pp. 135-136). Table 2.7.4.4-39, PDF p. 107; summary row for categories 1-5, categories 9 and 10, and notes defining N and n.",
+      "sha256": "559837cdcbd1479d43fd2d87185b3bd39ea1a201b44b4e1c0e9605a74fa64c84"
+    },
+    "NEJM3Y": {
+      "title": "Jastreboff et al. Tirzepatide for Obesity Treatment and Diabetes Prevention. N Engl J Med 2025;392:958-971.",
+      "url": "https://doi.org/10.1056/NEJMoa2410819",
+      "locator": "Methods, study design and participants; Results, participants; Table 1."
+    }
+  },
+  "surmount_j": {
+    "registry_id": "NCT04844918",
+    "table": "Japanese CTD Table 2.7.4.4-39, safety analysis excluding the site with GCP violations. Each person counted at most once per outcome.",
+    "arms": [
+      {
+        "arm": "Placebo",
+        "randomized_and_dosed": 89,
+        "safety": 75,
+        "postbaseline_respondents": 75,
+        "safety_minus_respondents": 0,
+        "all_randomized_minus_respondents": 14,
+        "ideation_1_to_5_respondents_with_event": 1,
+        "nonfatal_attempt_item_9_respondents_with_event": 0,
+        "completed_suicide_item_10_reported": 0
+      },
+      {
+        "arm": "Tirzepatide 10 mg",
+        "randomized_and_dosed": 88,
+        "safety": 73,
+        "postbaseline_respondents": 72,
+        "safety_minus_respondents": 1,
+        "all_randomized_minus_respondents": 16,
+        "ideation_1_to_5_respondents_with_event": 0,
+        "nonfatal_attempt_item_9_respondents_with_event": 0,
+        "completed_suicide_item_10_reported": 0
+      },
+      {
+        "arm": "Tirzepatide 15 mg",
+        "randomized_and_dosed": 90,
+        "safety": 77,
+        "postbaseline_respondents": 77,
+        "safety_minus_respondents": 0,
+        "all_randomized_minus_respondents": 13,
+        "ideation_1_to_5_respondents_with_event": 0,
+        "nonfatal_attempt_item_9_respondents_with_event": 0,
+        "completed_suicide_item_10_reported": 0
+      }
+    ],
+    "respondents": 224,
+    "selected_safety": 225,
+    "all_randomized_and_dosed": 267,
+    "time_scope": "Events during treatment among participants with at least one postbaseline C-SSRS. No assumption of complete visit attendance.",
+    "affected_structured_positions": [
+      {
+        "judgment_id": "CJ28-57b7149563fde76a22b1",
+        "reference_id": "REF_HISTORICAL_TREATED",
+        "component": "suicidal_ideation",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 267,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. The C-SSRS ideation summary (items 1-5) reports 1/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. In addition to one safety participant on 10 mg without a postbaseline scale assessment, the safety table excludes 42 randomized and dosed participants at one site (14 placebo, 15 on 10 mg and 13 on 15 mg). Its 224 respondents cannot determine original-arm counts for all 267 participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-ee62bebc1be6224c7ac6",
+        "reference_id": "REF_HISTORICAL_TREATED",
+        "component": "suicide_attempt",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 267,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. C-SSRS item 9 (nonfatal suicide attempt) reports 0/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. In addition to one safety participant on 10 mg without a postbaseline scale assessment, the safety table excludes 42 randomized and dosed participants at one site (14 placebo, 15 on 10 mg and 13 on 15 mg). Its 224 respondents cannot determine original-arm counts for all 267 participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-360c66c3376a877b976b",
+        "reference_id": "REF_ITT",
+        "component": "suicidal_ideation",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 267,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. The C-SSRS ideation summary (items 1-5) reports 1/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. In addition to one safety participant on 10 mg without a postbaseline scale assessment, the safety table excludes 42 randomized and dosed participants at one site (14 placebo, 15 on 10 mg and 13 on 15 mg). Its 224 respondents cannot determine original-arm counts for all 267 participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-0b0102d139c4e88588f6",
+        "reference_id": "REF_ITT",
+        "component": "suicide_attempt",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 267,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. C-SSRS item 9 (nonfatal suicide attempt) reports 0/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. In addition to one safety participant on 10 mg without a postbaseline scale assessment, the safety table excludes 42 randomized and dosed participants at one site (14 placebo, 15 on 10 mg and 13 on 15 mg). Its 224 respondents cannot determine original-arm counts for all 267 participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-cce0fdcf713bc6804c44",
+        "reference_id": "REF_SAFETY_SOURCE",
+        "component": "suicidal_ideation",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 225,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. The C-SSRS ideation summary (items 1-5) reports 1/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. One of the 73 safety participants on 10 mg did not contribute a postbaseline scale assessment. The published counts among respondents do not determine the count in all 225 safety participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-d6f7ae334c4d48821c7e",
+        "reference_id": "REF_SAFETY_SOURCE",
+        "component": "suicide_attempt",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 225,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. C-SSRS item 9 (nonfatal suicide attempt) reports 0/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. One of the 73 safety participants on 10 mg did not contribute a postbaseline scale assessment. The published counts among respondents do not determine the count in all 225 safety participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-2d97c801f772d358d8d0",
+        "reference_id": "REF_ON_TREATMENT",
+        "component": "suicidal_ideation",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 225,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. The C-SSRS ideation summary (items 1-5) reports 1/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. One of the 73 safety participants on 10 mg did not contribute a postbaseline scale assessment. The published counts among respondents do not determine the count in all 225 safety participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-beca336f6a65ec6c146a",
+        "reference_id": "REF_ON_TREATMENT",
+        "component": "suicide_attempt",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 225,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 defines respondents as participants with at least one postbaseline C-SSRS and reports events during treatment. C-SSRS item 9 (nonfatal suicide attempt) reports 0/75 on placebo, 0/72 on 10 mg and 0/77 on 15 mg. One of the 73 safety participants on 10 mg did not contribute a postbaseline scale assessment. The published counts among respondents do not determine the count in all 225 safety participants.",
+        "source_coverage": "Results are available among respondents. The exact full-target count remains unresolved within the examined records. At least one assessment per respondent does not establish coverage through the planned final visit."
+      },
+      {
+        "judgment_id": "CJ28-7114eb361873dad3ccc0",
+        "reference_id": "REF_HISTORICAL_TREATED",
+        "component": "suicide_death",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 267,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 reports C-SSRS item 10 (completed suicide) during treatment in 0/75 respondents on placebo, 0/72 on 10 mg and 0/77 on 15 mg. Each denominator includes people with at least one postbaseline C-SSRS. One of 73 safety participants on 10 mg had no postbaseline scale assessment, and the table excludes all 42 participants at one site (14 placebo, 15 on 10 mg and 13 on 15 mg). The item-10 counts do not establish deaths by suicide for the full target population or vital status through the planned end.",
+        "source_coverage": "This is a structured assessment among respondents. Any mortality evidence for all participants is assessed separately under its own reporting method."
+      },
+      {
+        "judgment_id": "CJ28-5ab8129d0bd1adffaf6f",
+        "reference_id": "REF_ITT",
+        "component": "suicide_death",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 267,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 reports C-SSRS item 10 (completed suicide) during treatment in 0/75 respondents on placebo, 0/72 on 10 mg and 0/77 on 15 mg. Each denominator includes people with at least one postbaseline C-SSRS. One of 73 safety participants on 10 mg had no postbaseline scale assessment, and the table excludes all 42 participants at one site (14 placebo, 15 on 10 mg and 13 on 15 mg). The item-10 counts do not establish deaths by suicide for the full target population or vital status through the planned end.",
+        "source_coverage": "This is a structured assessment among respondents. Any mortality evidence for all participants is assessed separately under its own reporting method."
+      },
+      {
+        "judgment_id": "CJ28-d91f5f2e130714adfb7a",
+        "reference_id": "REF_SAFETY_SOURCE",
+        "component": "suicide_death",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 225,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 reports C-SSRS item 10 (completed suicide) during treatment in 0/75 respondents on placebo, 0/72 on 10 mg and 0/77 on 15 mg. Each denominator includes people with at least one postbaseline C-SSRS. One of 73 safety participants on 10 mg had no postbaseline scale assessment. The item-10 counts do not establish deaths by suicide for the full target population or vital status through the planned end.",
+        "source_coverage": "This is a structured assessment among respondents. Any mortality evidence for all participants is assessed separately under its own reporting method."
+      },
+      {
+        "judgment_id": "CJ28-1276218301fc0593504e",
+        "reference_id": "REF_ON_TREATMENT",
+        "component": "suicide_death",
+        "previous_source_scoped_status": "bounded_not_complete",
+        "target_n": 225,
+        "respondents_n": 224,
+        "source_keys": [
+          "JP-CSSRS39",
+          "JP-POP"
+        ],
+        "rationale": "Japanese CTD Table 2.7.4.4-39 reports C-SSRS item 10 (completed suicide) during treatment in 0/75 respondents on placebo, 0/72 on 10 mg and 0/77 on 15 mg. Each denominator includes people with at least one postbaseline C-SSRS. One of 73 safety participants on 10 mg had no postbaseline scale assessment. The item-10 counts do not establish deaths by suicide for the full target population or vital status through the planned end.",
+        "source_coverage": "This is a structured assessment among respondents. Any mortality evidence for all participants is assessed separately under its own reporting method."
+      }
+    ],
+    "modalities": "The all-severity adverse event query and the C-SSRS produce different observations. The zero from the adverse-event query does not replace an unobserved scale result. The counts for item 10 describe the scale table only; follow-up and independent death ascertainment are evaluated separately."
+  },
+  "surmount_1": {
+    "registry_id": "NCT04184622",
+    "reporting_method": "Treatment-emergent adverse events. Counts are people per original randomized arm.",
+    "initial_phase": {
+      "weeks_of_treatment": 72,
+      "applicable_safety_followup_weeks": 4,
+      "population_n": 2539,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "N": 643,
+          "people_with_ideation": 1,
+          "people_with_attempt": 0
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "N": 630,
+          "people_with_ideation": 0,
+          "people_with_attempt": 0
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "N": 636,
+          "people_with_ideation": 0,
+          "people_with_attempt": 1
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "N": 630,
+          "people_with_ideation": 0,
+          "people_with_attempt": 1
+        }
+      ],
+      "ideation_source_keys": [
+        "EMA",
+        "FDA",
+        "WS4",
+        "GPHK-REG"
+      ],
+      "attempt_source_keys": [
+        "WMAIN",
+        "WS4",
+        "EMA",
+        "FDA",
+        "GPHK-REG"
+      ],
+      "interpretation": "The two initial-phase outcomes used the same populations and window. These derived counts establish the recorded events during the available safety observation.",
+      "safety_judgment_ids": {
+        "ideation": "CJ28-facbf2ea84824ff55c4f",
+        "attempt": "CJ28-17db44889c5401b04997"
+      }
+    },
+    "extension": {
+      "population": "Baseline prediabetes subgroup on original randomized assignment",
+      "population_n": 1032,
+      "of_initial_n": 2539,
+      "assigned_by_arm": {
+        "Placebo": 270,
+        "5 mg Tirzepatide": 247,
+        "10 mg Tirzepatide": 262,
+        "15 mg Tirzepatide": 253
+      },
+      "weeks_of_treatment_from_baseline": 176,
+      "off_treatment_followup_weeks": 17,
+      "planned_end_week": 193,
+      "ideation_count_per_original_arm_through_week193": null,
+      "all_severity_attempt_count_per_original_arm_in_extension_subgroup_through_week193": null,
+      "source_keys": [
+        "WS2",
+        "NEJM3Y",
+        "GPHK-REG"
+      ],
+      "observations": [
+        "Wadden Supplement 2 Table S7 pooled all active doses (762 vs 270 placebo). The table does not tabulate the adverse-event preferred terms for ideation or attempt separately by original arm. A depression-query count numerically matching the composite count does not exclude overlapping participants.",
+        "The registry serious adverse-event table reports suicide attempt in 0/643, 0/630, 1/636 and 1/630 under a mixed observation period labelled baseline up to week 193. It reports three serious events among two people across the active arms. Its denominators cover the original full trial and it applies a five-percent threshold to other events. It does not yield the all-severity count by arm for the 1,032-person subgroup.",
+        "Separately, Wadden Supplement 2 Table S4 reports C-SSRS ideation in 6/758 pooled active respondents and 3/268 placebo respondents; nonfatal attempt item 9 was zero in both respondent groups. These structured data cover a respondent set, pool the active doses and concern a different reporting method. The schedule on p. 3 lists the last C-SSRS assessment at week 188."
+      ]
+    },
+    "presentation": "Display both recorded adverse-event terms side by side for the common initial period and the selected extension on a separate line. Under the already ratified safety definition, ideation through week 193 remains unknown; the matched initial-window sensitivity changes overall safety ideation from 14/28 to 15/28. The historical-treated ideation count remains 14/28."
+  }
+}

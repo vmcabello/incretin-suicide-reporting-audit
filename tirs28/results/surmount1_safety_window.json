@@ -1,0 +1,189 @@
+{
+  "edition": "JPH28-20261208-SURMOUNT-CONSENSUS",
+  "judgment_id": "CJ28-facbf2ea84824ff55c4f",
+  "trial": "SURMOUNT-1",
+  "frozen_target": "Source safety analysis through week 193; ideation indeterminate.",
+  "alternative": "Use the 72-week initial phase and the applicable four-week safety window, as in the frozen attempt position.",
+  "disposition": "Both authors retained week 193 as the main target. The initial 72 weeks and applicable four-week safety observation form a sensitivity analysis. The extended outcome remains indeterminate.",
+  "initial_window_arm_facts": [
+    {
+      "arm": "Placebo",
+      "n": 1,
+      "N": 643
+    },
+    {
+      "arm": "5 mg Tirzepatide",
+      "n": 0,
+      "N": 630
+    },
+    {
+      "arm": "10 mg Tirzepatide",
+      "n": 0,
+      "N": 636
+    },
+    {
+      "arm": "15 mg Tirzepatide",
+      "n": 0,
+      "N": 630
+    }
+  ],
+  "evidence": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+  "initial_window_position_totals": {
+    "complete_derived": 242,
+    "unknown": 405,
+    "not_applicable": 224,
+    "bounded_not_complete": 129,
+    "complete_direct": 8
+  },
+  "union_comparison": [
+    {
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "frozen": {
+        "complete": 14,
+        "unknown": 14
+      },
+      "initial_window": {
+        "complete": 14,
+        "unknown": 14
+      }
+    },
+    {
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_attempt",
+      "frozen": {
+        "complete": 13,
+        "unknown": 15
+      },
+      "initial_window": {
+        "complete": 13,
+        "unknown": 15
+      }
+    },
+    {
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_death",
+      "frozen": {
+        "complete": 22,
+        "unknown": 6
+      },
+      "initial_window": {
+        "complete": 22,
+        "unknown": 6
+      }
+    },
+    {
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "frozen": {
+        "complete": 8,
+        "unknown": 20
+      },
+      "initial_window": {
+        "complete": 8,
+        "unknown": 20
+      }
+    },
+    {
+      "reference_id": "REF_ITT",
+      "component": "suicide_attempt",
+      "frozen": {
+        "complete": 8,
+        "unknown": 20
+      },
+      "initial_window": {
+        "complete": 8,
+        "unknown": 20
+      }
+    },
+    {
+      "reference_id": "REF_ITT",
+      "component": "suicide_death",
+      "frozen": {
+        "complete": 17,
+        "unknown": 11
+      },
+      "initial_window": {
+        "complete": 17,
+        "unknown": 11
+      }
+    },
+    {
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "frozen": {
+        "complete": 15,
+        "unknown": 13
+      },
+      "initial_window": {
+        "complete": 15,
+        "unknown": 13
+      }
+    },
+    {
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "frozen": {
+        "complete": 14,
+        "unknown": 14
+      },
+      "initial_window": {
+        "complete": 14,
+        "unknown": 14
+      }
+    },
+    {
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_death",
+      "frozen": {
+        "complete": 24,
+        "unknown": 4
+      },
+      "initial_window": {
+        "complete": 24,
+        "unknown": 4
+      }
+    },
+    {
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "frozen": {
+        "complete": 14,
+        "unknown": 14
+      },
+      "initial_window": {
+        "complete": 15,
+        "unknown": 13
+      }
+    },
+    {
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "frozen": {
+        "complete": 14,
+        "unknown": 14
+      },
+      "initial_window": {
+        "complete": 14,
+        "unknown": 14
+      }
+    },
+    {
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_death",
+      "frozen": {
+        "complete": 23,
+        "unknown": 5
+      },
+      "initial_window": {
+        "complete": 23,
+        "unknown": 5
+      }
+    }
+  ],
+  "consensus_path": "source_review/ratification/consensus.json",
+  "blinded_consensus_sha256": "2fc15bdf90c7d071a00dbef8b98dcec17892ae35e227fb0f9796b037a572bf3f",
+  "approval_scope": "Four trial groups (15 source classifications) and one decision on the SURMOUNT-1 safety window.",
+  "consensus_case": "window",
+  "main_weeks": 193
+}

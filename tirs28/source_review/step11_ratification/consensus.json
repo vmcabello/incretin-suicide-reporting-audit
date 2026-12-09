@@ -1,0 +1,112 @@
+{
+  "schema": "JPH28_STEP11_STRICT_FOLLOWUP_CONSENSUS_V1",
+  "status": "final",
+  "author_ratification": "confirmed",
+  "reconciled_at_utc": "2026-12-09T01:43:21.375290+00:00",
+  "evidence_sha256": "7b05513831190d4aa5797495fa86a2eeed1d0d7903d5b97385fa641924473eb3",
+  "evidence_member": "source_review/followup_and_scales/step11.json",
+  "originals": {
+    "R1": {
+      "sha256": "aaae7d1a21f4377c6032cad9a143ef84b49c5f0d02d6e1db71532b978c6114ec",
+      "timestamp_utc": "2026-12-09T01:41:47.692Z"
+    },
+    "R2": {
+      "sha256": "c4052d39c92805d87e738739ad0bd030dcd09bdee791e6b3a5410aa394c8550a",
+      "timestamp_utc": "2026-12-09T01:42:19.676Z"
+    }
+  },
+  "decisions": [
+    {
+      "trial": "STEP 11",
+      "registry_id": "NCT04998136",
+      "position_id": "CJ28-8aa5c2846c18f8344f0a",
+      "analysis": "sensitivity_through_planned_end",
+      "target_week": 49,
+      "individual_responses": {
+        "R1": {
+          "decision": "accept_indeterminate",
+          "rationale": "A cobertura do estado vital de todos os participantes até a semana 49 é indeterminada. A Figura 1 de Lim et al. (p. 840) documenta a presença dos 101 participantes do braço semaglutida e dos 49 do placebo na visita de fim de tratamento, na semana 44. Seis e dois, respectivamente, interromperam o medicamento antes do previsto. A sinopse do estudo NN9536-4707 (pp. 6 e 10) registra oito interrupções de tratamento e nenhuma retirada do ensaio. O protocolo v6.0 (§ 7.1, p. 34 impressa) permitia dispensar o contato P18 da semana 49 se o medicamento tivesse sido interrompido mais de cinco semanas antes da visita de fim de tratamento e o seguimento pós-dose já tivesse sido cumprido. O plano de análise (Tabela 3-2, p. 13 impressa) define o término individual da observação. Permanece desconhecido quantas vezes a dispensa foi usada. Falta uma contagem de contatos P18 ou outra apuração do estado vital até a semana 49 que cubra os dois braços, inclusive os oito participantes. O registro NCT04998136 informa zero óbitos por qualquer causa no período observado (0/101 com semaglutida e 0/49 com placebo). Com esta classificação, a cobertura de mortalidade confirmada pelo critério estrito passa de 1/28 para 0/28 populações. A reconstrução histórica de morte por suicídio permanece em 22/28.",
+          "locator": ""
+        },
+        "R2": {
+          "decision": "accept_indeterminate",
+          "rationale": "O protocolo NN9536-4707 v6.0, §7.1, p. 34, permite dispensar P18 quando a interrupção ocorreu mais de cinco semanas antes da visita de fim do tratamento e o seguimento exigido já foi cumprido. A Figura 1 de Lim et al., p. 840, documenta a visita da semana 44 em 101 participantes com semaglutida e 49 com placebo, incluindo os 6 e 2 que interromperam o tratamento. A sinopse clínica, pp. 6 e 10, a Tabela 3-2 do plano de análise e o registro NCT04998136 não estabelecem se houve contato P18 ou outra comprovação do estado vital até a semana 49 para os oito. Os 0/101 e 0/49 óbitos registrados se referem ao período observado.",
+          "locator": ""
+        }
+      },
+      "agreement": true,
+      "unresolved_reviewer_disagreements": [],
+      "previous_strict_coverage_status": "confirmed",
+      "consensus_decision": "accept_indeterminate",
+      "consensus_strict_coverage_status": "indeterminate",
+      "rationale_pt": "A Figura 1 de Lim et al. (p. 840) documenta a visita de fim de tratamento na semana 44 para os 150 participantes. Seis no grupo semaglutida e dois no placebo interromperam o medicamento. O protocolo (§ 7.1, p. 34 impressa) permitia dispensar o contato P18 se a interrupção tivesse ocorrido mais de cinco semanas antes da visita de fim de tratamento e o seguimento pós-dose já tivesse sido cumprido. A sinopse relata que ninguém se retirou do estudo. O registro e o plano de análise não informam quantos dos oito tiveram o estado vital verificado até a semana 49. A frequência de uso da dispensa permanece desconhecida.",
+      "evidence_needed_pt": "Registro de contato na semana 49 ou outra verificação do estado vital até essa semana que cubra todos os 101 participantes do grupo semaglutida e os 49 do placebo, inclusive os oito que interromperam o medicamento.",
+      "recorded_all_cause_deaths_during_observation": [
+        {
+          "original_arm": "Semaglutide 2.4 mg",
+          "people_with_recorded_death": 0,
+          "denominator": 101,
+          "early_treatment_discontinuations": 6
+        },
+        {
+          "original_arm": "Placebo",
+          "people_with_recorded_death": 0,
+          "denominator": 49,
+          "early_treatment_discontinuations": 2
+        }
+      ],
+      "observed_mortality_classification": "complete_derived",
+      "population_counts": {
+        "strict_suicide_death_coverage": {
+          "previously_confirmed": 1,
+          "confirmed": 0,
+          "denominator": 28
+        },
+        "historical_suicide_death_reconstruction": {
+          "complete": 22,
+          "denominator": 28
+        }
+      },
+      "sources": [
+        {
+          "title": "Clinical study protocol, version 6.0, 16 December 2022",
+          "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04998136/Prot_000.pdf#page=35",
+          "locator": "Schedule of activities, printed pp. 10–11; section 4.4, printed pp. 22–23; section 7.1, printed p. 34 (PDF p. 35); section 9.2, Table 9-2, printed p. 46."
+        },
+        {
+          "title": "Clinical study report synopsis, version 1.0, 19 February 2024",
+          "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4707-csr-synopsis-nn-trials-redacted.pdf#page=10",
+          "locator": "p. 6, Tables 2 and 3; p. 10, participant disposition."
+        },
+        {
+          "title": "Statistical analysis plan, version 1.0, 28 November 2023",
+          "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04998136/SAP_001.pdf#page=14",
+          "locator": "Section 3, Table 3-2, printed p. 13 (PDF p. 14)."
+        },
+        {
+          "title": "ClinicalTrials.gov results, version publicly posted 30 December 2025",
+          "url": "https://clinicaltrials.gov/study/NCT04998136?tab=results",
+          "locator": "Participant Flow / Overall Study; Adverse Events / All-Cause Mortality; Outcome Measures."
+        },
+        {
+          "title": "Lim et al. Once-weekly semaglutide 2.4 mg in an Asian population with obesity (STEP 11), 2025",
+          "url": "https://doi.org/10.1016/S2213-8587(25)00164-0",
+          "locator": "Figure 1, journal p. 840 (PDF p. 3); Results, journal p. 842; Table 2, journal p. 845 (PDF p. 8); supplementary appendix 4, trial design and adverse-event tables."
+        },
+        {
+          "title": "Novo Nordisk study results index and lay summary",
+          "url": "https://www.novonordisk-trials.com/study-results.html",
+          "locator": "Sponsor results index, NN9536-4707 entry; lay summary, p. 2."
+        }
+      ]
+    }
+  ],
+  "original_file_sha256": {
+    "R1": "aaae7d1a21f4377c6032cad9a143ef84b49c5f0d02d6e1db71532b978c6114ec",
+    "R2": "c4052d39c92805d87e738739ad0bd030dcd09bdee791e6b3a5410aa394c8550a",
+    "consensus": "fd5e19a4d91a539f1465ce86bee2900919c024555fe72f0d57a58b76d072dd4b"
+  },
+  "issued_evidence_archive": "history/step11_technical_20261208.zip",
+  "issued_evidence_archive_sha256": "9f146a1295c6e051f8c52af5a5503ac6df43d9ce3303a17bf6babc312b318c1b",
+  "provenance": "Both authors accepted the disclosed indeterminate week-49 coverage assessment for STEP 11."
+}

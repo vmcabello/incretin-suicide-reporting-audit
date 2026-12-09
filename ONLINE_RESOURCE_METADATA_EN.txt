@@ -1,11 +1,12 @@
-Public reconstructibility of suicide-related outcomes in a historical corpus of trials of GLP-1 receptor agonists and tirzepatide
-European Journal of Clinical Pharmacology
-Online Resource 2 Data and code supporting the documentary audit
-Authors: Vitor Motta Cabello dos Santos; Guilherme Keltke
-Affiliation: Independent researchers, Campinas, Sao Paulo, Brazil
-Corresponding author: Vitor Motta Cabello dos Santos
-Correspondence: cabellovitor@gmail.com
-Version: v1.6.1, 6 November 2026
-This is supporting data and code, not manuscript publication or a preprint.
-The corresponding-author contact is intentionally included as publication metadata.
-Original third-party source texts and personal raw reviewer returns are excluded.
+Public reconstructibility of suicide-related outcomes in 28 trial populations of liraglutide, semaglutide, and tirzepatide
+Therapeutic Innovation & Regulatory Science
+Vitor Motta Cabello dos Santos and Guilherme Keltke Santos Felippe
+Independent researchers, Campinas, São Paulo, Brazil
+Corresponding author: Vitor Motta Cabello dos Santos (cabellovitor@gmail.com)
+
+Online Resource 2. Reproducibility data and analysis code
+Version v2.2.0, 9 December 2026
+Resource ID TIRS28-20261209-REEXTRACTION15
+Release https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.2.0
+Archive SHA-256 79a4e5a149bbc41cd9692c4448bbde91e8bfceea532caad7a09485c32e8d7b7d
+The release contains data and code only. The journal name identifies the submission.

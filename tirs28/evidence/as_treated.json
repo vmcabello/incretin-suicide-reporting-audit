@@ -1,0 +1,279 @@
+[
+  {
+    "judgment_id": "CJ28-8ef33831c382b0c4c4f9",
+    "trial": "STEP 2",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_direct",
+    "arm_facts": [
+      {
+        "arm": "Semaglutide 1.0 mg",
+        "n": 0,
+        "N": 402
+      },
+      {
+        "arm": "Semaglutide 2.4 mg",
+        "n": 1,
+        "N": 403
+      },
+      {
+        "arm": "Semaglutide placebo I/II",
+        "n": 0,
+        "N": 402
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN9536-4374 v1.0, §9.7.1.1 p. 64, Table 10-1 pp. 73–74, §10.7 p. 92, Table 12-38 p. 205 and Table 14.3.1.5 pp. 611, 638.",
+    "original_operation": null
+  },
+  {
+    "judgment_id": "CJ28-ae779013c286694f8eb5",
+    "trial": "STEP 2",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_direct",
+    "arm_facts": [
+      {
+        "arm": "Semaglutide 1.0 mg",
+        "n": 0,
+        "N": 402
+      },
+      {
+        "arm": "Semaglutide 2.4 mg",
+        "n": 1,
+        "N": 403
+      },
+      {
+        "arm": "Semaglutide placebo I/II",
+        "n": 0,
+        "N": 402
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN9536-4374 v1.0, §9.7.1.1 p. 64, Table 10-1 pp. 73–74, §10.7 p. 92, Table 12-38 p. 205 and Table 14.3.1.5 pp. 611, 638.",
+    "original_operation": null
+  },
+  {
+    "judgment_id": "CJ28-798cceb0f31bb575420b",
+    "trial": "STEP 5",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_direct",
+    "arm_facts": [
+      {
+        "arm": "Semaglutide",
+        "n": 0,
+        "N": 152
+      },
+      {
+        "arm": "Placebo",
+        "n": 0,
+        "N": 152
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "Wadden et al. 2024, eTable 8 pp. 18, 20–21 (doi:10.1001/jamainternmed.2024.4346); Garvey et al. 2022, Fig. 1 and Table 3 (doi:10.1038/s41591-022-02026-4); NN9536-4378 CSR v1.0 §§9.7, 10.5.5.2 and 10.7, PDF pp. 53, 69, 72; SAP p. 11.",
+    "original_operation": null
+  },
+  {
+    "judgment_id": "CJ28-93de957854760626d095",
+    "trial": "STEP 5",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicide_attempt",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_direct",
+    "arm_facts": [
+      {
+        "arm": "Semaglutide",
+        "n": 0,
+        "N": 152
+      },
+      {
+        "arm": "Placebo",
+        "n": 0,
+        "N": 152
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "Wadden et al. 2024, eTable 8 pp. 18, 20–21 (doi:10.1001/jamainternmed.2024.4346); Garvey et al. 2022, Fig. 1 and Table 3 (doi:10.1038/s41591-022-02026-4); NN9536-4378 CSR v1.0 §§9.7, 10.5.5.2 and 10.7, PDF pp. 53, 69, 72; SAP p. 11.",
+    "original_operation": null
+  },
+  {
+    "judgment_id": "CJ28-5e4af36cba216b45e176",
+    "trial": "SCALE Obesity and Prediabetes",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 4,
+        "N": 2481
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 1242
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+    "original_operation": {
+      "operation": "Cinco pessoas com EA de suicidabilidade na fase principal do programa menos a única pessoa do ensaio 3970 resultam em quatro com ideação no 1839. O placebo tem zero ocorrências na série principal. Usar os N 2.481 e 1.242 do SAS."
+    }
+  },
+  {
+    "judgment_id": "CJ28-4d39d7a79b3129b6413d",
+    "trial": "SCALE Obesity and Prediabetes",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicide_attempt",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 1,
+        "N": 2481
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 1242
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+    "original_operation": {
+      "operation": "Contar a única pessoa do 1839 com tentativa na série adjudicada da fase principal. O placebo tem zero ocorrências na série principal. Usar os N 2.481 e 1.242 do SAS."
+    }
+  },
+  {
+    "judgment_id": "CJ28-4018620bacba24710a6b",
+    "trial": "SCALE Obesity and Prediabetes",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 4,
+        "N": 2481
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 1242
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+    "original_operation": {
+      "operation": "Cinco pessoas com EA de suicidabilidade na fase principal do programa menos a única pessoa do ensaio 3970 resultam em quatro com ideação no 1839. O placebo tem zero ocorrências na série principal. Usar os N 2.481 e 1.242 do SAS."
+    }
+  },
+  {
+    "judgment_id": "CJ28-ff3079a2094190dc1123",
+    "trial": "SCALE Obesity and Prediabetes",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicide_attempt",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 1,
+        "N": 2481
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 1242
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+    "original_operation": {
+      "operation": "Contar a única pessoa do 1839 com tentativa na série adjudicada da fase principal. O placebo tem zero ocorrências na série principal. Usar os N 2.481 e 1.242 do SAS."
+    }
+  },
+  {
+    "judgment_id": "CJ28-62d6008ef797bece5cf5",
+    "trial": "SCALE Sleep Apnoea",
+    "reference_id": "REF_HISTORICAL_TREATED",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 1,
+        "N": 176
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 179
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-3970 v1.0, PDF pp. 98, 113, 124, 187 and 243–246; O’Neil et al. 2017, Table S2, participant 5 (doi:10.1111/dom.12963); FDA NDA 206321 p. 243.",
+    "original_operation": {
+      "operation": "Contar a única pessoa com ideação no braço ativo. A revisão da lista fora da janela acrescenta zero em ambos os braços."
+    }
+  },
+  {
+    "judgment_id": "CJ28-55f9b6fbb81e397fb2e7",
+    "trial": "SCALE Sleep Apnoea",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 1,
+        "N": 176
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 179
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-3970 v1.0, PDF pp. 98, 113, 124, 187 and 243–246; O’Neil et al. 2017, Table S2, participant 5 (doi:10.1111/dom.12963); FDA NDA 206321 p. 243.",
+    "original_operation": {
+      "operation": "Cruzar a pessoa 5 da Tabela S2 com o único EA pertinente do CSR. Atribuir 1 caso de ideação ao braço ativo e zero ao placebo; para tentativa, os dois braços têm zero na enumeração observada. Usar N 176/179 do fluxo e os períodos compatíveis do §12.2."
+    }
+  },
+  {
+    "judgment_id": "CJ28-4e0e191fdf3929b874f6",
+    "trial": "SCALE Sleep Apnoea",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "classification_for_received_treatment": "complete_derived",
+    "arm_facts": [
+      {
+        "arm": "liraglutide3.0mg",
+        "n": 1,
+        "N": 176
+      },
+      {
+        "arm": "placebo",
+        "n": 0,
+        "N": 179
+      }
+    ],
+    "attribution": "Treatment received, as coded in the source; separate from original-arm counts.",
+    "evidence": "NN8022-3970 v1.0, PDF pp. 98, 113, 124, 187 and 243–246; O’Neil et al. 2017, Table S2, participant 5 (doi:10.1111/dom.12963); FDA NDA 206321 p. 243.",
+    "original_operation": {
+      "operation": "Cruzar a pessoa 5 da Tabela S2 com o único EA pertinente do CSR. Atribuir 1 caso de ideação ao braço ativo e zero ao placebo; para tentativa, os dois braços têm zero na enumeração observada. Usar N 176/179 do fluxo e os períodos compatíveis do §12.2."
+    }
+  }
+]

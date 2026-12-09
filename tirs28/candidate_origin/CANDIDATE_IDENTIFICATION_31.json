@@ -1,0 +1,1381 @@
+{
+  "version": "2026-12-02",
+  "scope": "The constructor used a stored list of 30 named registrations. The trial-specific trail below shows historical occurrences, dated identity checks and eligibility decisions. The archives do not document the source that first led investigators to each name, the order of those nominations or an eligibility disposition for every hit from the three registry searches. The list was defined retrospectively after earlier results were known.",
+  "frozen_seed_date": "2026-11-11",
+  "registry_searches": [
+    {
+      "query": "SCALE AND liraglutide",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=SCALE+AND+liraglutide&format=json&pageSize=100&countTotal=true",
+      "retrieved": "2026-11-11T17:58:14.990423+00:00",
+      "total": 97,
+      "ids": [
+        "NCT02954627",
+        "NCT04046822",
+        "NCT04815278",
+        "NCT01272232",
+        "NCT01695109",
+        "NCT02647944",
+        "NCT07225829",
+        "NCT07702461",
+        "NCT07787936",
+        "NCT01508949",
+        "NCT06836284",
+        "NCT02443155",
+        "NCT00700817",
+        "NCT07613437",
+        "NCT07866846",
+        "NCT03041792",
+        "NCT03036800",
+        "NCT04190160",
+        "NCT01505673",
+        "NCT04122716",
+        "NCT03737240",
+        "NCT01800968",
+        "NCT01557166",
+        "NCT04775082",
+        "NCT01664247",
+        "NCT04027023",
+        "NCT06818292",
+        "NCT03279731",
+        "NCT04880005",
+        "NCT07188545",
+        "NCT06500130",
+        "NCT07907965",
+        "NCT03707171",
+        "NCT07859189",
+        "NCT02773368",
+        "NCT03018028",
+        "NCT02911948",
+        "NCT06726577",
+        "NCT06361238",
+        "NCT01739049",
+        "NCT07859163",
+        "NCT07042672",
+        "NCT01676116",
+        "NCT07929233",
+        "NCT01795248",
+        "NCT04575194",
+        "NCT06742710",
+        "NCT01596504",
+        "NCT01966978",
+        "NCT03347890",
+        "NCT01272219",
+        "NCT02953665",
+        "NCT02931383",
+        "NCT05492305",
+        "NCT04008290",
+        "NCT02963935",
+        "NCT01845259",
+        "NCT05579249",
+        "NCT03888157",
+        "NCT02140983",
+        "NCT03795701",
+        "NCT05598008",
+        "NCT07677865",
+        "NCT02863419",
+        "NCT07226947",
+        "NCT06387199",
+        "NCT06482411",
+        "NCT03712098",
+        "NCT03466021",
+        "NCT02931370",
+        "NCT03208881",
+        "NCT02501161",
+        "NCT01725126",
+        "NCT03948347",
+        "NCT05136287",
+        "NCT07913685",
+        "NCT03936049",
+        "NCT06438146",
+        "NCT03648554",
+        "NCT07213323",
+        "NCT05205928",
+        "NCT03757130",
+        "NCT02918279",
+        "NCT02911818",
+        "NCT06981936",
+        "NCT02963922",
+        "NCT03225209",
+        "NCT05162183",
+        "NCT03191396",
+        "NCT02453711",
+        "NCT04311411",
+        "NCT00781937",
+        "NCT02527200",
+        "NCT02138045",
+        "NCT02351232",
+        "NCT04137328",
+        "NCT04199728"
+      ],
+      "pages": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=SCALE+AND+liraglutide&format=json&pageSize=100&countTotal=true",
+          "response_sha256": "2ac7871ce297da2daf28501945e05041bcb394a85b8a1bd6d5f81a22f8be9b7f",
+          "records": 97
+        }
+      ],
+      "source_sha256": "ce016b41ff1cf4bc854be510d9b795aaf58e907d63ae91aefc3d442e93b9428a"
+    },
+    {
+      "query": "STEP AND semaglutide",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=STEP+AND+semaglutide&format=json&pageSize=100&countTotal=true",
+      "retrieved": "2026-11-11T17:58:14.815778+00:00",
+      "total": 100,
+      "ids": [
+        "NCT04788511",
+        "NCT04560998",
+        "NCT06885736",
+        "NCT07816744",
+        "NCT07760948",
+        "NCT05569772",
+        "NCT07769047",
+        "NCT03811574",
+        "NCT02254291",
+        "NCT07509112",
+        "NCT05646706",
+        "NCT07092605",
+        "NCT06914102",
+        "NCT04017832",
+        "NCT07859150",
+        "NCT05726227",
+        "NCT06571383",
+        "NCT07390110",
+        "NCT03548987",
+        "NCT07179796",
+        "NCT07859137",
+        "NCT06323161",
+        "NCT06423599",
+        "NCT04109547",
+        "NCT03811561",
+        "NCT06403761",
+        "NCT04880005",
+        "NCT05352815",
+        "NCT05202353",
+        "NCT03021187",
+        "NCT03689374",
+        "NCT07444073",
+        "NCT04892199",
+        "NCT03552757",
+        "NCT05073835",
+        "NCT07859189",
+        "NCT03018028",
+        "NCT07859176",
+        "NCT07926152",
+        "NCT07740291",
+        "NCT02607865",
+        "NCT07859163",
+        "NCT06298799",
+        "NCT06989203",
+        "NCT06449625",
+        "NCT07754045",
+        "NCT07511543",
+        "NCT03611582",
+        "NCT02863328",
+        "NCT07411378",
+        "NCT06289504",
+        "NCT06706284",
+        "NCT03548935",
+        "NCT03061214",
+        "NCT03015220",
+        "NCT06616961",
+        "NCT05813912",
+        "NCT03693430",
+        "NCT06788626",
+        "NCT06640972",
+        "NCT07485062",
+        "NCT07872904",
+        "NCT06982859",
+        "NCT03086330",
+        "NCT03574597",
+        "NCT07319975",
+        "NCT05153564",
+        "NCT07586150",
+        "NCT04873050",
+        "NCT02079870",
+        "NCT06807970",
+        "NCT07874932",
+        "NCT02863419",
+        "NCT07325435",
+        "NCT05040971",
+        "NCT06946628",
+        "NCT02648204",
+        "NCT07057310",
+        "NCT01720446",
+        "NCT06154486",
+        "NCT07891156",
+        "NCT05136287",
+        "NCT06072963",
+        "NCT03136484",
+        "NCT06989177",
+        "NCT04916470",
+        "NCT04074161",
+        "NCT07755085",
+        "NCT06954090",
+        "NCT06318442",
+        "NCT06605703",
+        "NCT05205928",
+        "NCT03191396",
+        "NCT04940078",
+        "NCT06754163",
+        "NCT02022254",
+        "NCT02906930",
+        "NCT05567796",
+        "NCT07101939",
+        "NCT05173714"
+      ],
+      "pages": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=STEP+AND+semaglutide&format=json&pageSize=100&countTotal=true",
+          "response_sha256": "f984ff4ce8baf90ec5f2a5a2aa2978f0570240371ea6bc183bcfb5d9394d73de",
+          "records": 100
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=STEP+AND+semaglutide&format=json&pageSize=100&countTotal=true&pageToken=ZVNj7o2Elu8o3lpyXdC5577umpOQJJxrZPek3fcekA",
+          "response_sha256": "e5660ca1fb1bc482c0112c159084af7c325461ac1624b4de41dd67edef2981b9",
+          "records": 0
+        }
+      ],
+      "source_sha256": "3be39ed1353bb66af2143275f5c4161d13c6fde12e4766816208f78c9e851543"
+    },
+    {
+      "query": "SURMOUNT",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=SURMOUNT&format=json&pageSize=100&countTotal=true",
+      "retrieved": "2026-11-11T17:58:13.800890+00:00",
+      "total": 21,
+      "ids": [
+        "NCT06075667",
+        "NCT06085066",
+        "NCT05024032",
+        "NCT01361074",
+        "NCT05556577",
+        "NCT07639736",
+        "NCT02080897",
+        "NCT07788807",
+        "NCT07817875",
+        "NCT04844918",
+        "NCT05412004",
+        "NCT02278237",
+        "NCT03855449",
+        "NCT04029220",
+        "NCT06047548",
+        "NCT07247084",
+        "NCT05556512",
+        "NCT06439277",
+        "NCT07367399",
+        "NCT06708351",
+        "NCT02281721"
+      ],
+      "pages": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=SURMOUNT&format=json&pageSize=100&countTotal=true",
+          "response_sha256": "49e2a356eda679f5b560628ea945161edca2895e97a9740378296b3ed7e046ed",
+          "records": 21
+        }
+      ],
+      "source_sha256": "5b7306995b427de23de591bdbe777acf9263d657a6158757121ee2d9b96f69a4"
+    }
+  ],
+  "registrations_across_searches": 210,
+  "CENTRAL": {
+    "database": "Cochrane Central Register of Controlled Trials",
+    "archive_date": "2026-09-24",
+    "records": 12597,
+    "saved_search": "Search Manager #3, Trials. Union of the GLP-1 receptor agonist MeSH line and free-text line, with no further design filter. Export split by publication year.",
+    "free_text_query": "(\n  \"Glucagon-Like Peptide-1 Receptor Agonists\"\n  OR \"Glucagon-Like Peptide 1\"\n  OR Liraglutide\n  OR Exenatide\n  OR Semaglutide\n  OR Tirzepatide\n  OR \"GLP-1\"\n  OR \"GLP 1\"\n  OR GLP1\n  OR \"GLP-1R\"\n  OR GLP1R\n  OR \"glucagon-like peptide-1\"\n  OR (incretin AND mimetic*)\n  OR (incretin AND agonist*)\n  OR dulaglutide\n  OR lixisenatide\n  OR albiglutide\n  OR efpeglenatide\n  OR beinaglutide\n  OR orforglipron\n  OR danuglipron\n  OR ecnoglutide\n  OR loxenatide\n  OR taspoglutide\n  OR \"exendin-4\"\n  OR \"exendin 4\"\n  OR AC2993\n  OR \"AC 2993\"\n  OR \"ITCA 650\"\n  OR ITCA650\n  OR NN2211\n  OR \"NN 2211\"\n  OR NN9535\n  OR \"NN 9535\"\n  OR LY2189265\n  OR \"LY 2189265\"\n  OR AVE0010\n  OR \"AVE 0010\"\n  OR GSK716155\n  OR \"GSK 716155\"\n  OR HM11260C\n  OR \"HM 11260C\"\n  OR SAR439977\n  OR \"SAR 439977\"\n  OR LY3502970\n  OR \"LY 3502970\"\n  OR \"PF-06882961\"\n  OR PF06882961\n  OR \"PF 06882961\"\n  OR LY3298176\n  OR \"LY 3298176\"\n  OR XW003\n  OR \"XW 003\"\n  OR PEX168\n  OR \"PEX 168\"\n  OR R1583\n  OR \"R 1583\"\n  OR BIM51077\n  OR \"BIM 51077\"\n  OR Ozempic\n  OR Rybelsus\n  OR Wegovy\n  OR Victoza\n  OR Saxenda\n  OR Trulicity\n  OR Byetta\n  OR Bydureon\n  OR Lyxumia\n  OR Adlyxin\n  OR Tanzeum\n  OR Eperzan\n  OR Mounjaro\n  OR Zepbound\n  OR benaglutide\n  OR pegloxenatide\n  OR lotiglipron\n  OR PF07081532\n  OR \"PF-07081532\"\n  OR \"PF 07081532\"\n  OR supaglutide\n  OR noiiglutide\n  OR RO5073031\n  OR \"RO 5073031\"\n  OR \"RO-5073031\"\n  OR NN9924\n  OR \"NN 9924\"\n  OR NN9536\n  OR \"NN 9536\"\n):ti,ab,kw\n",
+    "join_rule": "Exact own NCT in the RIS journal abbreviation (JA) registry link. Ordinals are one-based. Multiple records for one NCT and the two SURMOUNT-OSA populations are retained explicitly.",
+    "unique_accessions_linked": 31,
+    "native_sha256": "94d087f6d43d643347a3fa0ce4a5b220d6e4ee639dd7db0e90593c9c5c58ec10"
+  },
+  "membership": {
+    "candidates": 31,
+    "registrations": 30,
+    "primary_populations": 28,
+    "withdrawal_populations": 3,
+    "clinical_and_first_registration_posting_cutoff": "2026-10-19",
+    "source_snapshot": "2026-11-11",
+    "documented_rules": "Adult randomized parallel placebo comparison with a phase III component in the stored 30 registrations, named program identity, primary completion and first public registry posting by the cutoff. December ascertainment and reporting outcomes were not used to form the November roster.",
+    "amendment_date": "2026-11-11",
+    "program_candidates_outside_named_roster_with_documented_reasons": [
+      {
+        "registry_id": "NCT04102189",
+        "trial": "STEP TEENS",
+        "reason": "Pediatric/adolescent entry population, not exclusively adults",
+        "source_file": "fontes_registro/NCT04102189.json",
+        "sha256": "704ded9311931ae849d31d59dd9f74497365bde62a5666062de7e43cbfad1db9",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT04102189",
+        "no_outcome_used": true
+      },
+      {
+        "registry_id": "NCT05822830",
+        "trial": "SURMOUNT-5",
+        "reason": "Active-comparator trial without a randomized placebo arm",
+        "source_file": "fontes_registro/NCT05822830.json",
+        "sha256": "96818df30a7662bd6d87e00ac149cf81958be3a3f39df73d56288429d51ea16a",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT05822830",
+        "no_outcome_used": true
+      },
+      {
+        "registry_id": "NCT02918279",
+        "trial": "SCALE adolescent",
+        "reason": "Pediatric/adolescent entry population, not exclusively adults",
+        "source_file": "fontes_registro/NCT02918279.json",
+        "sha256": "91951cbd58cc2a4adbb0cb2d6a1f32256e9bdcef909e76314539d8f96132f9bd",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT02918279",
+        "no_outcome_used": true
+      },
+      {
+        "registry_id": "NCT04775082",
+        "trial": "SCALE Kids",
+        "reason": "Pediatric entry population",
+        "source_file": "fontes_registro/NCT04775082.json",
+        "sha256": "1d1318ad7f397b9d7a63f4bc0bcccbbd0ef7cf396a3780bf0ed2a7c20a766abb",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT04775082",
+        "no_outcome_used": true
+      },
+      {
+        "registry_id": "NCT05726227",
+        "trial": "STEP Young",
+        "reason": "Pediatric entry population",
+        "source_file": "fontes_registro/NCT05726227.json",
+        "sha256": "e107c0f29182456571f5886840738545ae15170af3ee3cb776ebe8e4c13ded0f",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT05726227",
+        "no_outcome_used": true
+      },
+      {
+        "registry_id": "NCT06075667",
+        "trial": "SURMOUNT Adolescents",
+        "reason": "Pediatric/adolescent entry population",
+        "source_file": "fontes_registro/NCT06075667.json",
+        "sha256": "9fb7480064be9233ae71e003f4ef4fa71a6eb0f2e325ea7ca04b58c0231b7a22",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT06075667",
+        "no_outcome_used": true
+      },
+      {
+        "registry_id": "NCT05556512",
+        "trial": "SURMOUNT MMO",
+        "reason": "Primary completion after the retained clinical cutoff; ongoing follow-up",
+        "source_file": "fontes_registro/NCT05556512.json",
+        "sha256": "c0eca881fd9836074f92df2f335fee453d8ad6e71132c76575f3555f35671f76",
+        "source_url": "https://clinicaltrials.gov/api/v2/studies/NCT05556512",
+        "no_outcome_used": true
+      }
+    ]
+  },
+  "source_receipts": {
+    "work/nucleo_verificavel_20261111/core_seeds.py": "de388ba9d9f47cfa916366898ce04b4582ebfa734be0bfb21c115a48033c0e6c",
+    "work/nucleo_verificavel_20261111/fetch_program_metadata.py": "7d188ee6bc2021db47511919a8c93fa4b855000ebbf8d91095166a1f8ec6ad8a",
+    "work/nucleo_verificavel_20261111/build_core.py": "c2bd7cf5908739050139e534b07b9a338fe3debc9643551c243f355c632b8041",
+    "outputs/integracao_nucleo28_2026-11-11/cadastro/CADASTRO_PROGRAMAS_30_REGISTROS.json": "c635788c71eb4d3318d0e2fee30616a8c7104e557b7812c4d929e1184df89a21",
+    "outputs/integracao_nucleo28_2026-11-11/cadastro/consultas_registro/SCALE AND liraglutide.json": "ce016b41ff1cf4bc854be510d9b795aaf58e907d63ae91aefc3d442e93b9428a",
+    "outputs/integracao_nucleo28_2026-11-11/cadastro/consultas_registro/STEP AND semaglutide.json": "3be39ed1353bb66af2143275f5c4161d13c6fde12e4766816208f78c9e851543",
+    "outputs/integracao_nucleo28_2026-11-11/cadastro/consultas_registro/SURMOUNT.json": "5b7306995b427de23de591bdbe777acf9263d657a6158757121ee2d9b96f69a4",
+    "outputs/integracao_nucleo28_2026-11-11/NUCLEO_CONGELADO_28.json": "c6632aaca797c46a540552e56be239afb2ac1b3725dad42cae728df8e44bc36f",
+    "outputs/integracao_nucleo28_2026-11-11/EMENDA_POPULACIONAL_INTEGRADA.json": "eacb6da25984c81502493bbb28829b768512f17e20086582c43c0315d32deb60",
+    "outputs/integracao_nucleo28_2026-11-11/cadastro/olddecisions_agent.json": "50f670d0fd880da1a65df55831d907d0c78de5872d899cadcd848aa3790f60a6",
+    "outputs/integracao_nucleo28_2026-11-11/cadastro/EXCLUSOES_PROGRAMATICAS_EXPLICITAS.json": "c97ed2027759f30841d44357fd7bb940b2f436a6862d4721630b2d09549d96b0",
+    "outputs/integracao_nucleo28_2026-11-11/plano/PROTOCOLO_NUCLEO_V2_RATIFICADO.json": "9f1058cc593bec17f048ab89db16ef35eaf5573e171398cd1d964251b6e866ba",
+    "outputs/exportacoes_2026-09-24/central_completo_12597.ris": "94d087f6d43d643347a3fa0ce4a5b220d6e4ee639dd7db0e90593c9c5c58ec10",
+    "outputs/exportacoes_2026-09-24/central_production_manifest.json": "c51676bcaf0db8c001d93827762b04e43ce4f11938ba76b836f02053bde08ac9",
+    "outputs/consultas_institucionais_2026-09-21/central_texto_livre.txt": "5609054dab35e2386e483ca4f2ad1e50c51bf5b5ae8a4d3925ef69a45ead7b31"
+  },
+  "candidates": [
+    {
+      "trial_population": "SCALE Maintenance",
+      "registry_id": "NCT00781937",
+      "study_url": "https://clinicaltrials.gov/study/NCT00781937",
+      "historical_seed_name": "SCALE Maintenance",
+      "prior_unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "program": "SCALE",
+      "central_occurrences": [
+        {
+          "accession": "CN-02038012",
+          "ordinal": 11467,
+          "journal_field": "https://clinicaltrials.gov/show/NCT00781937"
+        }
+      ],
+      "keyword_query_matches": [
+        "SCALE AND liraglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "Comparison of Liraglutide Versus Placebo in Weight Loss Maintenance in Obese Subjects: SCALE - Maintenance",
+        "url": "https://clinicaltrials.gov/study/NCT00781937"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.692215+00:00",
+      "registry_snapshot_sha256": "b23cf18c1ec1e4c5117d5d5d311e6c6701b44251b4faac3fb11afe0efab8dfc3",
+      "registered_first_post": "2008-10-29",
+      "actual_primary_completion": "2010-09-01",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the screening BMI rule before a dietary run-in.",
+      "status": "included_by_author_ratified_population_amendment",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SCALE Obesity and Prediabetes",
+      "registry_id": "NCT01272219",
+      "study_url": "https://clinicaltrials.gov/study/NCT01272219",
+      "historical_seed_name": "SCALE Obesity and Prediabetes",
+      "prior_unit_id": "NCT01272219:CANDIDATE_BLOCK",
+      "program": "SCALE",
+      "central_occurrences": [
+        {
+          "accession": "CN-02038954",
+          "ordinal": 11780,
+          "journal_field": "https://clinicaltrials.gov/show/NCT01272219"
+        },
+        {
+          "accession": "CN-01369463",
+          "ordinal": 12113,
+          "journal_field": "https://clinicaltrials.gov/show/NCT01272219"
+        }
+      ],
+      "keyword_query_matches": [
+        "SCALE AND liraglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "Effect of Liraglutide on Body Weight in Non-diabetic Obese Subjects or Overweight Subjects With Co-morbidities: SCALE™ - Obesity and Pre-diabetes",
+        "url": "https://clinicaltrials.gov/study/NCT01272219"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.541059+00:00",
+      "registry_snapshot_sha256": "21702097e88e9026d53efb53aa9e6c264841c43a86ec96498183bc7b4807b152",
+      "registered_first_post": "2011-01-07",
+      "actual_primary_completion": "2013-03-18",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SCALE Diabetes",
+      "registry_id": "NCT01272232",
+      "study_url": "https://clinicaltrials.gov/study/NCT01272232",
+      "historical_seed_name": "SCALE Diabetes",
+      "prior_unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "program": "SCALE",
+      "central_occurrences": [
+        {
+          "accession": "CN-02038817",
+          "ordinal": 11615,
+          "journal_field": "https://clinicaltrials.gov/show/NCT01272232"
+        }
+      ],
+      "keyword_query_matches": [
+        "SCALE AND liraglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "Effect of Liraglutide on Body Weight in Overweight or Obese Subjects With Type 2 Diabetes: SCALE™ - Diabetes",
+        "url": "https://clinicaltrials.gov/study/NCT01272232"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.730580+00:00",
+      "registry_snapshot_sha256": "d2d387fac83bcf45d6f679457d5d31692df38014562f06c16db745dc8d22a139",
+      "registered_first_post": "2011-01-07",
+      "actual_primary_completion": "2013-01-01",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SCALE Sleep Apnea",
+      "registry_id": "NCT01557166",
+      "study_url": "https://clinicaltrials.gov/study/NCT01557166",
+      "historical_seed_name": "SCALE Sleep Apnoea",
+      "prior_unit_id": "NCT01557166:CANDIDATE_BLOCK",
+      "program": "SCALE",
+      "central_occurrences": [
+        {
+          "accession": "CN-02038016",
+          "ordinal": 11691,
+          "journal_field": "https://clinicaltrials.gov/show/NCT01557166"
+        }
+      ],
+      "keyword_query_matches": [
+        "SCALE AND liraglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "Effect of Liraglutide in Obese Subjects With Moderate or Severe Obstructive Sleep Apnoea: SCALE™ - Sleep Apnoea",
+        "url": "https://clinicaltrials.gov/study/NCT01557166"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.533972+00:00",
+      "registry_snapshot_sha256": "8a1c86ea7617b0b40e9697e3efdefa271b83b534e36b836ca1f94f0fa0715031",
+      "registered_first_post": "2012-03-19",
+      "actual_primary_completion": "2013-06-01",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SCALE Insulin",
+      "registry_id": "NCT02963922",
+      "study_url": "https://clinicaltrials.gov/study/NCT02963922",
+      "historical_seed_name": "SCALE Insulin",
+      "prior_unit_id": "NCT02963922:CANDIDATE_BLOCK",
+      "program": "SCALE",
+      "central_occurrences": [
+        {
+          "accession": "CN-01560002",
+          "ordinal": 11776,
+          "journal_field": "https://clinicaltrials.gov/show/NCT02963922"
+        }
+      ],
+      "keyword_query_matches": [
+        "SCALE AND liraglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "SCALE™ Insulin",
+        "url": "https://clinicaltrials.gov/study/NCT02963922"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.804420+00:00",
+      "registry_snapshot_sha256": "ed2269601f4d304166e4847b1db9cd04ad3121815f91a068d8321a1a24b4f8d1",
+      "registered_first_post": "2016-11-15",
+      "actual_primary_completion": "2018-09-10",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SCALE IBT",
+      "registry_id": "NCT02963935",
+      "study_url": "https://clinicaltrials.gov/study/NCT02963935",
+      "historical_seed_name": "SCALE IBT",
+      "prior_unit_id": "NCT02963935:CANDIDATE_BLOCK",
+      "program": "SCALE",
+      "central_occurrences": [
+        {
+          "accession": "CN-01560003",
+          "ordinal": 11353,
+          "journal_field": "https://clinicaltrials.gov/show/NCT02963935"
+        }
+      ],
+      "keyword_query_matches": [
+        "SCALE AND liraglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "SCALE™ IBT",
+        "url": "https://clinicaltrials.gov/study/NCT02963935"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.880536+00:00",
+      "registry_snapshot_sha256": "eb68651041b9219cefbb178afbed7a4821031011454da520d3aed20bb6132b88",
+      "registered_first_post": "2016-11-15",
+      "actual_primary_completion": "2018-05-23",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 1",
+      "registry_id": "NCT03548935",
+      "study_url": "https://clinicaltrials.gov/study/NCT03548935",
+      "historical_seed_name": "STEP 1",
+      "prior_unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01660128",
+          "ordinal": 10807,
+          "journal_field": "https://clinicaltrials.gov/show/NCT03548935"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity",
+        "url": "https://clinicaltrials.gov/study/NCT03548935"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.906340+00:00",
+      "registry_snapshot_sha256": "b777de8c925a52ae6159625dc231a30c330b6de44eb80b694413955322a26375",
+      "registered_first_post": "2018-06-07",
+      "actual_primary_completion": "2020-03-30",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 2",
+      "registry_id": "NCT03552757",
+      "study_url": "https://clinicaltrials.gov/study/NCT03552757",
+      "historical_seed_name": "STEP 2",
+      "prior_unit_id": "NCT03552757:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01660227",
+          "ordinal": 10932,
+          "journal_field": "https://clinicaltrials.gov/show/NCT03552757"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP 2",
+        "url": "https://clinicaltrials.gov/study/NCT03552757"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:49.966114+00:00",
+      "registry_snapshot_sha256": "be5690bcdccbd38131152d196fc2eaf273e05a70ac0bafb26212a738e1245ef7",
+      "registered_first_post": "2018-06-12",
+      "actual_primary_completion": "2020-03-24",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 3",
+      "registry_id": "NCT03611582",
+      "study_url": "https://clinicaltrials.gov/study/NCT03611582",
+      "historical_seed_name": "STEP 3",
+      "prior_unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01661728",
+          "ordinal": 10946,
+          "journal_field": "https://clinicaltrials.gov/show/NCT03611582"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP 3",
+        "url": "https://clinicaltrials.gov/study/NCT03611582"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.226634+00:00",
+      "registry_snapshot_sha256": "e726c472a797be8e35ac5ed2735961b47eb974e52a965c723031e9e593016466",
+      "registered_first_post": "2018-08-02",
+      "actual_primary_completion": "2020-03-18",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 4",
+      "registry_id": "NCT03548987",
+      "study_url": "https://clinicaltrials.gov/study/NCT03548987",
+      "historical_seed_name": "STEP 4",
+      "prior_unit_id": null,
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01660129",
+          "ordinal": 10776,
+          "journal_field": "https://clinicaltrials.gov/show/NCT03548987"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP 4",
+        "url": "https://clinicaltrials.gov/study/NCT03548987"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.223409+00:00",
+      "registry_snapshot_sha256": "d07c2f12cbb4b742d4ad1f03e4f9bf12e2fbb4b1f17bf581fe79860759d2f836",
+      "registered_first_post": "2018-06-07",
+      "actual_primary_completion": "2020-02-22",
+      "prior_withdrawal_decisions": [
+        {
+          "record": "REGISTRO-BIB:CENTRAL:CN-01660129",
+          "date": "2026-10-24"
+        }
+      ],
+      "decision": "Withdrawal after 20 weeks of active treatment. Complementary only.",
+      "status": "complementary_withdrawal",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 5",
+      "registry_id": "NCT03693430",
+      "study_url": "https://clinicaltrials.gov/study/NCT03693430",
+      "historical_seed_name": "STEP 5",
+      "prior_unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01663815",
+          "ordinal": 10982,
+          "journal_field": "https://clinicaltrials.gov/show/NCT03693430"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP 5",
+        "url": "https://clinicaltrials.gov/study/NCT03693430"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.129429+00:00",
+      "registry_snapshot_sha256": "77c767a0e6a43c2d6c57ca972a1f4a69a2d729042b1dc602c6ce1e77540d7d84",
+      "registered_first_post": "2018-10-03",
+      "actual_primary_completion": "2021-01-29",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 6",
+      "registry_id": "NCT03811574",
+      "study_url": "https://clinicaltrials.gov/study/NCT03811574",
+      "historical_seed_name": "STEP 6",
+      "prior_unit_id": "NCT03811574:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01795985",
+          "ordinal": 10785,
+          "journal_field": "https://clinicaltrials.gov/show/NCT03811574"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "STEP 6: Research Study Investigating How Well Semaglutide Works in People Living With Overweight or Obesity",
+        "url": "https://clinicaltrials.gov/study/NCT03811574"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.179696+00:00",
+      "registry_snapshot_sha256": "270caa7eadd17991e8c6e334e90a129afdaa6056fa1ba6884d12f180d07b42c9",
+      "registered_first_post": "2019-01-22",
+      "actual_primary_completion": "2020-11-20",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 7",
+      "registry_id": "NCT04251156",
+      "study_url": "https://clinicaltrials.gov/study/NCT04251156",
+      "historical_seed_name": "STEP 7",
+      "prior_unit_id": "NCT04251156:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02079963",
+          "ordinal": 10844,
+          "journal_field": "https://clinicaltrials.gov/study/NCT04251156"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "referencesModule.references",
+        "text": "Mu Y, Bao X, Eliaschewitz FG, Hansen MR, Kim BT, Koroleva A, Ma RCW, Yang T, Zu N, Liu M; STEP 7 Study Group. Efficacy and safety of once weekly semaglutide 2.4 mg for weight management in a predominantly east Asian population with overweight or obesity (STEP 7): a double-blind, multicentre, randomised controlled trial. Lancet Diabetes Endocrinol. 2024 Mar;12(3):184-195. doi: 10.1016/S2213-8587(23)00388-1. Epub 2024 Feb 5.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38330988/"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.214750+00:00",
+      "registry_snapshot_sha256": "5e042abdcb7c4e720f0aad7e6279939440b56ff224448dd92fcc3bb7f7483195",
+      "registered_first_post": "2020-01-31",
+      "actual_primary_completion": "2022-08-23",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 8",
+      "registry_id": "NCT04074161",
+      "study_url": "https://clinicaltrials.gov/study/NCT04074161",
+      "historical_seed_name": "STEP 8",
+      "prior_unit_id": "NCT04074161:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-01983903",
+          "ordinal": 10528,
+          "journal_field": "https://clinicaltrials.gov/show/NCT04074161"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP 8",
+        "url": "https://clinicaltrials.gov/study/NCT04074161"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.373938+00:00",
+      "registry_snapshot_sha256": "01ec0ebb5baedd769e4d03bdeb27faf6ea2ac0584e3c7ced13774d374d5c7f40",
+      "registered_first_post": "2019-08-29",
+      "actual_primary_completion": "2021-03-27",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 9",
+      "registry_id": "NCT05064735",
+      "study_url": "https://clinicaltrials.gov/study/NCT05064735",
+      "historical_seed_name": "STEP 9",
+      "prior_unit_id": "NCT05064735:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02331941",
+          "ordinal": 10811,
+          "journal_field": "https://clinicaltrials.gov/study/NCT05064735"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "referencesModule.references",
+        "text": "Bliddal H, Bays H, Czernichow S, Udden Hemmingsson J, Hjelmesaeth J, Hoffmann Morville T, Koroleva A, Skov Neergaard J, Velez Sanchez P, Wharton S, Wizert A, Kristensen LE; STEP 9 Study Group. Once-Weekly Semaglutide in Persons with Obesity and Knee Osteoarthritis. N Engl J Med. 2024 Oct 31;391(17):1573-1583. doi: 10.1056/NEJMoa2403664.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39476339/"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.555704+00:00",
+      "registry_snapshot_sha256": "6a185d3974eda303e1c1ded6df10427bffc624ccfe0a1892a303724045702bf1",
+      "registered_first_post": "2021-10-01",
+      "actual_primary_completion": "2023-07-24",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 10",
+      "registry_id": "NCT05040971",
+      "study_url": "https://clinicaltrials.gov/study/NCT05040971",
+      "historical_seed_name": "STEP 10",
+      "prior_unit_id": "NCT05040971:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02307836",
+          "ordinal": 10823,
+          "journal_field": "https://clinicaltrials.gov/study/NCT05040971"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP 10",
+        "url": "https://clinicaltrials.gov/study/NCT05040971"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.548071+00:00",
+      "registry_snapshot_sha256": "987ea24a2b79722666d5e96d4ee971a33e80efec37fe3fe1b1490c3105b2aeed",
+      "registered_first_post": "2021-09-10",
+      "actual_primary_completion": "2023-01-06",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 11",
+      "registry_id": "NCT04998136",
+      "study_url": "https://clinicaltrials.gov/study/NCT04998136",
+      "historical_seed_name": "STEP 11",
+      "prior_unit_id": "NCT04998136:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02306999",
+          "ordinal": 10974,
+          "journal_field": "https://clinicaltrials.gov/study/NCT04998136"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "referencesModule.references",
+        "text": "Lim S, Buranapin S, Bao X, Quiroga M, Park KH, Kang JH, Rinnov AR, Suwanagool A. Once-weekly semaglutide 2.4 mg in an Asian population with obesity, defined as BMI >/=25 kg/m2, in South Korea and Thailand (STEP 11): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet Diabetes Endocrinol. 2025 Oct;13(10):838-847. doi: 10.1016/S2213-8587(25)00164-0. Epub 2025 Aug 15.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40825340/"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:02:55.349839+00:00",
+      "registry_snapshot_sha256": "95c32ca27cf86c589fb5b8cba3445aa5779af87801523c48d77f561a42981fe4",
+      "registered_first_post": "2021-08-10",
+      "actual_primary_completion": "2023-10-16",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP 12",
+      "registry_id": "NCT06041217",
+      "study_url": "https://clinicaltrials.gov/study/NCT06041217",
+      "historical_seed_name": "STEP 12",
+      "prior_unit_id": "NCT06041217:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02599666",
+          "ordinal": 10552,
+          "journal_field": "https://clinicaltrials.gov/study/NCT06041217"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "referencesModule.references",
+        "text": "Guo L, Bao X, Huang KC, Kolnes KJ, Laugesen C, Lu Y, Luo B, Yuan G, Kushner RF. Efficacy and safety of once-weekly semaglutide 2.4 mg in Chinese adults with overweight or obesity (STEP 12): a randomised, double-blind, placebo-controlled, multicentre, phase 3b trial. Lancet Diabetes Endocrinol. 2026 Aug 10:S2213-8587(26)00133-6. doi: 10.1016/S2213-8587(26)00133-6. Online ahead of print.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42575111/"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.439701+00:00",
+      "registry_snapshot_sha256": "abd1ae950f6dcc5040ce822e4e6da7997892407c0652c63513df5fc48fbb1ec8",
+      "registered_first_post": "2023-09-18",
+      "actual_primary_completion": "2025-04-02",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the trial’s local BMI criteria.",
+      "status": "included_by_author_ratified_population_amendment",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP UP",
+      "registry_id": "NCT05646706",
+      "study_url": "https://clinicaltrials.gov/study/NCT05646706",
+      "historical_seed_name": "STEP UP",
+      "prior_unit_id": "NCT05646706:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02505778",
+          "ordinal": 10815,
+          "journal_field": "https://clinicaltrials.gov/study/NCT05646706"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "A Research Study to See How Semaglutide Helps People With Excess Weight, Lose Weight (STEP UP)",
+        "url": "https://clinicaltrials.gov/study/NCT05646706"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.749509+00:00",
+      "registry_snapshot_sha256": "706e02cbc04b7a702eeadd4f69d3c3c344c1e7e052658289c94d2b8723d283c1",
+      "registered_first_post": "2022-12-12",
+      "actual_primary_completion": "2024-10-30",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP UP T2D",
+      "registry_id": "NCT05649137",
+      "study_url": "https://clinicaltrials.gov/study/NCT05649137",
+      "historical_seed_name": "STEP UP T2D",
+      "prior_unit_id": "NCT05649137:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02505844",
+          "ordinal": 10638,
+          "journal_field": "https://clinicaltrials.gov/study/NCT05649137"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "referencesModule.references",
+        "text": "Lingvay I, Bergenheim SJ, Buse JB, Freitas P, Garvey WT, Harder-Lauridsen NM, Rosenstock J, Sahu K, Wharton S; STEP UP T2D trial group. Once-weekly semaglutide 7.2 mg in adults with obesity and type 2 diabetes (STEP UP T2D): a randomised, controlled, phase 3b trial. Lancet Diabetes Endocrinol. 2025 Nov;13(11):935-948. doi: 10.1016/S2213-8587(25)00225-6. Epub 2025 Sep 14.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40961953/"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.597549+00:00",
+      "registry_snapshot_sha256": "918f146c641e51a019d61bc4d0b8abfb67641ebe077fcb0a3a3f0817db921217",
+      "registered_first_post": "2022-12-13",
+      "actual_primary_completion": "2024-10-28",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP HFpEF",
+      "registry_id": "NCT04788511",
+      "study_url": "https://clinicaltrials.gov/study/NCT04788511",
+      "historical_seed_name": "STEP HFpEF",
+      "prior_unit_id": "NCT04788511:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02249716",
+          "ordinal": 10814,
+          "journal_field": "https://clinicaltrials.gov/study/NCT04788511"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP-HFpEF",
+        "url": "https://clinicaltrials.gov/study/NCT04788511"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.823279+00:00",
+      "registry_snapshot_sha256": "3416ed73828fcf1d883300fe819cb301f6ba1be7113aab778870ee5e2e5e7a6b",
+      "registered_first_post": "2021-03-09",
+      "actual_primary_completion": "2023-04-18",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "STEP HFpEF DM",
+      "registry_id": "NCT04916470",
+      "study_url": "https://clinicaltrials.gov/study/NCT04916470",
+      "historical_seed_name": "STEP HFpEF DM",
+      "prior_unit_id": "NCT04916470:CANDIDATE_BLOCK",
+      "program": "STEP",
+      "central_occurrences": [
+        {
+          "accession": "CN-02278209",
+          "ordinal": 10972,
+          "journal_field": "https://clinicaltrials.gov/study/NCT04916470"
+        }
+      ],
+      "keyword_query_matches": [
+        "STEP AND semaglutide"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "STEP HFpEF DM",
+        "url": "https://clinicaltrials.gov/study/NCT04916470"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.067059+00:00",
+      "registry_snapshot_sha256": "5c4d636a9361fc96826e465884cae3d2711094190ee8958b32343b61d084dcfd",
+      "registered_first_post": "2021-06-07",
+      "actual_primary_completion": "2023-10-11",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-1",
+      "registry_id": "NCT04184622",
+      "study_url": "https://clinicaltrials.gov/study/NCT04184622",
+      "historical_seed_name": "SURMOUNT-1",
+      "prior_unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02004466",
+          "ordinal": 3890,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT04184622"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "identificationModule.officialTitle",
+        "text": "Efficacy and Safety of Tirzepatide Once Weekly in Participants Without Type 2 Diabetes Who Have Obesity or Are Overweight With Weight- Related Comorbidities: A Randomized, Double-Blind, Placebo-Controlled Trial (SURMOUNT-1)",
+        "url": "https://clinicaltrials.gov/study/NCT04184622"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.822765+00:00",
+      "registry_snapshot_sha256": "9b586efb74472f517ece25147280f5d64ed2ce8fe098d523e29f2ceb0f55ad65",
+      "registered_first_post": "2019-12-03",
+      "actual_primary_completion": "2022-04-01",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-2",
+      "registry_id": "NCT04657003",
+      "study_url": "https://clinicaltrials.gov/study/NCT04657003",
+      "historical_seed_name": "SURMOUNT-2",
+      "prior_unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02200130",
+          "ordinal": 3895,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT04657003"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "identificationModule.officialTitle",
+        "text": "Efficacy and Safety of Tirzepatide Once Weekly in Participants With Type 2 Diabetes Who Have Obesity or Are Overweight: A Randomized, Double-Blind, Placebo-Controlled Trial (SURMOUNT-2)",
+        "url": "https://clinicaltrials.gov/study/NCT04657003"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.959301+00:00",
+      "registry_snapshot_sha256": "48ce1f251ec59dc4ccd54587f889701b7e4fd2b062d44f7abf9888b82d93d28a",
+      "registered_first_post": "2020-12-07",
+      "actual_primary_completion": "2023-03-16",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-3",
+      "registry_id": "NCT04657016",
+      "study_url": "https://clinicaltrials.gov/study/NCT04657016",
+      "historical_seed_name": "SURMOUNT-3",
+      "prior_unit_id": "NCT04657016:CANDIDATE_BLOCK",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02200131",
+          "ordinal": 3894,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT04657016"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "identificationModule.officialTitle",
+        "text": "Efficacy and Safety of Tirzepatide Once Weekly Versus Placebo After an Intensive Lifestyle Program in Participants Without Type 2 Diabetes Who Have Obesity or Are Overweight With Weight-Related Comorbidities: A Randomized, Double Blind, Placebo-Controlled Trial (SURMOUNT-3)",
+        "url": "https://clinicaltrials.gov/study/NCT04657016"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:50.978291+00:00",
+      "registry_snapshot_sha256": "618d87c596993e794fbc74fa221523706c19694b6e76c4c532d9dbfb5f30f394",
+      "registered_first_post": "2020-12-07",
+      "actual_primary_completion": "2023-04-20",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the screening BMI rule before a dietary run-in.",
+      "status": "included_by_author_ratified_population_amendment",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-4",
+      "registry_id": "NCT04660643",
+      "study_url": "https://clinicaltrials.gov/study/NCT04660643",
+      "historical_seed_name": "SURMOUNT-4",
+      "prior_unit_id": null,
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02200179",
+          "ordinal": 3905,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT04660643"
+        }
+      ],
+      "keyword_query_matches": [],
+      "identity_evidence": {
+        "field": "identificationModule.officialTitle",
+        "text": "Efficacy and Safety of Tirzepatide Once Weekly Versus Placebo for Maintenance of Weight Loss in Participants Without Type 2 Diabetes Who Have Obesity or Are Overweight With Weight-Related Comorbidities: A Randomized, Double-Blind, Placebo-Controlled Trial (SURMOUNT-4)",
+        "url": "https://clinicaltrials.gov/study/NCT04660643"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.071656+00:00",
+      "registry_snapshot_sha256": "db1ddaee85eddce9669b4191498a65391593071bb26724944d238c9478712167",
+      "registered_first_post": "2020-12-09",
+      "actual_primary_completion": "2023-04-25",
+      "prior_withdrawal_decisions": [
+        {
+          "record": "REGISTRO-BIB:CENTRAL:CN-02200179",
+          "date": "2026-10-24"
+        }
+      ],
+      "decision": "Withdrawal after 36 weeks of active treatment. Complementary only.",
+      "status": "complementary_withdrawal",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-CN",
+      "registry_id": "NCT05024032",
+      "study_url": "https://clinicaltrials.gov/study/NCT05024032",
+      "historical_seed_name": "SURMOUNT-CN",
+      "prior_unit_id": "NCT05024032:CANDIDATE_BLOCK",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02299774",
+          "ordinal": 3902,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT05024032"
+        }
+      ],
+      "keyword_query_matches": [
+        "SURMOUNT"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.briefTitle",
+        "text": "A Study of Tirzepatide (LY3298176) in Chinese Participants Without Type 2 Diabetes Who Have Obesity or Overweight (SURMOUNT-CN)",
+        "url": "https://clinicaltrials.gov/study/NCT05024032"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.050059+00:00",
+      "registry_snapshot_sha256": "658388b99e7a92211b03bfc7ba7141a1a543622a092608729fbbfa9a1e4ebf0d",
+      "registered_first_post": "2021-08-27",
+      "actual_primary_completion": "2022-12-27",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the trial’s local BMI criteria.",
+      "status": "included_by_author_ratified_population_amendment",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-J",
+      "registry_id": "NCT04844918",
+      "study_url": "https://clinicaltrials.gov/study/NCT04844918",
+      "historical_seed_name": "SURMOUNT-J",
+      "prior_unit_id": "NCT04844918:CANDIDATE_BLOCK",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02252458",
+          "ordinal": 3881,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT04844918"
+        }
+      ],
+      "keyword_query_matches": [
+        "SURMOUNT"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.officialTitle",
+        "text": "Efficacy and Safety of Once-Weekly Tirzepatide in Participants With Obesity Disease: A Randomized, Double-Blind, Placebo-Controlled Trial (SURMOUNT-J)",
+        "url": "https://clinicaltrials.gov/study/NCT04844918"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.197889+00:00",
+      "registry_snapshot_sha256": "08f2d8249811b332210f17cc2507efbffcc1ca14ae1369cd4d05b290e34495d3",
+      "registered_first_post": "2021-04-14",
+      "actual_primary_completion": "2023-06-24",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    },
+    {
+      "trial_population": "SURMOUNT-OSA GPI1",
+      "registry_id": "NCT05412004",
+      "study_url": "https://clinicaltrials.gov/study/NCT05412004",
+      "historical_seed_name": "SURMOUNT-OSA",
+      "prior_unit_id": "NCT05412004:GPI1",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02402364",
+          "ordinal": 3907,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT05412004"
+        }
+      ],
+      "keyword_query_matches": [
+        "SURMOUNT"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "SURMOUNT-OSA",
+        "url": "https://clinicaltrials.gov/study/NCT05412004"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.347728+00:00",
+      "registry_snapshot_sha256": "cda5456a3116d907c23541f8e731e8505eb6ab5e378b66795ead88061200f2d3",
+      "registered_first_post": "2022-06-09",
+      "actual_primary_completion": "2024-03-12",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": "Independently randomized GPI1 and GPI2 under a common registration."
+    },
+    {
+      "trial_population": "SURMOUNT-OSA GPI2",
+      "registry_id": "NCT05412004",
+      "study_url": "https://clinicaltrials.gov/study/NCT05412004",
+      "historical_seed_name": "SURMOUNT-OSA",
+      "prior_unit_id": "NCT05412004:GPI2",
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02402364",
+          "ordinal": 3907,
+          "journal_field": "https://clinicaltrials.gov/ct2/show/NCT05412004"
+        }
+      ],
+      "keyword_query_matches": [
+        "SURMOUNT"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.acronym",
+        "text": "SURMOUNT-OSA",
+        "url": "https://clinicaltrials.gov/study/NCT05412004"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.347728+00:00",
+      "registry_snapshot_sha256": "cda5456a3116d907c23541f8e731e8505eb6ab5e378b66795ead88061200f2d3",
+      "registered_first_post": "2022-06-09",
+      "actual_primary_completion": "2024-03-12",
+      "prior_withdrawal_decisions": [],
+      "decision": "Included under the previously documented eligibility decision.",
+      "status": "included_by_reused_prior_membership",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": "Independently randomized GPI1 and GPI2 under a common registration."
+    },
+    {
+      "trial_population": "SURMOUNT-MAINTAIN",
+      "registry_id": "NCT06047548",
+      "study_url": "https://clinicaltrials.gov/study/NCT06047548",
+      "historical_seed_name": "SURMOUNT-MAINTAIN",
+      "prior_unit_id": null,
+      "program": "SURMOUNT",
+      "central_occurrences": [
+        {
+          "accession": "CN-02598634",
+          "ordinal": 3917,
+          "journal_field": "https://clinicaltrials.gov/study/NCT06047548"
+        }
+      ],
+      "keyword_query_matches": [
+        "SURMOUNT"
+      ],
+      "identity_evidence": {
+        "field": "identificationModule.officialTitle",
+        "text": "A Phase 3b, Randomized Controlled Study to Evaluate the Efficacy and Safety of Tirzepatide Once Weekly 5 mg and/or Maximum Tolerated Dose Versus Placebo for Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight With Weight-Related Comorbidities (SURMOUNT-MAINTAIN)",
+        "url": "https://clinicaltrials.gov/study/NCT06047548"
+      },
+      "identity_source_retrieved_utc": "2026-11-11T18:01:51.241881+00:00",
+      "registry_snapshot_sha256": "ed28345509adca2b679efdb3ad3a61053655e48413b9aa9f2e46d73828b890cc",
+      "registered_first_post": "2023-09-21",
+      "actual_primary_completion": "2026-01-20",
+      "prior_withdrawal_decisions": [
+        {
+          "record": "REGISTRO-BIB:CENTRAL:CN-02598634",
+          "date": "2026-10-24"
+        },
+        {
+          "record": "REGISTRO-BIB:PUBMED:42119587",
+          "date": "2026-10-24"
+        }
+      ],
+      "decision": "Withdrawal after 60 weeks of active treatment. Complementary only.",
+      "status": "complementary_withdrawal",
+      "nominal_list_first_nomination_source": "Not recorded per candidate.",
+      "two_population_basis": null
+    }
+  ]
+}

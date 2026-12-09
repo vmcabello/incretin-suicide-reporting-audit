@@ -1,0 +1,1174 @@
+{
+  "baseline_sha256": "40639aba0427e478d027e09890b1b6039162765b2f7c9e185759cd9efdf3e805",
+  "scope": "Current term-level evidence for every positive attempt position, including the source review of SURMOUNT-J.",
+  "positions": [
+    {
+      "judgment_id": "CJ28-ee24fa1d9d9fa0722ab7",
+      "unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 212
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 210
+        }
+      ],
+      "source_label_or_basis": "Explicit trial-wide safety statement covering attempts.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1923 v3.0, 31/10/2013 (28e001e7898d9b2388.pdf), PDF pp. 89, 97, 165–166 e 237–240, disposição, EA fatais e §12.6.8. Wadden et al. 2013 (761ed5f7baa578ebf3.pdf), PDF pp. 2–3 e 5, métodos, Figura 1 e segurança."
+    },
+    {
+      "judgment_id": "CJ28-1bb5d1882041f98c40a6",
+      "unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 212
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 210
+        }
+      ],
+      "source_label_or_basis": "Explicit trial-wide safety statement covering attempts.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1923 v3.0 de 31/10/2013 (28e001e7898d9b2388.pdf), PDF pp. 97, 155, 165–166, 237–240, 543 (SAS, §12.3.1, §12.6.8 e janelas de segurança). Wadden et al. 2013 (761ed5f7baa578ebf3.pdf), PDF pp. 3 e 5, fluxo e relato de segurança."
+    },
+    {
+      "judgment_id": "CJ28-6c6bb8ca52d0e4b29087",
+      "unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 212
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 210
+        }
+      ],
+      "source_label_or_basis": "Explicit trial-wide safety statement covering attempts.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1923 v3.0, 31/10/2013 (28e001e7898d9b2388.pdf), PDF pp. 89, 97, 165–166 e 237–240, disposição, EA fatais e §12.6.8. Wadden et al. 2013 (761ed5f7baa578ebf3.pdf), PDF pp. 2–3 e 5, métodos, Figura 1 e segurança."
+    },
+    {
+      "judgment_id": "CJ28-587160930ad85d98db28",
+      "unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 212
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 210
+        }
+      ],
+      "source_label_or_basis": "Explicit trial-wide safety statement covering attempts.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1923 v3.0 de 31/10/2013 (28e001e7898d9b2388.pdf), PDF pp. 97, 155, 165–166, 237–240, 543 (SAS, §12.3.1, §12.6.8 e janelas de segurança). Wadden et al. 2013 (761ed5f7baa578ebf3.pdf), PDF pp. 3 e 5, fluxo e relato de segurança."
+    },
+    {
+      "judgment_id": "CJ28-713d1980e84e7d4b0461",
+      "unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 422
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "n": 0,
+          "N": 210
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 212
+        }
+      ],
+      "source_label_or_basis": "Trial-wide statement covering suicidal ideation or behavior AEs after exposure.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1922 v1.0 de 28/10/2013 (1e09dc2a545d683fea.pdf), PDF pp. 195 (janelas), 203 (observação de retirados), 299–302 (§12.6.4.2 e Tabelas 12–58–59). Davies et al. 2015 (c0622c3d1c810fde08.pdf), PDF p. 4, Figura 1 e braços."
+    },
+    {
+      "judgment_id": "CJ28-a5ee760b7d40dde33ddb",
+      "unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 422
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "n": 0,
+          "N": 210
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 212
+        }
+      ],
+      "source_label_or_basis": "Trial-wide statement covering suicidal ideation or behavior AEs after exposure.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1922 v1.0 de 28/10/2013 (1e09dc2a545d683fea.pdf), PDF pp. 195 (janelas), 203 (observação de retirados), 299–302 (§12.6.4.2 e Tabelas 12–58–59). Davies et al. 2015 (c0622c3d1c810fde08.pdf), PDF p. 4, Figura 1 e braços."
+    },
+    {
+      "judgment_id": "CJ28-042dc0eb39d1f6c83970",
+      "unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 422
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "n": 0,
+          "N": 210
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 212
+        }
+      ],
+      "source_label_or_basis": "Trial-wide statement covering suicidal ideation or behavior AEs after exposure.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-1922 v1.0 de 28/10/2013 (1e09dc2a545d683fea.pdf), PDF pp. 195 (janelas), 203 (observação de retirados), 299–302 (§12.6.4.2 e Tabelas 12–58–59). Davies et al. 2015 (c0622c3d1c810fde08.pdf), PDF p. 4, Figura 1 e braços."
+    },
+    {
+      "judgment_id": "CJ28-17aa9bc524cd9e3129e5",
+      "unit_id": "NCT01557166:CANDIDATE_BLOCK",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 176
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 179
+        }
+      ],
+      "source_label_or_basis": "Exhaustive AE account and trial assignment of case narratives.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-3970 v1.0, 15/10/2013 (2444875b096f6f124b.pdf), PDF pp. 69–70, 113, 186–187 e 191–192, visitas e aferição fora da janela de EA emergentes em retirados, e p. 848, Tabela 14.3.1.9, enumeração de EA após retirada. CSR, PDF pp. 243–246 e 274 (Tabelas 12–38/39 e §12.6.4). O’Neil et al. 2017 (DOI 10.1111/dom.12963), Tabela S2, pp. 3–4 (6eec09871120f9875d.png e b8da239ce1a4894023.png, notas a e c), participantes e tempos de início. FDA Clinical Review, Golden, NDA 206321, 2014, PDF pp. 240–243 (impressas 231–234), Tabela 123 e seção Suicidality, SHA-256 47a3196699f4ad0c84d2e935424bd743d264da4f426a20c048f97eda2f5f9d66, https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/206321Orig1s000MedR.pdf."
+    },
+    {
+      "judgment_id": "CJ28-75fe2a93d46a9a4ab475",
+      "unit_id": "NCT01557166:CANDIDATE_BLOCK",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 176
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 179
+        }
+      ],
+      "source_label_or_basis": "Exhaustive AE account and trial assignment of case narratives.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-3970 v1.0 de 15/10/2013 (2444875b096f6f124b.pdf), PDF pp. 69–70, 113, 186–187, 191–192, 243–246 (Tabelas 12–38–39), 274 e 848 (14.3.1.9). O’Neil et al. 2017, DOI 10.1111/dom.12963, §3.2.2 e suplemento, Tabela S2, pp. 3–4 (832d3787401577fc9a.pdf, 6eec09871120f9875d.png e b8da239ce1a4894023.png)."
+    },
+    {
+      "judgment_id": "CJ28-f527c529b7f523b75196",
+      "unit_id": "NCT01557166:CANDIDATE_BLOCK",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 176
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 179
+        }
+      ],
+      "source_label_or_basis": "Exhaustive AE account and trial assignment of case narratives.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-3970 v1.0 de 15/10/2013 (2444875b096f6f124b.pdf), PDF pp. 69–70, 113, 186–187, 191–192, 243–246 (Tabelas 12–38–39), 274 e 848 (14.3.1.9). O’Neil et al. 2017, DOI 10.1111/dom.12963, §3.2.2 e suplemento, Tabela S2, pp. 3–4 (832d3787401577fc9a.pdf, 6eec09871120f9875d.png e b8da239ce1a4894023.png)."
+    },
+    {
+      "judgment_id": "CJ28-9c285903ea9172842af1",
+      "unit_id": "NCT02963922:CANDIDATE_BLOCK",
+      "trial": "SCALE Insulin",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 195
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 197
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4272 v1.0 de 04/03/2019 (51dbbedd380718e1c0.pdf), PDF pp. 93 (Tabela 10–1, fluxo 198/198 randomizados e 195/197 expostos), 163–164 (§12.3.5.4) e 930 (Tabela 14.3.1.92). protocolo NN8022-4272 (b952ba809e71fbfda3.pdf), pp. 20, 28, 43, 58 e 65, e SAP (adbdf4908fedd9f019.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-6cdc463e3df053a13353",
+      "unit_id": "NCT02963922:CANDIDATE_BLOCK",
+      "trial": "SCALE Insulin",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 195
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 197
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4272 v1.0 de 04/03/2019 (51dbbedd380718e1c0.pdf), PDF pp. 93 (Tabela 10–1, fluxo 198/198 randomizados e 195/197 expostos), 163–164 (§12.3.5.4) e 929 (Tabela 14.3.1.91). protocolo NN8022-4272 (b952ba809e71fbfda3.pdf), pp. 20, 28, 43, 58 e 65, e SAP (adbdf4908fedd9f019.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-71450253060c4473c45a",
+      "unit_id": "NCT02963922:CANDIDATE_BLOCK",
+      "trial": "SCALE Insulin",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 195
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 197
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4272 v1.0 de 04/03/2019 (51dbbedd380718e1c0.pdf), PDF pp. 93 (Tabela 10–1, fluxo 198/198 randomizados e 195/197 expostos), 163–164 (§12.3.5.4) e 929 (Tabela 14.3.1.91). protocolo NN8022-4272 (b952ba809e71fbfda3.pdf), pp. 20, 28, 43, 58 e 65, e SAP (adbdf4908fedd9f019.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-705b74c711dc1d9d85d8",
+      "unit_id": "NCT02963935:CANDIDATE_BLOCK",
+      "trial": "SCALE IBT",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 142
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 140
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4274 v1.0 de 19/12/2018 (1b6bc830e6e5d7fd06.pdf), PDF pp. 87, 99 (Tabela 10–1 e fluxo, 142/140 randomizados e todos expostos), 149–150 (§12.3.5.4) e 747 (Tabela 14.3.1.86). protocolo NN8022-4274 (5044f3b461e694abfc.pdf), pp. 24, 35 e 46, e SAP (684d06493ee453b168.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-96f731741d9770d71751",
+      "unit_id": "NCT02963935:CANDIDATE_BLOCK",
+      "trial": "SCALE IBT",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 142
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 140
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4274 v1.0 de 19/12/2018 (1b6bc830e6e5d7fd06.pdf), PDF pp. 87, 99 (Tabela 10–1 e fluxo, 142/140 randomizados e todos expostos), 149–150 (§12.3.5.4) e 747 (Tabela 14.3.1.86). protocolo NN8022-4274 (5044f3b461e694abfc.pdf), pp. 24, 35 e 46, e SAP (684d06493ee453b168.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-deb81d851b7d27742e46",
+      "unit_id": "NCT02963935:CANDIDATE_BLOCK",
+      "trial": "SCALE IBT",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 142
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 140
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4274 v1.0 de 19/12/2018 (1b6bc830e6e5d7fd06.pdf), PDF pp. 87, 99 (Tabela 10–1 e fluxo, 142/140 randomizados e todos expostos), 149–150 (§12.3.5.4) e 746 (Tabela 14.3.1.85). protocolo NN8022-4274 (5044f3b461e694abfc.pdf), pp. 24, 35 e 46, e SAP (684d06493ee453b168.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-25599137de96e6d95e88",
+      "unit_id": "NCT02963935:CANDIDATE_BLOCK",
+      "trial": "SCALE IBT",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 142
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 140
+        }
+      ],
+      "source_label_or_basis": "Exhaustive prespecified psychiatric AE preferred-term query.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "CSR NN8022-4274 v1.0 de 19/12/2018 (1b6bc830e6e5d7fd06.pdf), PDF pp. 87, 99 (Tabela 10–1 e fluxo, 142/140 randomizados e todos expostos), 149–150 (§12.3.5.4) e 746 (Tabela 14.3.1.85). protocolo NN8022-4274 (5044f3b461e694abfc.pdf), pp. 24, 35 e 46, e SAP (684d06493ee453b168.pdf), §2.4.3."
+    },
+    {
+      "judgment_id": "CJ28-ce8f71c066912d89e910",
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_direct",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 1,
+          "N": 655
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE preferred term, NN9536-4373 Table 14.3.1.5 (PDF p. 563). The reported case occurred in the placebo arm.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1."
+    },
+    {
+      "judgment_id": "CJ28-5a7520887c6bbfc92e4b",
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_direct",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 1,
+          "N": 655
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE preferred term, NN9536-4373 Table 14.3.1.5 (PDF p. 563). The reported case occurred in the placebo arm.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "STEP 1, CSR NN9536-4373 v1.0 de 17/08/2020, fontes/7c231d3c278b40e3e3.pdf: PDF p. 58, §9.7.1.1, p. 65, Tabela 10-1, p. 66, §10.1.1, p. 84, §10.8, e pp. 547 e 563, Tabela 14.3.1.5, conjunto in-trial e contagens por termo de EA."
+    },
+    {
+      "judgment_id": "CJ28-5225e518b818471af384",
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_direct",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 1,
+          "N": 655
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE preferred term, NN9536-4373 Table 14.3.1.5 (PDF p. 563). The reported case occurred in the placebo arm.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "STEP 1, CSR NN9536-4373 v1.0, 17/08/2020, cópia 7c231d3c278b40e3e3, PDF pp. 58, 66, 84, 547 e 563, Tabela 14.3.1.5, janela e termos de EA."
+    },
+    {
+      "judgment_id": "CJ28-72258952fd10b1d4a605",
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_direct",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 1,
+          "N": 655
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE preferred term, NN9536-4373 Table 14.3.1.5 (PDF p. 563). The reported case occurred in the placebo arm.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "STEP 1, CSR NN9536-4373 v1.0, 17/08/2020, cópia 7c231d3c278b40e3e3, PDF pp. 58, 84 e 174–175, população, correspondência de alocação e Tabela 12-36 em tratamento."
+    },
+    {
+      "judgment_id": "CJ28-51099708c3e63e487065",
+      "unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "trial": "STEP 3",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 407
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 0,
+          "N": 204
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term and trial-specific reports assigning the documented case elsewhere.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, DOI 10.1001/jamainternmed.2024.4346, Tabela 4 e eTabela 8 do suplemento, PDF pp. 18, 20–21, termos e nota da população. STEP 1, CSR NN9536-4373 v1.0, 17/08/2020, cópia 7c231d3c278b40e3e3, PDF pp. 547 e 563, Tabela 14.3.1.5. STEP 2, CSR NN9536-4374 v1.0, 28/08/2020, cópia acdbe377e5b800cfe8, PDF pp. 611 e 638, Tabela 14.3.1.5. PMDA, Wegovy, módulo 2.7.6, K104, 2023, PDF pp. 75–77 (NN9536-4375 e disposição) e 87 (Tabela 7, eventos fatais no ensaio)."
+    },
+    {
+      "judgment_id": "CJ28-7ca9d16149a3cdd5ad2a",
+      "unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "trial": "STEP 3",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 407
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 0,
+          "N": 204
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term and trial-specific reports assigning the documented case elsewhere.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, DOI 10.1001/jamainternmed.2024.4346, Tabela 4 e eTabela 8 do suplemento, PDF pp. 18, 20–21, termos e nota da população. STEP 1, CSR NN9536-4373 v1.0, 17/08/2020, cópia 7c231d3c278b40e3e3, PDF pp. 547 e 563, Tabela 14.3.1.5. STEP 2, CSR NN9536-4374 v1.0, 28/08/2020, cópia acdbe377e5b800cfe8, PDF pp. 611 e 638, Tabela 14.3.1.5. PMDA, Wegovy, módulo 2.7.6, K104, 2023, PDF pp. 75–77 (NN9536-4375 e disposição) e 87 (Tabela 7, eventos fatais no ensaio)."
+    },
+    {
+      "judgment_id": "CJ28-a5ea4f5cb645c668c9de",
+      "unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "trial": "STEP 3",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 407
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 0,
+          "N": 204
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term and trial-specific reports assigning the documented case elsewhere.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, DOI 10.1001/jamainternmed.2024.4346, Tabela 4 e eTabela 8 do suplemento, PDF pp. 18, 20–21, termos e nota da população. STEP 1, CSR NN9536-4373 v1.0, 17/08/2020, cópia 7c231d3c278b40e3e3, PDF pp. 547 e 563, Tabela 14.3.1.5. STEP 2, CSR NN9536-4374 v1.0, 28/08/2020, cópia acdbe377e5b800cfe8, PDF pp. 611 e 638, Tabela 14.3.1.5. PMDA, Wegovy, módulo 2.7.6, K104, 2023, PDF pp. 75–77 (NN9536-4375 e disposição) e 87 (Tabela 7, eventos fatais no ensaio)."
+    },
+    {
+      "judgment_id": "CJ28-1c80526c323e2b3aa1c3",
+      "unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "trial": "STEP 3",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 407
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 0,
+          "N": 204
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term and trial-specific reports assigning the documented case elsewhere.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, DOI 10.1001/jamainternmed.2024.4346, Tabela 4 e eTabela 8 do suplemento, PDF pp. 18, 20–21, termos e nota da população. STEP 1, CSR NN9536-4373 v1.0, 17/08/2020, cópia 7c231d3c278b40e3e3, PDF pp. 547 e 563, Tabela 14.3.1.5. STEP 2, CSR NN9536-4374 v1.0, 28/08/2020, cópia acdbe377e5b800cfe8, PDF pp. 611 e 638, Tabela 14.3.1.5. PMDA, Wegovy, módulo 2.7.6, K104, 2023, PDF pp. 75–77 (NN9536-4375 e disposição) e 87 (Tabela 7, eventos fatais no ensaio)."
+    },
+    {
+      "judgment_id": "CJ28-221173b11dad9ab3d38c",
+      "unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "trial": "STEP 5",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term in Wadden et al. (2024), eTable 8.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, fontes/4715d6e6be70bf9015.xml, Tabela 4 (nota a, período in-trial) e suplemento fontes/23e891d47a17c21baa.pdf, eTabela 8, pp. 18–21, colunas de participantes e linhas específicas de ideação e tentativa. Garvey et al. 2022, fontes/004c57415274e43ef0.xml, Figura 1, Methods/Safety endpoints e Tabela 3, nota da população de segurança."
+    },
+    {
+      "judgment_id": "CJ28-05409e637b8144519047",
+      "unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "trial": "STEP 5",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term in Wadden et al. (2024), eTable 8.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, fontes/4715d6e6be70bf9015.xml, Tabela 4 (nota a, período in-trial) e suplemento fontes/23e891d47a17c21baa.pdf, eTabela 8, pp. 18–21, colunas de participantes e linhas específicas de ideação e tentativa. Garvey et al. 2022, fontes/004c57415274e43ef0.xml, Figura 1, Methods/Safety endpoints e Tabela 3, nota da população de segurança."
+    },
+    {
+      "judgment_id": "CJ28-93de957854760626d095",
+      "unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "trial": "STEP 5",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term in Wadden et al. (2024), eTable 8.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, eTable 8 pp. 18, 20–21 (doi:10.1001/jamainternmed.2024.4346); Garvey et al. 2022, Fig. 1 and Table 3 (doi:10.1038/s41591-022-02026-4); NN9536-4378 CSR v1.0 §§9.7, 10.5.5.2 and 10.7, PDF pp. 53, 69, 72; SAP p. 11."
+    },
+    {
+      "judgment_id": "CJ28-e14f1081e919c81ec692",
+      "unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "trial": "STEP 5",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term in Wadden et al. (2024), eTable 8.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "Wadden et al. 2024, DOI 10.1001/jamainternmed.2024.4346, Tabela 4 e eTabela 8 do suplemento, PDF pp. 18, 20–21, termos e nota da população. Garvey et al. 2022, DOI 10.1038/s41591-022-02026-4, Tabela 3, nota de fatalidades e Figura 1."
+    },
+    {
+      "judgment_id": "CJ28-ad0dfebd46ec4bfca44a",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term (Wadden et al. 2026, Table S4). Table 6 identifies two people. In the 15-mg arm, case 16 had preparatory behavior and an interrupted attempt. In the 10-mg arm, case 17 had an aborted attempt followed by a nonfatal attempt. See Table 5 and section 3.2.5. Each contributes once to the AE count.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHK v2 (a52afc983946e5a33d), PDF pp. 19–20, 36 e 50–52, populações, janela e §6.14.3.11. ClinicalTrials.gov NCT04184622, cópia 24/07/2025 (d950bdc421e488550d), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-362f73be990904c52a46",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term (Wadden et al. 2026, Table S4). Table 6 identifies two people. In the 15-mg arm, case 16 had preparatory behavior and an interrupted attempt. In the 10-mg arm, case 17 had an aborted attempt followed by a nonfatal attempt. See Table 5 and section 3.2.5. Each contributes once to the AE count.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHK v2 (a52afc983946e5a33d), PDF pp. 19–20, 36 e 50–52, populações, janela e §6.14.3.11. ClinicalTrials.gov NCT04184622, cópia 24/07/2025 (d950bdc421e488550d), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-17db44889c5401b04997",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term (Wadden et al. 2026, Table S4). Table 6 identifies two people. In the 15-mg arm, case 16 had preparatory behavior and an interrupted attempt. In the 10-mg arm, case 17 had an aborted attempt followed by a nonfatal attempt. See Table 5 and section 3.2.5. Each contributes once to the AE count.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806, PDF pp. 195–197 (4ffc5bea3995829869), seção Suicidality, busca na base de EA GPHK/GPHL. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122, PDF pp. 3 e 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6 (2beda1e5ae1e8b0a65), e suplemento 1, PDF pp. 1, 9 e 11, janela, Tabela S4 e fluxo (afb53f40423bbc64bb). SAP GPHK v2, PDF pp. 19–20 e 36 (a52afc983946e5a33d), análise por braço original e período de segurança. ClinicalTrials.gov NCT04184622, cópia de 24/07/2025 (d950bdc421e488550d), participantFlowModule e adverseEventsModule, janela até a semana 193 e termos graves."
+    },
+    {
+      "judgment_id": "CJ28-50571ca1f5e01af74499",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, AE term (Wadden et al. 2026, Table S4). Table 6 identifies two people. In the 15-mg arm, case 16 had preparatory behavior and an interrupted attempt. In the 10-mg arm, case 17 had an aborted attempt followed by a nonfatal attempt. See Table 5 and section 3.2.5. Each contributes once to the AE count.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHK v2 (a52afc983946e5a33d), PDF pp. 19–20, 36 e 50–52, populações, janela e §6.14.3.11. ClinicalTrials.gov NCT04184622, cópia 24/07/2025 (d950bdc421e488550d), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-9a6b6a0e17c32d85e428",
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHL v2 (8a2b43ea6c74c69348), PDF pp. 19–21 e 46–48, conjunto de segurança e §4.6.5.9. ClinicalTrials.gov NCT04657003, cópia 08/04/2024 (928e5d0e0d010ed530), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-e2e8e564b5227b282461",
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHL v2 (8a2b43ea6c74c69348), PDF pp. 19–21 e 46–48, conjunto de segurança e §4.6.5.9. ClinicalTrials.gov NCT04657003, cópia 08/04/2024 (928e5d0e0d010ed530), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-f7d2f7c192279ae377f1",
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHL v2 (8a2b43ea6c74c69348), PDF pp. 19–21 e 46–48, conjunto de segurança e §4.6.5.9. ClinicalTrials.gov NCT04657003, cópia 08/04/2024 (928e5d0e0d010ed530), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-07669e16f810726f8192",
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHL v2 (8a2b43ea6c74c69348), PDF pp. 19–21 e 46–48, conjunto de segurança e §4.6.5.9. ClinicalTrials.gov NCT04657003, cópia 08/04/2024 (928e5d0e0d010ed530), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+    },
+    {
+      "judgment_id": "CJ28-a126bcaf1f9350ceff34",
+      "unit_id": "NCT04657016:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 0,
+          "N": 287
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHM v3 (0d930dd43d8b297deb), PDF pp. 21, 23, 35 e 51–53, população, janela e §4.6.5.9. ClinicalTrials.gov NCT04657016, cópia 16/05/2024 (ebfd128bebb56a6ad5), participantFlowModule e adverseEventsModule, timeFrame e eventGroups. Wadden et al., Nature Medicine 2023 (9d114b4c454f554f31), Results/Safety, Tabela 3, Methods/Statistical analysis e fluxo."
+    },
+    {
+      "judgment_id": "CJ28-c2bfb3f03467fcc13406",
+      "unit_id": "NCT04657016:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 0,
+          "N": 287
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHM v3 (0d930dd43d8b297deb), PDF pp. 21, 23, 35 e 51–53, população, janela e §4.6.5.9. ClinicalTrials.gov NCT04657016, cópia 16/05/2024 (ebfd128bebb56a6ad5), participantFlowModule e adverseEventsModule, timeFrame e eventGroups. Wadden et al., Nature Medicine 2023 (9d114b4c454f554f31), Results/Safety, Tabela 3, Methods/Statistical analysis e fluxo."
+    },
+    {
+      "judgment_id": "CJ28-c91b536a6bddadc94c57",
+      "unit_id": "NCT04657016:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 0,
+          "N": 287
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHM v3 (0d930dd43d8b297deb), PDF pp. 21, 23, 35 e 51–53, população, janela e §4.6.5.9. ClinicalTrials.gov NCT04657016, cópia 16/05/2024 (ebfd128bebb56a6ad5), participantFlowModule e adverseEventsModule, timeFrame e eventGroups. Wadden et al., Nature Medicine 2023 (9d114b4c454f554f31), Results/Safety, Tabela 3, Methods/Statistical analysis e fluxo."
+    },
+    {
+      "judgment_id": "CJ28-e716d8013acf14a8f2aa",
+      "unit_id": "NCT04657016:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 0,
+          "N": 287
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, pooled AE term in Table S4. Both affected people were in SURMOUNT-1 (Table 6 and FDA review).",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHM v3 (0d930dd43d8b297deb), PDF pp. 21, 23, 35 e 51–53, população, janela e §4.6.5.9. ClinicalTrials.gov NCT04657016, cópia 16/05/2024 (ebfd128bebb56a6ad5), participantFlowModule e adverseEventsModule, timeFrame e eventGroups. Wadden et al., Nature Medicine 2023 (9d114b4c454f554f31), Results/Safety, Tabela 3, Methods/Statistical analysis e fluxo."
+    },
+    {
+      "judgment_id": "CJ28-57564fbce1bbcc7d3a69",
+      "unit_id": "NCT05412004:GPI1",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Tirzepatide MTD_GPI1",
+          "n": 2,
+          "N": 114
+        },
+        {
+          "arm": "Placebo_GPI1",
+          "n": 0,
+          "N": 120
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, FDA NDA 217806/S-013 Table 36 and NCT05412004 serious-event group table. Both affected people were in GPI1. The AE code alone supplies no structured subtype.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos."
+    },
+    {
+      "judgment_id": "CJ28-31b7c8b91f9302db952f",
+      "unit_id": "NCT05412004:GPI1",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Tirzepatide MTD_GPI1",
+          "n": 2,
+          "N": 114
+        },
+        {
+          "arm": "Placebo_GPI1",
+          "n": 0,
+          "N": 120
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, FDA NDA 217806/S-013 Table 36 and NCT05412004 serious-event group table. Both affected people were in GPI1. The AE code alone supplies no structured subtype.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos."
+    },
+    {
+      "judgment_id": "CJ28-42b4a39f6edbadb2476d",
+      "unit_id": "NCT05412004:GPI1",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Tirzepatide MTD_GPI1",
+          "n": 2,
+          "N": 114
+        },
+        {
+          "arm": "Placebo_GPI1",
+          "n": 0,
+          "N": 120
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, FDA NDA 217806/S-013 Table 36 and NCT05412004 serious-event group table. Both affected people were in GPI1. The AE code alone supplies no structured subtype.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos."
+    },
+    {
+      "judgment_id": "CJ28-a5f2ea39f7fbf9846417",
+      "unit_id": "NCT05412004:GPI2",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Tirzepatide MTD_GPI2",
+          "n": 0,
+          "N": 119
+        },
+        {
+          "arm": "Placebo_GPI2",
+          "n": 0,
+          "N": 114
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, FDA NDA 217806/S-013 Table 36 and NCT05412004 serious-event group table. Both affected people were in GPI1. The AE code alone supplies no structured subtype.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos."
+    },
+    {
+      "judgment_id": "CJ28-16eb79c63ce714b11a8e",
+      "unit_id": "NCT05412004:GPI2",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Tirzepatide MTD_GPI2",
+          "n": 0,
+          "N": 119
+        },
+        {
+          "arm": "Placebo_GPI2",
+          "n": 0,
+          "N": 114
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, FDA NDA 217806/S-013 Table 36 and NCT05412004 serious-event group table. Both affected people were in GPI1. The AE code alone supplies no structured subtype.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos."
+    },
+    {
+      "judgment_id": "CJ28-b5cddfcd66318d3048a1",
+      "unit_id": "NCT05412004:GPI2",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Tirzepatide MTD_GPI2",
+          "n": 0,
+          "N": 119
+        },
+        {
+          "arm": "Placebo_GPI2",
+          "n": 0,
+          "N": 114
+        }
+      ],
+      "source_label_or_basis": "Suicide attempt, FDA NDA 217806/S-013 Table 36 and NCT05412004 serious-event group table. Both affected people were in GPI1. The AE code alone supplies no structured subtype.",
+      "interpretation": "Distinct participants meeting the source-specific AE term or covered by its documented zero.",
+      "original_evidence_locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos."
+    },
+    {
+      "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+      "unit_id": "NCT04844918:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "source_label_or_basis": "Trial-wide zero for the narrow suicide/self-injury query including the suicide attempt preferred term.",
+      "interpretation": "All exposed persons retained in the specified safety set; the table of preferred terms defines query membership.",
+      "original_evidence_locator": "PMDA Zepbound dossier, CTD 2.7.4, K100 PDF p. 222 (scope); K101 PDF pp. 102–103, section 2.7.4.4.2.5.1.1 and Table 37 (narrow query 20000037 and preferred terms)."
+    },
+    {
+      "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+      "unit_id": "NCT04844918:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "source_label_or_basis": "Trial-wide zero for the narrow suicide/self-injury query including the suicide attempt preferred term.",
+      "interpretation": "All exposed persons retained in the specified safety set; the table of preferred terms defines query membership.",
+      "original_evidence_locator": "PMDA Zepbound dossier, CTD 2.7.4, K100 PDF p. 222 (scope); K101 PDF pp. 102–103, section 2.7.4.4.2.5.1.1 and Table 37 (narrow query 20000037 and preferred terms)."
+    }
+  ],
+  "complete_structured_actual_attempt_positions": 0,
+  "changes_to_AE_counts_from_term_annotation": 0,
+  "current_edition": "JPH28-20261208-SURMOUNT-CONSENSUS",
+  "preceding_esm2_sha256": "dac0437914199d854a42780ad5525642a696ac7fd7d183dafd770e530a3190fb",
+  "ratified_consensus_sha256": "2fc15bdf90c7d071a00dbef8b98dcec17892ae35e227fb0f9796b037a572bf3f"
+}

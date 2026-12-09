@@ -1,0 +1,89 @@
+{
+  "schema": "jph28-blinded-rule-ratification-v1",
+  "edition": "JPH28-20261202-SOURCE-RULE-REVIEW",
+  "release": "JPH28-20261202-SOURCE-RULE-REVIEW-RATIFIED",
+  "status": "confirmed",
+  "date": "2026-12-02",
+  "amendment_sha256": "8735da25b7dd921785b7b55bbc99787c05527fa611811ad40c3cd8b56e1d2eb4",
+  "proposal_archive_sha256": "8de42fa1ec38cf4b4997cdf42d9140a95f75b04dd4eb916d67d2575278e7f41f",
+  "source_sha256": {
+    "individual_return_R1": "4a859bdd2a61908c17dd159a4c66fcb77766918607567ba99ab984a1ef8d0daf",
+    "individual_return_R2": "08119232c796ef1e0746766167e5fdb5e8ae688b1e5455f69eb904193bc6e15a",
+    "final_reconciliation": "8b80272ef52f4003569ae48d002ce21a791132f43ea0f8e50d0a15889be7bb93"
+  },
+  "scope": "Both authors ratified the four proposed source rules and their listed classifications and rationale clarifications. The prior paired ratings underpin the agreement statistic.",
+  "review_unit": "Four rules with explicitly listed position identifiers. These confirmations are subsequent to the technical proposal.",
+  "decisions": {
+    "eligibility": {
+      "individual_choices": {
+        "R1": "confirm",
+        "R2": "confirm"
+      },
+      "final_choice": "confirm",
+      "judgment_ids": [
+        "CJ28-c08968c94b3c6a929853",
+        "CJ28-ce8f71c066912d89e910",
+        "CJ28-39384d5141cb826dcce2",
+        "CJ28-f643678e8c18c91ef8fa"
+      ],
+      "consensus_rationale_en": "In STEP 1, all 26 entry deviations met the audit eligibility criteria (CSR NN9536-4373 v1.0, Table 14.1.9, p. 210). Disposition and treatment records link 1,306 and 655 exposed participants to the original arms (pp. 65–70 and 84). Table 14.3.1.5 (pp. 547, 563) directly reports ideation in 5/1,306 and 2/655 and attempts in 0/1,306 and 1/655. The adverse-event modality derives zero suicide deaths from the enumeration of fatal adverse events. The mortality modality derives the same zeros from the classification of all deaths by cause: one death per arm, both from other adjudicated causes (Table 12-4 and sections 12.3.1–12.3.2, pp. 133–134).",
+      "consensus_rationale_as_recorded_pt": "Os 26 desvios de entrada preservam a elegibilidade clínica da auditoria. As pp. 65–70 e 84 do CSR NN9536-4373 v1.0 confirmam a exposição e a atribuição ao braço original de 1.306 e 655 participantes. A Tabela 14.1.9, p. 210, detalha os motivos dos desvios. A Tabela 14.3.1.5, pp. 547 e 563, documenta diretamente a ideação (5/1.306 e 2/655) e a tentativa (0/1.306 e 1/655). A Tabela 12-4 e os §§12.3.1–12.3.2, pp. 133–134, enumeram os EA fatais e identificam um óbito por braço, com causas adjudicadas distintas de suicídio. A enumeração de EA fatais e a partição por causa sustentam os zeros derivados nas respectivas modalidades."
+    },
+    "observed_coverage": {
+      "individual_choices": {
+        "R1": "confirm",
+        "R2": "confirm"
+      },
+      "final_choice": "confirm",
+      "judgment_ids": [
+        "CJ28-445955b29188219aae24",
+        "CJ28-597c39a95188994f33bd"
+      ],
+      "consensus_rationale_en": "In SCALE Maintenance, the summary uses denominators of 212 and 210 (CSR NN8022-1923 v3.0, Table 14.3.6.11, p. 989). The item tables count 199 and 197 participants with postbaseline observations for ideation and 199 and 196 for actual attempts (pp. 991–996). The week-56 last-observation-carried-forward rows use nominal denominators. An ascertainment rule linking the remaining participants to the summary was unavailable. Both full-safety-population classifications are unknown, with the source-reported summary counts retained.",
+      "consensus_rationale_as_recorded_pt": "No CSR SCALE Maintenance NN8022-1923 v3.0, a Tabela 14.3.6.11 (p. 989) usa 212 e 210 no resumo. As tabelas por item (pp. 991–996) documentam 199 e 197 observações pós-basais para ideação e 199 e 196 para tentativa efetiva. A linha LOCF da semana 56 usa os N nominais. Falta uma regra de aferição que estabeleça o desfecho dos demais participantes e explique o vínculo com o resumo. Preservam-se os números relatados pela fonte e a classificação desconhecida nos dois alvos."
+    },
+    "pooled_zero": {
+      "individual_choices": {
+        "R1": "confirm",
+        "R2": "confirm"
+      },
+      "final_choice": "confirm",
+      "judgment_ids": [
+        "CJ28-9741ec63b2cce4b2e992",
+        "CJ28-7d0aaeeda779939ad25d",
+        "CJ28-b46b6ddac14518adb126",
+        "CJ28-a9429c39c5fd97dcae18"
+      ],
+      "consensus_rationale_en": "A pooled zero is derived by original arm when arm denominators and the observation window can be linked. In SCALE Maintenance, no adverse-event ideation was reported during the trial and follow-up (0/212 and 0/210; CSR NN8022-1923 v3.0, pp. 89, 97, 239). In SCALE Diabetes, the sole ideation report preceded exposure at screening. The postexposure zeros of 0/422, 0/210 and 0/212 apply to the documented observation, with withdrawal follow-up as described on p. 203 (CSR NN8022-1922 v1.0, pp. 119–120, 133, 195, 203, 301).",
+      "consensus_rationale_as_recorded_pt": "Um zero explícito para o conjunto pertinente só se torna um resultado por braço após vinculação aos respectivos N. No SCALE Maintenance, CSR NN8022-1923 v3.0, pp. 89, 97 e 239, a ausência de ideação por EA no ensaio e seguimento sustenta 0/212 e 0/210. No SCALE Diabetes, CSR NN8022-1922 v1.0, pp. 119–120, 133, 195, 203 e 301, a ideação de triagem antecede a exposição. O zero reportado após exposição sustenta 0/422, 0/210 e 0/212. A cobertura de retirados corresponde à observação documentada na p. 203."
+    },
+    "arm_attribution": {
+      "individual_choices": {
+        "R1": "confirm",
+        "R2": "confirm"
+      },
+      "final_choice": "confirm",
+      "judgment_ids": [
+        "CJ28-8ef33831c382b0c4c4f9",
+        "CJ28-ae779013c286694f8eb5",
+        "CJ28-798cceb0f31bb575420b",
+        "CJ28-93de957854760626d095",
+        "CJ28-5e4af36cba216b45e176",
+        "CJ28-4d39d7a79b3129b6413d",
+        "CJ28-4018620bacba24710a6b",
+        "CJ28-ff3079a2094190dc1123",
+        "CJ28-62d6008ef797bece5cf5",
+        "CJ28-55f9b6fbb81e397fb2e7",
+        "CJ28-4e0e191fdf3929b874f6"
+      ],
+      "consensus_rationale_en": "In STEP 2 the one case under 2.4 mg is a treatment-received count. Its original arm is unknown (CSR NN9536-4374 v1.0, pp. 64, 73–74, 88, 92, 205, 611, 638). SCALE Obesity and Prediabetes likewise identifies cases by exposure with original assignment unknown (CSR NN8022-1839 v1.0, pp. 217–218, 324; FDA NDA 206321 review, pp. 240–243; O’Neil et al., Table S2). In STEP 5, the treatment-received zeros and the exposure of all 304 randomized participants yield derived zeros in both original arms of 152 (Wadden et al., eTable 8; CSR NN9536-4378 v1.0, pp. 53, 72). In SCALE Sleep Apnea, both dispensing errors gave placebo to individuals originally assigned liraglutide. The actively exposed case therefore links to the original active arm (1/176 and 0/179; CSR NN8022-3970 v1.0, pp. 113, 124, 243–246; O’Neil et al., Table S2). For the historical window, section 12.2.3 (pp. 191–192) and Table 14.3.1.9 (p. 848) document observed postwithdrawal follow-up with no additional ideation reported.",
+      "consensus_rationale_as_recorded_pt": "STEP 2, CSR NN9536-4374 v1.0, pp. 64, 73–74, 88, 92, 205, 611 e 638, preserva o caso sob 2,4 mg como dado por tratamento recebido. Falta vínculo à alocação original. No SCALE Obesity and Prediabetes, CSR NN8022-1839 v1.0, pp. 217–218 e 324, revisão FDA NDA 206321, pp. 240–243, e Tabela S2 de O’Neil et al. permitem contagens por exposição, com atribuição original desconhecida. No STEP 5, a eTabela 8 de Wadden et al. e o CSR NN9536-4378 v1.0, pp. 53 e 72, sustentam derivar os zeros nos dois braços sorteados de 152 pessoas, já que todos os randomizados foram expostos. No SCALE Sleep Apnoea, o CSR NN8022-3970 v1.0, pp. 113, 124 e 243–246, e a Tabela S2 de O’Neil et al. vinculam o caso sob exposição ativa ao braço original ativo. Os dois erros documentados foram dispensação de placebo a pessoas sorteadas para liraglutida. O resultado é 1/176 e 0/179. Para a janela histórica, o §12.2.3 e a Tabela 14.3.1.9 (pp. 191–192 e 848) enumeram a observação pós-retirada reportada, sem ideação adicional registrada."
+    }
+  },
+  "summary": {
+    "confirmed_rules": 4,
+    "positions": 21,
+    "changed_classifications": 16,
+    "clarified_rationales": 5
+  }
+}

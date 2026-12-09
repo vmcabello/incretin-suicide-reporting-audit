@@ -1,0 +1,813 @@
+{
+  "title": "Trial-specific reconstruction of reported treatment-emergent suicidal ideation: SURMOUNT-1, -2 and -3, with a separately sourced Japanese safety analysis",
+  "date": "2026-12-08",
+  "base_package_sha256": "dac0437914199d854a42780ad5525642a696ac7fd7d183dafd770e530a3190fb",
+  "status": "Source assessment reviewed by the authors. They accepted all 15 proposed reclassifications and retained the 193-week main safety window in SURMOUNT-1. The issued assessment is preserved in the technical archive.",
+  "sources": {
+    "WMAIN": {
+      "title": "Wadden et al. Psychiatric safety of tirzepatide in the SURMOUNT trials. Obesity, 2026",
+      "url": "https://doi.org/10.1002/oby.70122",
+      "locator": "Methods §§2.1–2.4, PDF pp. 2–3",
+      "finding": "Primary pooled comparison covered the first 72 weeks of GPHK, GPHL and GPHM, with the planned four-week safety visit when applicable. It used all randomized participants who received a dose, including available observations after treatment withdrawal. The three-year GPHK continuation was analyzed separately.",
+      "sha256": "2beda1e5ae1e8b0a65b108e9b5cf7e53dec6b100b97e22535e5fdde63d9ad8e8"
+    },
+    "WS4": {
+      "title": "Wadden et al., Supporting Information 1",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0001-Suppl1.pdf",
+      "locator": "Table S4, PDF p. 9; beside the severe/serious subset and the broader category",
+      "finding": "The all-severity treatment-emergent preferred term for suicidal ideation identifies 1 person in 2,806 active recipients and 1 in 1,250 placebo recipients. The suicide/self-injury group contains 3 and 1 people, respectively. Its displayed attempt (2, 0) and ideation (1, 1) counts sum to those totals. The severe/serious ideation subset is 1, 0. MedDRA v26.0.",
+      "sha256": "afb53f40423bbc64bbd6ef1bf8318c731a6e4301640c6aa91219b674876868ba"
+    },
+    "FDA": {
+      "title": "FDA clinical review, NDA 217806, Reference ID 5274339",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf#page=196",
+      "locator": "PDF pp. 44, 50–52, 123 and 196–197 (printed pp. 43, 49–51, 122 and 195–196)",
+      "finding": "In the GPHK/GPHL primary placebo-controlled safety population (2,519 active and 958 placebo), the sponsor's standardized search and the FDA searches identified the same three people. Two active participants had reported attempts and one placebo participant had reported ideation. The reviewer found no other subjects. The endpoint enumeration, trial flows and next two regulatory checks support the per-term decomposition despite an earlier MedDRA version (25.1).",
+      "sha256": "4ffc5bea39958298693d4c7c340173b79647651c940c95b7cf4b4233e7ddda4e"
+    },
+    "EMA": {
+      "title": "EMA/539700/2023. Mounjaro variation assessment report, 9 November 2023",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0007-epar-assessment-report-variation_en.pdf#page=144",
+      "locator": "pp. 143–144, text immediately before Table 65 and continuation of Table 65",
+      "finding": "The report assigns all affected people in its suicide/self-injury category to SURMOUNT-1. The preferred-term row identifies one placebo participant with ideation and none at any active dose. AS1C is a different pool. Only the named trial of origin and term/arm are used here; trial-specific denominators come from trial flows.",
+      "sha256": "893fa42c3f1a887aeb26f714200a9958a0a3f4681c1ba258e58005eb156dcb94"
+    },
+    "WS2": {
+      "title": "Wadden et al., Supporting Information 2",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0002-Suppl2.pdf",
+      "locator": "PDF pp. 3, 14 (Table S7)",
+      "finding": "Only the 1,032 participants selected at baseline for prediabetes continued their original assignment beyond week 72. The extension's planned off-drug follow-up extended to week 193. Table S7 gives 26/762 and 14/270 for the MDD/SI grouping and identical counts for depression excluding suicide/self-injury, under MedDRA v27.0. It gives no explicit ideation count or zero. Equal group-union and depression counts permit overlapping classifications in the same individual. The short-phase result therefore does not resolve the frozen 193-week ideation target.",
+      "sha256": "7f36800d69255768fa2e500df497a216f434181b13f688a9771e64be54688e46"
+    },
+    "GPHM-P": {
+      "title": "Wadden et al. Tirzepatide after intensive lifestyle intervention in adults with overweight or obesity: the SURMOUNT-3 phase 3 trial",
+      "url": "https://doi.org/10.1038/s41591-023-02597-w",
+      "locator": "Main Table 3, severe/serious major depressive disorder or suicidal ideation/behavior",
+      "finding": "The aggregate in the tirzepatide arm is 1 versus 0 placebo. It does not identify the adverse-event subtype by itself."
+    },
+    "TRAN": {
+      "title": "Tran et al., 2026",
+      "url": "https://doi.org/10.1007/s40267-026-01266-5",
+      "locator": "Methods and Figure 1, GPHM and GPHK rows",
+      "finding": "The treatment-received composite records 1 active and 0 placebo for GPHM, corresponding to 412 and 394 person-years, and 2 and 1 for GPHK. These counts corroborate the pattern. Neither the composite nor its person-time supplies the original-arm ideation result on its own."
+    },
+    "JP-POP": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K100_1.pdf#page=222",
+      "locator": "K100 PDF pp. 217, 222 (printed pp. 17, 22), §2.7.4.1.2.1.1",
+      "finding": "The Japanese study used MedDRA v26.0. Forty-two participants from a site with GCP violations (14 placebo, 15 at 10 mg, 13 at 15 mg) were excluded from the reported safety analysis; all the following GPHZ results concern the other 225. GPHK/GPHL regulatory pooling instead used v25.1 and excluded 48 participants.",
+      "sha256": "b58c09e66a8f82ed600fcba4e5adf12e39806049837850105cf3cb33a59f1df1"
+    },
+    "JP-AE": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K101_1.pdf#page=102",
+      "locator": "K101 PDF pp. 39–40, 102–103, 106–107 (printed pp. 68–69, 131–132, 135–136); §§2.7.4.4.2.5.1.1–2; Tables 2.7.4.4-37, -39",
+      "finding": "The case search includes narrow SMQ suicide/self-injury (20000037), alongside narrow depression excluding suicide/self-injury. No related TEAE of any severity occurred in any GPHZ arm. A separate paragraph then specifies severe/serious events. The same query lists suicidal ideation and suicide attempt as individual preferred terms in the pooled GPHK/GPHL table (which uses different denominators, 624/930/931/944, and cannot supply their full denominators). GPHZ's 225 original-arm denominators are placebo 75, 10 mg 73, 15 mg 77. The separate GPHZ C-SSRS table has one fewer postbaseline respondent at 10 mg (72); this does not invalidate the separate AE count.",
+      "sha256": "559837cdcbd1479d43fd2d87185b3bd39ea1a201b44b4e1c0e9605a74fa64c84",
+      "text_check": "いずれの投与群でも大うつ病性障害、自殺念慮又は自殺行為関連のTEAE は認められなかった。"
+    },
+    "GPHK-REG": {
+      "title": "SURMOUNT-1, ClinicalTrials.gov results snapshot, 2025-07-24",
+      "url": "https://clinicaltrials.gov/study/NCT04184622?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules",
+      "finding": "Trial-specific original assigned arms, denominators and timing. The reporting threshold and trial-wide aggregate outcomes are not used to impute absent ideation cases.",
+      "sha256": "d950bdc421e488550d5f2642d3660311a726114cf377969c858f3767df10b0e3"
+    },
+    "GPHK-SAP": {
+      "title": "SURMOUNT-1 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/22/NCT04184622/SAP_001.pdf",
+      "locator": "p. 19, analysis sets and assigned treatment",
+      "finding": "The safety set retains original assignment among randomized participants receiving at least one dose and includes available safety follow-up. The source-defined treatment-emergent AE window runs from first dose to the end of participation including the scheduled follow-up when applicable. Efficacy windows that censor soon after drug discontinuation do not define the AE analysis.",
+      "sha256": "a52afc983946e5a33d8ec4273f0cb2fce17ea9b078e989291d5daab5b68193fa"
+    },
+    "GPHL-REG": {
+      "title": "SURMOUNT-2, ClinicalTrials.gov results snapshot, 2024-04-08",
+      "url": "https://clinicaltrials.gov/study/NCT04657003?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules",
+      "finding": "Trial-specific original assigned arms, denominators and timing. The reporting threshold and trial-wide aggregate outcomes are not used to impute absent ideation cases.",
+      "sha256": "928e5d0e0d010ed5308d084087859cb7ca3cef707ad7a948a643aef81b529f36"
+    },
+    "GPHL-SAP": {
+      "title": "SURMOUNT-2 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT04657003/SAP_001.pdf",
+      "locator": "pp. 19–20, analysis sets and assigned treatment",
+      "finding": "The safety set retains original assignment among randomized participants receiving at least one dose and includes available safety follow-up. The source-defined treatment-emergent AE window runs from first dose to the end of participation including the scheduled follow-up when applicable. Efficacy windows that censor soon after drug discontinuation do not define the AE analysis.",
+      "sha256": "8a2b43ea6c74c69348014483d6b46fc3e451104d89fb7cfe084cc0cdce304e46"
+    },
+    "GPHM-REG": {
+      "title": "SURMOUNT-3, ClinicalTrials.gov results snapshot, 2024-05-16",
+      "url": "https://clinicaltrials.gov/study/NCT04657016?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules",
+      "finding": "Trial-specific original assigned arms, denominators and timing. The reporting threshold and trial-wide aggregate outcomes are not used to impute absent ideation cases.",
+      "sha256": "ebfd128bebb56a6ad5dbd996489e30619827adb6739cf700b5885a8c29afcfbe"
+    },
+    "GPHM-SAP": {
+      "title": "SURMOUNT-3 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/16/NCT04657016/SAP_001.pdf",
+      "locator": "PDF pp. 21–24 and 35, Table 3.1 and §§4.1, 4.6.2.1",
+      "finding": "The safety set retains original assignment among randomized participants receiving at least one dose and includes available safety follow-up. The source-defined treatment-emergent AE window runs from first dose to the end of participation including the scheduled follow-up when applicable. Efficacy windows that censor soon after drug discontinuation do not define the AE analysis.",
+      "sha256": "0d930dd43d8b297debc0d0969a3860773f084a89e9614e57f2c82dc9f340d881"
+    },
+    "GPHZ-REG": {
+      "title": "SURMOUNT-J, ClinicalTrials.gov results snapshot, 2024-07-16",
+      "url": "https://clinicaltrials.gov/study/NCT04844918?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules",
+      "finding": "Trial-specific original assigned arms, denominators and timing. The reporting threshold and trial-wide aggregate outcomes are not used to impute absent ideation cases.",
+      "sha256": "90b24e8288f8b26f7199d114924704bd172b61319a7cd5f1c6760e6e2cd3a59e"
+    },
+    "GPHZ-SAP": {
+      "title": "SURMOUNT-J statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT04844918/SAP_001.pdf",
+      "locator": "PDF pp. 17, 20–22 and §4.5; protocol follow-up visit 801",
+      "finding": "The safety set retains original assignment among randomized participants receiving at least one dose and includes available safety follow-up. The source-defined treatment-emergent AE window runs from first dose to the end of participation including the scheduled follow-up when applicable. Efficacy windows that censor soon after drug discontinuation do not define the AE analysis.",
+      "sha256": "b2e785354d8798db263d5f71d00b5a87e706838b16f94cef45f822ad52a162e9"
+    }
+  },
+  "derivation": [
+    "People and definitions: the pooled Wadden table counts distinct persons with treatment-emergent suicidal ideation under its preferred term. Attempts and structured questionnaire responses are separate. Different MedDRA versions are recorded explicitly; the named ideation and attempt terms, query and case counts are supported across regulatory outputs.",
+    "Phases and populations: subtract the complete, initial-phase GPHK/GPHL FDA population from the complete Wadden GPHK/GPHL/GPHM population. Active: 2,806 − 2,519 = 287. Placebo: 1,250 − 958 = 292. Both match exactly the randomized and dosed GPHM groups. They are independent trials, each contributing its own randomized participants to the pooled calculation. The open-label lifestyle run-in and the GPHK three-year extension are outside this subtraction.",
+    "Ideation: active, 1 − 0 = 1; placebo, 1 − 1 = 0. The GPHM result is therefore 1/287 assigned tirzepatide (one maximum-tolerated-dose arm), 0/292 assigned placebo. The two active attempts had already been counted in GPHK and exhaust the two active attempts in Wadden; do not relabel either an ideation case. The EMA report places the placebo case in GPHK, which consequently leaves GPHL at zero across all original arms.",
+    "Assignment and time: the trial protocols and safety plans preserve the original assigned treatment; the pooled denominator includes all dosed randomized participants. In the initial trials all assigned participants received at least one dose. Observed treatment-emergent events include available off-drug follow-up. 'On treatment' below means the frozen source-specific TEAE reference (to study withdrawal or the final safety visit), not a narrower while-taking-drug interval. It also does not imply fully ascertained events through the planned end for each participant.",
+    "Additional Japanese study: unlike the published severe/serious composite, the pre-cutoff Japanese CTD explicitly queried all-severity treatment-emergent events and separately stated the severe/serious result. A zero in every arm for the broader, inclusive SMQ yields a derived zero for ideation and for attempts among the 225 participants in its safety population. No result is extended to the 42 excluded people."
+  ],
+  "positions": [
+    {
+      "judgment_id": "CJ28-3ba9fc63df1eb6193927",
+      "trial": "SURMOUNT-1",
+      "registration": "NCT04184622",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "rationale": "The EMA text ties the only pooled placebo ideation participant to SURMOUNT-1. FDA and Wadden supply the complete initial-phase context and the trial flow identifies the four denominators.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHK-REG",
+        "GPHK-SAP"
+      ],
+      "author_consensus_group": "g1",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-2abe948cefc9e41d92ea",
+      "trial": "SURMOUNT-1",
+      "registration": "NCT04184622",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ITT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "rationale": "The EMA text ties the only pooled placebo ideation participant to SURMOUNT-1. FDA and Wadden supply the complete initial-phase context and the trial flow identifies the four denominators.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHK-REG",
+        "GPHK-SAP"
+      ],
+      "author_consensus_group": "g1",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-facbf2ea84824ff55c4f",
+      "trial": "SURMOUNT-1",
+      "registration": "NCT04184622",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "previous": "unknown",
+      "proposed": "unknown",
+      "arm_facts": [],
+      "rationale": "The initial phase and the subset with later prediabetes follow-up have different scopes. Table S7 does not explicitly resolve later ideation and overlapping depression is possible. The frozen source-defined safety position extends to week 193.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHK-REG",
+        "GPHK-SAP",
+        "WS2"
+      ],
+      "author_consensus_group": "window",
+      "consensus_classification": "unknown"
+    },
+    {
+      "judgment_id": "CJ28-5394135b02ebc4e36588",
+      "trial": "SURMOUNT-1",
+      "registration": "NCT04184622",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "rationale": "The EMA text ties the only pooled placebo ideation participant to SURMOUNT-1. FDA and Wadden supply the complete initial-phase context and the trial flow identifies the four denominators.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHK-REG",
+        "GPHK-SAP"
+      ],
+      "author_consensus_group": "g1",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-eec857031734e5ce2814",
+      "trial": "SURMOUNT-2",
+      "registration": "NCT04657003",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "rationale": "The full two-trial FDA set has a single placebo case, located in SURMOUNT-1 by EMA; no active cases were identified in either study. Each original arm therefore has zero recorded cases in the compatible window.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHL-REG",
+        "GPHL-SAP"
+      ],
+      "author_consensus_group": "g2",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-8bd6f4194eecafa56c0a",
+      "trial": "SURMOUNT-2",
+      "registration": "NCT04657003",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ITT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "rationale": "The full two-trial FDA set has a single placebo case, located in SURMOUNT-1 by EMA; no active cases were identified in either study. Each original arm therefore has zero recorded cases in the compatible window.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHL-REG",
+        "GPHL-SAP"
+      ],
+      "author_consensus_group": "g2",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-1d7b12e37c523fcb7b34",
+      "trial": "SURMOUNT-2",
+      "registration": "NCT04657003",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "rationale": "The full two-trial FDA set has a single placebo case, located in SURMOUNT-1 by EMA; no active cases were identified in either study. Each original arm therefore has zero recorded cases in the compatible window.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHL-REG",
+        "GPHL-SAP"
+      ],
+      "author_consensus_group": "g2",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-7288099409df463264ee",
+      "trial": "SURMOUNT-2",
+      "registration": "NCT04657003",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "rationale": "The full two-trial FDA set has a single placebo case, located in SURMOUNT-1 by EMA; no active cases were identified in either study. Each original arm therefore has zero recorded cases in the compatible window.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHL-REG",
+        "GPHL-SAP"
+      ],
+      "author_consensus_group": "g2",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-545df6c7346744851a74",
+      "trial": "SURMOUNT-3",
+      "registration": "NCT04657016",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "rationale": "The pooled ideation counts minus the matching two-trial subset identify one active participant and zero placebo participants. The registry identifies all randomized and dosed people in the two original arms.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHM-REG",
+        "GPHM-SAP",
+        "GPHM-P",
+        "TRAN"
+      ],
+      "author_consensus_group": "g3",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-bdfdd7f2d6f1160c48f1",
+      "trial": "SURMOUNT-3",
+      "registration": "NCT04657016",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ITT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "rationale": "The pooled ideation counts minus the matching two-trial subset identify one active participant and zero placebo participants. The registry identifies all randomized and dosed people in the two original arms.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHM-REG",
+        "GPHM-SAP",
+        "GPHM-P",
+        "TRAN"
+      ],
+      "author_consensus_group": "g3",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-edfa489109624f761091",
+      "trial": "SURMOUNT-3",
+      "registration": "NCT04657016",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "rationale": "The pooled ideation counts minus the matching two-trial subset identify one active participant and zero placebo participants. The registry identifies all randomized and dosed people in the two original arms.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHM-REG",
+        "GPHM-SAP",
+        "GPHM-P",
+        "TRAN"
+      ],
+      "author_consensus_group": "g3",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-9854e7f79cd9d6ccc884",
+      "trial": "SURMOUNT-3",
+      "registration": "NCT04657016",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "rationale": "The pooled ideation counts minus the matching two-trial subset identify one active participant and zero placebo participants. The registry identifies all randomized and dosed people in the two original arms.",
+      "source_keys": [
+        "WS4",
+        "FDA",
+        "EMA",
+        "WMAIN",
+        "GPHM-REG",
+        "GPHM-SAP",
+        "GPHM-P",
+        "TRAN"
+      ],
+      "author_consensus_group": "g3",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-28a88e04539b6159b2d8",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "previous": "unknown",
+      "proposed": "unknown",
+      "arm_facts": [],
+      "rationale": "The analyzed 225 do not represent all 267 originally randomized people. The Japanese dossier excludes 42 people at one site. An event among those excluded remains compatible with its results.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-2e95d11802fd7c14e500",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "previous": "unknown",
+      "proposed": "unknown",
+      "arm_facts": [],
+      "rationale": "The analyzed 225 do not represent all 267 originally randomized people. The Japanese dossier excludes 42 people at one site. An event among those excluded remains compatible with its results.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-d5f17774ed35f6dd1e09",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ITT",
+      "previous": "unknown",
+      "proposed": "unknown",
+      "arm_facts": [],
+      "rationale": "The analyzed 225 do not represent all 267 originally randomized people. The Japanese dossier excludes 42 people at one site. An event among those excluded remains compatible with its results.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-f2e45945ade5d6abc17c",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ITT",
+      "previous": "unknown",
+      "proposed": "unknown",
+      "arm_facts": [],
+      "rationale": "The analyzed 225 do not represent all 267 originally randomized people. The Japanese dossier excludes 42 people at one site. An event among those excluded remains compatible with its results.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-059b02fbc8ede6f09eea",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "rationale": "The all-severity Japanese SMQ search reports no related TEAEs in any arm of the 225-person safety analysis. Both component PTs are in that search; attach the safety denominators by original arm.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ],
+      "author_consensus_group": "g4",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "rationale": "The all-severity Japanese SMQ search reports no related TEAEs in any arm of the 225-person safety analysis. Both component PTs are in that search; attach the safety denominators by original arm.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ],
+      "author_consensus_group": "g4",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-3e79a5cce5b6d1680270",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "rationale": "The all-severity Japanese SMQ search reports no related TEAEs in any arm of the 225-person safety analysis. Both component PTs are in that search; attach the safety denominators by original arm.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ],
+      "author_consensus_group": "g4",
+      "consensus_classification": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+      "trial": "SURMOUNT-J",
+      "registration": "NCT04844918",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "previous": "unknown",
+      "proposed": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "rationale": "The all-severity Japanese SMQ search reports no related TEAEs in any arm of the 225-person safety analysis. Both component PTs are in that search; attach the safety denominators by original arm.",
+      "source_keys": [
+        "JP-POP",
+        "JP-AE",
+        "GPHZ-REG",
+        "GPHZ-SAP"
+      ],
+      "author_consensus_group": "g4",
+      "consensus_classification": "complete_derived"
+    }
+  ],
+  "remaining_uncertainty": [
+    "SURMOUNT-1, week 193: the extension source groups MDD/SI and lists depression terms; the subgroup totals and depression totals are compatible with a participant having both. The full-window component count cannot be calculated by adding overlapping cohorts or assuming that an omitted preferred term is zero.",
+    "SURMOUNT-J: the observed zero in the 225 retained participants allows either zero or one or more cases among the 42 excluded. The primary whole randomized/treated positions therefore remain indeterminate. Table 39 for the structured instrument uses 224 respondents across arms and a different measurement.",
+    "The Japanese all-severity result applies only to that study and source's observed TEAE window. None of these newly attributed ideation cases establishes complete follow-up of every person to the trial's planned end. A recorded adverse-event numerator is specific to its source, approach and analysis set."
+  ],
+  "effect_of_this_evidence_only": {
+    "changed_positions": 15,
+    "derived_ideation": 13,
+    "derived_attempt": 2,
+    "remaining_unknown_among_20_positions": 5,
+    "historical_ideation_union_before": 11,
+    "historical_ideation_union_after_if_ratified": 14
+  },
+  "edition": "JPH28-20261208-SURMOUNT-CONSENSUS",
+  "consensus_path": "source_review/ratification/consensus.json",
+  "blinded_consensus_sha256": "2fc15bdf90c7d071a00dbef8b98dcec17892ae35e227fb0f9796b037a572bf3f",
+  "approval_scope": "Four trial groups (15 source classifications) and one decision on the SURMOUNT-1 safety window.",
+  "as_issued_assessment_sha256": "79fe36c52a9bef0a9a9ede60202d33e8684d71b1e51de30256ceb8f97ae63d78"
+}

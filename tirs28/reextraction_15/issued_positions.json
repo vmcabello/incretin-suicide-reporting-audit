@@ -1,0 +1,196 @@
+[
+  {
+    "judgment_id": "CJ28-3ba9fc63df1eb6193927",
+    "trial": "SURMOUNT-1",
+    "reference_id": "REF_HISTORICAL_TREATED",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04184622",
+    "arms": [
+      "Placebo",
+      "5 mg Tirzepatide",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-2abe948cefc9e41d92ea",
+    "trial": "SURMOUNT-1",
+    "reference_id": "REF_ITT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04184622",
+    "arms": [
+      "Placebo",
+      "5 mg Tirzepatide",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-5394135b02ebc4e36588",
+    "trial": "SURMOUNT-1",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04184622",
+    "arms": [
+      "Placebo",
+      "5 mg Tirzepatide",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-eec857031734e5ce2814",
+    "trial": "SURMOUNT-2",
+    "reference_id": "REF_HISTORICAL_TREATED",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657003",
+    "arms": [
+      "Placebo",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-8bd6f4194eecafa56c0a",
+    "trial": "SURMOUNT-2",
+    "reference_id": "REF_ITT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657003",
+    "arms": [
+      "Placebo",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-1d7b12e37c523fcb7b34",
+    "trial": "SURMOUNT-2",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657003",
+    "arms": [
+      "Placebo",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-7288099409df463264ee",
+    "trial": "SURMOUNT-2",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657003",
+    "arms": [
+      "Placebo",
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-545df6c7346744851a74",
+    "trial": "SURMOUNT-3",
+    "reference_id": "REF_HISTORICAL_TREATED",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657016",
+    "arms": [
+      "Placebo",
+      "Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-bdfdd7f2d6f1160c48f1",
+    "trial": "SURMOUNT-3",
+    "reference_id": "REF_ITT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657016",
+    "arms": [
+      "Placebo",
+      "Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-edfa489109624f761091",
+    "trial": "SURMOUNT-3",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657016",
+    "arms": [
+      "Placebo",
+      "Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-9854e7f79cd9d6ccc884",
+    "trial": "SURMOUNT-3",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04657016",
+    "arms": [
+      "Placebo",
+      "Tirzepatide"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-059b02fbc8ede6f09eea",
+    "trial": "SURMOUNT-J",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04844918",
+    "arms": [
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide",
+      "Placebo"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+    "trial": "SURMOUNT-J",
+    "reference_id": "REF_SAFETY_SOURCE",
+    "component": "suicide_attempt",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04844918",
+    "arms": [
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide",
+      "Placebo"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-3e79a5cce5b6d1680270",
+    "trial": "SURMOUNT-J",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicidal_ideation",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04844918",
+    "arms": [
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide",
+      "Placebo"
+    ]
+  },
+  {
+    "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+    "trial": "SURMOUNT-J",
+    "reference_id": "REF_ON_TREATMENT",
+    "component": "suicide_attempt",
+    "modality": "adverse_event_reports",
+    "registry": "NCT04844918",
+    "arms": [
+      "10 mg Tirzepatide",
+      "15 mg Tirzepatide",
+      "Placebo"
+    ]
+  }
+]

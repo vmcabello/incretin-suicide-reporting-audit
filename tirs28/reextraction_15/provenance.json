@@ -1,0 +1,39 @@
+{
+  "edition": "TIRS28-20261209-REEXTRACTION15",
+  "author_clarification": {
+    "date": "2026-12-09",
+    "source": "Study author, direct clarification to the study coordinator",
+    "role": "Third reviewer",
+    "status": "final",
+    "scope": "All 15 returned source re-extractions",
+    "account": "The author confirmed that these were the third reviewer's own final re-extractions and that she did not know the earlier answers.",
+    "basis": "This account supplies the final status and the information on prior knowledge. The blank personal declaration and missing closure time are retained as received."
+  },
+  "file_metadata": {
+    "status_as_exported": "draft",
+    "step": "The returned technical form describes preparation after exposure to December proposals. The note leaves the identity of the exposed person and the timing relative to the reviewer's own judgments unspecified.",
+    "tools_used_code": "substantive",
+    "issued_label": "AI or proposed answers used in extraction or judgment",
+    "received_label": "Tools or proposed answers used in extraction or judgment",
+    "interpretation": "The returned field indicates use of tools or proposed answers in extraction or judgment. The tool, operator, timing and extent of any assistance to the reviewer cannot be established from this field. The export alone cannot verify masking.",
+    "deidentification": "Only the personal name in the preparation note has been replaced by [reviewer]. All 15 scientific records are preserved in their original language. The raw files are retained privately."
+  },
+  "file_hashes_sha256": {
+    "archive_received": "991f3c83d72e211b570cf1cc37a17ee5df95da3c420811e1d1fcc7b7fbc26a98",
+    "archive_issued": "f78d4d13754302ffff76cc3f1deaee256405f7d8095fe7f79854b2f4ca9bc7a5",
+    "standalone_json": "ba925aefbbbff84993b56b0f07604dcdbccbb89fce02e7e9f69b5b3c7478bbf3",
+    "html": "ab798bd9e9b01dd9f5d109abf5329821a8e348998ea7292dee3124253021eac2",
+    "esm2": "83a229aabdf7a6a11377786d99d7b49225a966b27886a41f75c2ac5e2c2d9655"
+  },
+  "hash_guide": {
+    "archive_received": "Returned ZIP",
+    "archive_issued": "Issued ZIP with blank form",
+    "standalone_json": "Received JSON, byte-identical to the JSON in the returned ZIP",
+    "html": "Current private coordinator comparison",
+    "esm2": "December 8 TIRS Online Resource 2"
+  },
+  "records_canonical_sha256": "717743b94280a55db9deb749fffd238b98fcef5265fbb0892882e3b03ac48c28",
+  "records_encoding": "UTF-8 JSON array, sorted keys, unescaped non-ASCII, no spaces between structural tokens.",
+  "source_files_compared": 17,
+  "source_files_equal": "All issued and returned source files were compared byte for byte before de-identification. source_catalog.json identifies the files by hash and public link."
+}

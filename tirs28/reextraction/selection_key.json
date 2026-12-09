@@ -1,0 +1,363 @@
+{
+  "rule_version": "2026-12-02.1",
+  "frozen_input_sha256": "40639aba0427e478d027e09890b1b6039162765b2f7c9e185759cd9efdf3e805",
+  "seed": "JPH28-blind-primary-sources-20261202-round1",
+  "prespecified_before_blind_rating": true,
+  "no_reviewer_results_seen": true,
+  "design": "Nine purposive positions and two positions in each of five defined strata. Within each stratum select successively, preferring a previously unrepresented population across the full set, then an outcome not yet represented in that stratum, then the smallest SHA-256(seed|stratum|position ID). Order of strata as listed; display order independently hashed. Direct-event strata require at least one participant, and the retained-derivation stratum excludes classifications changed in December. The design tests application of the rules and does not estimate classification accuracy across all 784.",
+  "strata_in_order": [
+    "observed_event_direct",
+    "retained_derivation",
+    "indeterminate_examined",
+    "indeterminate_with_unavailable",
+    "bounded_incomplete"
+  ],
+  "records": [
+    {
+      "case_id": "V01",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-53f8fb4c1a533100547f",
+      "unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "trial": "SCALE Diabetes",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V02",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-597c39a95188994f33bd",
+      "unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "trial": "SCALE Maintenance",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V03",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-b46b6ddac14518adb126",
+      "unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "trial": "SCALE Diabetes",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 422
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "n": 0,
+          "N": 210
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 212
+        }
+      ]
+    },
+    {
+      "case_id": "V04",
+      "selection_reason": "observed_event_direct",
+      "judgment_id": "CJ28-df4a84e3a5c6518dfefd",
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_direct",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 4,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 2,
+          "N": 655
+        }
+      ]
+    },
+    {
+      "case_id": "V05",
+      "selection_reason": "observed_event_direct",
+      "judgment_id": "CJ28-ce8f71c066912d89e910",
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_direct",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 1,
+          "N": 655
+        }
+      ]
+    },
+    {
+      "case_id": "V06",
+      "selection_reason": "indeterminate_with_unavailable",
+      "judgment_id": "CJ28-08f67cac6461423e18ac",
+      "unit_id": "NCT04251156:CANDIDATE_BLOCK",
+      "trial": "STEP 7",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V07",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-5393358928b4949a4975",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V08",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-4ac76b2645dfa3bd345d",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V09",
+      "selection_reason": "indeterminate_examined",
+      "judgment_id": "CJ28-8ef33831c382b0c4c4f9",
+      "unit_id": "NCT03552757:CANDIDATE_BLOCK",
+      "trial": "STEP 2",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V10",
+      "selection_reason": "indeterminate_examined",
+      "judgment_id": "CJ28-ddf093f3fb51abb2250b",
+      "unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "trial": "STEP 3",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_ITT",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V11",
+      "selection_reason": "bounded_incomplete",
+      "judgment_id": "CJ28-1d5584e67c15c8e21001",
+      "unit_id": "NCT05040971:CANDIDATE_BLOCK",
+      "trial": "STEP 10",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "source_scoped_status": "bounded_not_complete",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V12",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-ad0dfebd46ec4bfca44a",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ]
+    },
+    {
+      "case_id": "V13",
+      "selection_reason": "retained_derivation",
+      "judgment_id": "CJ28-ad45e466861e4c6a2692",
+      "unit_id": "NCT02963922:CANDIDATE_BLOCK",
+      "trial": "SCALE Insulin",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 195
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 197
+        }
+      ]
+    },
+    {
+      "case_id": "V14",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-f0956d53a7e56344c722",
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_death",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ]
+    },
+    {
+      "case_id": "V15",
+      "selection_reason": "retained_derivation",
+      "judgment_id": "CJ28-221173b11dad9ab3d38c",
+      "unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "trial": "STEP 5",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ]
+    },
+    {
+      "case_id": "V16",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-74724456022a70f6cdbb",
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V17",
+      "selection_reason": "prespecified_case",
+      "judgment_id": "CJ28-e51512d30aa6d39f7d0c",
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "component": "suicide_death",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ]
+    },
+    {
+      "case_id": "V18",
+      "selection_reason": "bounded_incomplete",
+      "judgment_id": "CJ28-5c6e86d4b18137fda36b",
+      "unit_id": "NCT05412004:GPI1",
+      "trial": "SURMOUNT-OSA",
+      "component": "suicide_death",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_ON_TREATMENT",
+      "source_scoped_status": "bounded_not_complete",
+      "arm_facts": []
+    },
+    {
+      "case_id": "V19",
+      "selection_reason": "indeterminate_with_unavailable",
+      "judgment_id": "CJ28-83d35ca5dba651a4c9b7",
+      "unit_id": "NCT06041217:CANDIDATE_BLOCK",
+      "trial": "STEP 12",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "source_scoped_status": "unknown",
+      "arm_facts": []
+    }
+  ]
+}

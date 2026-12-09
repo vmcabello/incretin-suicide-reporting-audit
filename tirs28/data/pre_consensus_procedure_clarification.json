@@ -1,0 +1,17 @@
+{
+  "record_type": "reviewer_reported_procedural_clarification",
+  "date": "2026-12-02",
+  "review_round": "JPH28-20261126-REVISAO-INTEGRAL-784",
+  "applies_to": "Separate individual ratings of the 784 applicable positions before the reviewers reached joint consensus.",
+  "reporting_reviewer": "R1",
+  "source": "First reviewer’s explicit statement supplied to the editorial workflow on 2 December 2026.",
+  "declaration_pt": "O revisor 1 não teve acesso prévio às respostas do 2.",
+  "declaration_en": "R1 did not have access to R2’s responses before recording R1’s own ratings.",
+  "field": "separate_assessment_before_viewing_peer_ratings",
+  "current_value": "affirmed_by_reviewer",
+  "additional_context": "R2 had already affirmed separate completion before seeing the other reviewer’s ratings. Both reviewers previously reported no prior exposure to proposed classifications in this round. R1 had also clarified that the historical AI-draft label was erroneous.",
+  "agreement_scope": "Both reviewers reported that they rated the 784 positions independently of each other before joint consensus. Each recorded their own ratings before seeing the other reviewer’s responses and reported no prior exposure to proposed classifications in this round. The statistic describes agreement between the two study reviewers.",
+  "prior_agreement_record_sha256": "aac15e817af830edb2a4a804cbae697cff48c483311424d48c0d8c1dcc906651",
+  "prior_package_sha256": "65f8859377415653b962d3adeadba110fe1ebc6bfde83b97d249b481e9010acd",
+  "original_inputs": "history/consensus784_v2.1.0.zip, data/author_consensus.json and data/r1_provenance_correction.json"
+}

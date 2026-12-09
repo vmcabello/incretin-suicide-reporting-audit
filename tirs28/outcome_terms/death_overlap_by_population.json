@@ -1,0 +1,543 @@
+{
+  "baseline_sha256": "40639aba0427e478d027e09890b1b6039162765b2f7c9e185759cd9efdf3e805",
+  "counts": {
+    "both": 16,
+    "unknown": 6,
+    "mortality only": 4,
+    "AE only": 2
+  },
+  "populations": [
+    {
+      "unit_id": "NCT00781937:CANDIDATE_BLOCK",
+      "trial": "SCALE Maintenance",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-ba235f05ecf9c1a8d1a7",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-1923 v3.0, 31/10/2013 (28e001e7898d9b2388.pdf), PDF pp. 89, 97, 165–166 e 237–240, disposição, EA fatais e §12.6.8. Wadden et al. 2013 (761ed5f7baa578ebf3.pdf), PDF pp. 2–3 e 5, métodos, Figura 1 e segurança."
+        },
+        {
+          "id": "CJ28-ee066ce4365bae209f6a",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-1923 v3.0 de 31/10/2013 (28e001e7898d9b2388.pdf), PDF pp. 97 (SAS), 155, 165–166 (§§12.2 e 12.3.1, causa do único óbito) e 543 (janela da listagem). Wadden et al. 2013 (761ed5f7baa578ebf3.pdf), PDF p. 3, Figura 1 e disposição."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT01272219:CANDIDATE_BLOCK",
+      "trial": "SCALE Obesity and Prediabetes",
+      "group": "unknown",
+      "source_positions": [
+        {
+          "id": "CJ28-94a0ad766e0275084f05",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "CSR NN8022-1839 v1.0 de 28/10/2013 (a2a9e4ccc938c9bb91.pdf), PDF pp. 340–342 (relato de EA fatais, Tabela 12–9 e listagens 14.3.2.3 e 16.2.7.9–10). Pi-Sunyer et al. 2015 (52ac9a1348abd6606d.pdf), PDF p. 9, Tabela 3. NCT01272219 congelado, adverseEventsModule."
+        },
+        {
+          "id": "CJ28-2ea75748aacf172596ff",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "CSR NN8022-1839 v1.0 de 28/10/2013 (a2a9e4ccc938c9bb91.pdf), PDF pp. 340–342 (mortalidade, Tabela 12–9 e nota do comitê de adjudicação). ClinicalTrials.gov NCT01272219 versão 19/01/2018 (4d6de3cf9621b5559e.json), eventGroups, e sinopse da extensão (611ae22e0f3c94e9b9.pdf), disposição e segurança."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT01272232:CANDIDATE_BLOCK",
+      "trial": "SCALE Diabetes",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-f7752c9bacf3e9d15a89",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-1922 v1.0 de 28/10/2013 (1e09dc2a545d683fea.pdf), PDF pp. 195 e 203–204 (§12.3.1), 1102–1103 (EOT 14.3.1.20–21, EA fatais). Davies et al. 2015 (c0622c3d1c810fde08.pdf), PDF pp. 4 e 10, Figura 1 e causa do óbito."
+        },
+        {
+          "id": "CJ28-6765795a8996ab00644a",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-1922 v1.0 de 28/10/2013 (1e09dc2a545d683fea.pdf), PDF pp. 195 e 203–204 (§12.3.1), 1102–1103 (EOT 14.3.1.20–21, EA fatais). Davies et al. 2015 (c0622c3d1c810fde08.pdf), PDF pp. 4 e 10, Figura 1 e causa do óbito."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT01557166:CANDIDATE_BLOCK",
+      "trial": "SCALE Sleep Apnoea",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-2d524aa41c10c59412da",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-3970 v1.0, 15/10/2013 (2444875b096f6f124b.pdf), PDF pp. 69–70, 113, 186–187 e 191–192, visitas e aferição fora da janela de EA emergentes em retirados, e p. 848, Tabela 14.3.1.9, enumeração de EA após retirada. EOT 14.3.1.10 e 14.3.2.2, PDF pp. 849 e 929, listagens de EA fatais emergentes."
+        },
+        {
+          "id": "CJ28-f9e9e8b8f5921561a976",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-3970 v1.0, 15/10/2013 (2444875b096f6f124b.pdf), PDF pp. 69–70, 113, 186–187 e 191–192, visitas e aferição fora da janela de EA emergentes em retirados, e p. 848, Tabela 14.3.1.9, enumeração de EA após retirada. CSR §12.3.1, PDF p. 192, ausência de óbitos, e Tabela 14.3.1.25, PDF p. 880."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT02963922:CANDIDATE_BLOCK",
+      "trial": "SCALE Insulin",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-490f6cb92c599e50f8c2",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-4272 v1.0 de 04/03/2019 (51dbbedd380718e1c0.pdf), PDF pp. 93 (Tabela 10–1, fluxo 198/198 randomizados e 195/197 expostos), 154, 843 e 959 (14.3.1.24–25 e Listing 14.3.2.2). NCT02963922, versão de 30/03/2020 (bdd95b098c037f19da.json), adverseEventsModule (eventGroups e timeFrame); protocolo NN8022-4272 (b952ba809e71fbfda3.pdf), pp. 20, 28, 43, 58 e 65, e SAP (adbdf4908fedd9f019.pdf), §2.4.3."
+        },
+        {
+          "id": "CJ28-ed6b5e8fad1b1f923125",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-4272 v1.0 de 04/03/2019 (51dbbedd380718e1c0.pdf), PDF pp. 93 (Tabela 10–1, fluxo 198/198 randomizados e 195/197 expostos), 154, 843 e 959 (14.3.1.24–25 e Listing 14.3.2.2). NCT02963922, versão de 30/03/2020 (bdd95b098c037f19da.json), adverseEventsModule (eventGroups e timeFrame); protocolo NN8022-4272 (b952ba809e71fbfda3.pdf), pp. 20, 28, 43, 58 e 65, e SAP (adbdf4908fedd9f019.pdf), §2.4.3."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT02963935:CANDIDATE_BLOCK",
+      "trial": "SCALE IBT",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-69e0eaab0476d0781185",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-4274 v1.0 de 19/12/2018 (1b6bc830e6e5d7fd06.pdf), PDF pp. 87, 99 (Tabela 10–1 e fluxo, 142/140 randomizados e todos expostos), 139, 680–681 e 764 (14.3.1.23–24 e Listing 14.3.2.2). NCT02963935, versão de 11/03/2020 (ae94535eee89507e13.json), adverseEventsModule (eventGroups e timeFrame); protocolo NN8022-4274 (5044f3b461e694abfc.pdf), pp. 24, 35 e 46, e SAP (684d06493ee453b168.pdf), §2.4.3."
+        },
+        {
+          "id": "CJ28-446344f8cbd44682bac1",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "CSR NN8022-4274 v1.0 de 19/12/2018 (1b6bc830e6e5d7fd06.pdf), PDF pp. 87, 99 (Tabela 10–1 e fluxo, 142/140 randomizados e todos expostos), 139, 680–681 e 764 (14.3.1.23–24 e Listing 14.3.2.2). NCT02963935, versão de 11/03/2020 (ae94535eee89507e13.json), adverseEventsModule (eventGroups e timeFrame); protocolo NN8022-4274 (5044f3b461e694abfc.pdf), pp. 24, 35 e 46, e SAP (684d06493ee453b168.pdf), §2.4.3."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT03548935:CANDIDATE_BLOCK",
+      "trial": "STEP 1",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-39384d5141cb826dcce2",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1."
+        },
+        {
+          "id": "CJ28-f643678e8c18c91ef8fa",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT03552757:CANDIDATE_BLOCK",
+      "trial": "STEP 2",
+      "group": "unknown",
+      "source_positions": [
+        {
+          "id": "CJ28-5743455ab208261025f1",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "STEP 2, CSR NN9536-4374 v1.0, 28/08/2020, cópia acdbe377e5b800cfe8, PDF pp. 64, 150–151 e 764, Tabelas 12-3 e 14.3.1.69 e narrativa de adjudicação. ClinicalTrials.gov NCT03552757, cópia de 09/11/2021, participantFlowModule e adverseEventsModule."
+        },
+        {
+          "id": "CJ28-0d8d280db001efba96b6",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "STEP 2, CSR NN9536-4374 v1.0, 28/08/2020, cópia acdbe377e5b800cfe8, PDF pp. 64, 150–151 e 764, Tabelas 12-3 e 14.3.1.69 e narrativa de adjudicação. ClinicalTrials.gov NCT03552757, cópia de 09/11/2021, participantFlowModule e adverseEventsModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT03611582:CANDIDATE_BLOCK",
+      "trial": "STEP 3",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-c6521ff6b229744ef1f2",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "PMDA, Wegovy, módulo 2.7.6, K104, 2023, PDF pp. 75–77 (NN9536-4375 e disposição) e 87 (Tabela 7, eventos fatais no ensaio). ClinicalTrials.gov NCT03611582, cópia de 11/11/2021, participantFlowModule e adverseEventsModule."
+        },
+        {
+          "id": "CJ28-93974f9ff067df63bc00",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "ClinicalTrials.gov NCT03611582, cópia de 11/11/2021, participantFlowModule e adverseEventsModule. PMDA, Wegovy, módulo 2.7.6, K104, 2023, PDF pp. 75–77 (NN9536-4375 e disposição) e 87 (Tabela 7, eventos fatais no ensaio)."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT03693430:CANDIDATE_BLOCK",
+      "trial": "STEP 5",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-736ff5e78cf58e87b597",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Garvey et al. 2022, DOI 10.1038/s41591-022-02026-4, Tabela 3, nota de fatalidades e Figura 1. ClinicalTrials.gov NCT03693430, cópia de 06/07/2023, participantFlowModule e adverseEventsModule.eventGroups."
+        },
+        {
+          "id": "CJ28-843f0c825c23c31c350e",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Garvey et al. 2022, DOI 10.1038/s41591-022-02026-4, Tabela 3, nota de fatalidades e Figura 1. ClinicalTrials.gov NCT03693430, cópia de 06/07/2023, participantFlowModule e adverseEventsModule.eventGroups."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT03811574:CANDIDATE_BLOCK",
+      "trial": "STEP 6",
+      "group": "unknown",
+      "source_positions": [
+        {
+          "id": "CJ28-26c17844972943c84b63",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Kadowaki et al. 2022, DOI 10.1016/S2213-8587(22)00008-0, PDF pp. 3, 5 e 10–11, randomização, fluxo e Tabela 3. ClinicalTrials.gov NCT03811574, cópia de 22/03/2022, participantFlowModule e adverseEventsModule."
+        },
+        {
+          "id": "CJ28-02d667e8308aea25924b",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "Kadowaki et al. 2022, DOI 10.1016/S2213-8587(22)00008-0, PDF pp. 3, 5 e 10–11, randomização, fluxo e Tabela 3. ClinicalTrials.gov NCT03811574, cópia de 22/03/2022, participantFlowModule e adverseEventsModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04251156:CANDIDATE_BLOCK",
+      "trial": "STEP 7",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-0b3649803d2e3959f2df",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Mu et al. 2023, DOI 10.1016/S2213-8587(23)00388-1, PDF pp. 5 e 10, Figura 1 e Tabela 3 com notas de segurança. ClinicalTrials.gov NCT04251156, cópia de 29/01/2026, participantFlowModule, outcomeMeasuresModule e adverseEventsModule."
+        },
+        {
+          "id": "CJ28-ea1cc4e1fb4be6ad877d",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Mu et al. 2023, DOI 10.1016/S2213-8587(23)00388-1, PDF pp. 5 e 10, Figura 1 e Tabela 3 com notas de segurança. ClinicalTrials.gov NCT04251156, cópia de 29/01/2026, participantFlowModule, outcomeMeasuresModule e adverseEventsModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04074161:CANDIDATE_BLOCK",
+      "trial": "STEP 8",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-05d14daeff50cc15a6da",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Rubino et al. 2022, DOI 10.1001/jama.2021.23619, Métodos, Figura 1, Resultados/segurança e Tabela 3, notas a–c. Snitker et al. 2022, DOI 10.1111/dom.14809, suplemento eletrônico DOM-24-2273-s001, p. 9, Figura S2, braços e períodos (arquivo 09ace8ca382e4d8970). ClinicalTrials.gov NCT04074161, cópia de 19/05/2023, participantFlowModule e adverseEventsModule."
+        },
+        {
+          "id": "CJ28-5aabcc7ca55fe69011c3",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Rubino et al. 2022, DOI 10.1001/jama.2021.23619, Métodos, Figura 1, Resultados/segurança e Tabela 3, notas a–c. Snitker et al. 2022, DOI 10.1111/dom.14809, suplemento eletrônico DOM-24-2273-s001, p. 9, Figura S2, braços e períodos (arquivo 09ace8ca382e4d8970). ClinicalTrials.gov NCT04074161, cópia de 19/05/2023, participantFlowModule e adverseEventsModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05064735:CANDIDATE_BLOCK",
+      "trial": "STEP 9",
+      "group": "mortality only",
+      "source_positions": [
+        {
+          "id": "CJ28-8924c9051ef23c624f98",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Bliddal et al., PDF pp. 4, 8–9, Tabela 2 (4ebb5b9183d93d6444.pdf). Suplemento, PDF pp. 25–27, Tabelas S5–S7 (20d6884193e51b7fed.pdf). Registro europeu, seção Adverse events (009ab58a52c3ee9d8e.html). ClinicalTrials.gov NCT05064735, versão de 17/11/2025 (8ba4dfe92c259c42aa.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-1ae1f4f35750ef8e12fd",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Bliddal et al., PDF pp. 4, 8–9, Tabela 2 (4ebb5b9183d93d6444.pdf). Suplemento, PDF pp. 25–27, Tabelas S5–S7 (20d6884193e51b7fed.pdf). Registro europeu, seção Adverse events (009ab58a52c3ee9d8e.html). ClinicalTrials.gov NCT05064735, versão de 17/11/2025 (8ba4dfe92c259c42aa.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05040971:CANDIDATE_BLOCK",
+      "trial": "STEP 10",
+      "group": "mortality only",
+      "source_positions": [
+        {
+          "id": "CJ28-f7a8ff788fe4481dfc0f",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "McGowan et al., PDF pp. 4, 7–8, métodos, narrativa e Tabela 3 (630445699587d67d49.pdf). Apêndice 2, PDF pp. 19–20, 23–26 e 80–81, Tabelas S3, S6–S7 e §8.3.1 (4cef1dc21732701f2a.pdf). Registro europeu, Adverse events (40ab90af9da10ff8b5.html). ClinicalTrials.gov NCT05040971, versão de 29/01/2026 (36d0f9218985e2e924.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-5d23680770a8293f638d",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "McGowan et al., PDF pp. 4, 7–8, métodos, narrativa e Tabela 3 (630445699587d67d49.pdf). Apêndice 2, PDF pp. 19–20, 23–26 e 80–81, Tabelas S3, S6–S7 e §8.3.1 (4cef1dc21732701f2a.pdf). Registro europeu, Adverse events (40ab90af9da10ff8b5.html). ClinicalTrials.gov NCT05040971, versão de 29/01/2026 (36d0f9218985e2e924.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04998136:CANDIDATE_BLOCK",
+      "trial": "STEP 11",
+      "group": "mortality only",
+      "source_positions": [
+        {
+          "id": "CJ28-0bb28d5281348a61e96d",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Artigo STEP 11, PDF pp. 3–4 e 8 (Tabela 2, d5facc202fabc2be4e.pdf). Apêndice 4, PDF pp. 18–20 (0c3cef2cfa71639dfc.pdf). ClinicalTrials.gov NCT04998136, versão de 30/12/2025 (eacdf475e6708d1767.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-8aa5c2846c18f8344f0a",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Artigo STEP 11, PDF pp. 3–4 e 8 (Tabela 2, d5facc202fabc2be4e.pdf). Apêndice 4, PDF pp. 18–20 (0c3cef2cfa71639dfc.pdf). ClinicalTrials.gov NCT04998136, versão de 30/12/2025 (eacdf475e6708d1767.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT06041217:CANDIDATE_BLOCK",
+      "trial": "STEP 12",
+      "group": "mortality only",
+      "source_positions": [
+        {
+          "id": "CJ28-ca04b0706c9aa20e1e4f",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Sinopse CSR NN9536-4706 v1.0, 22/08/2025, PDF pp. 11–12, 19, 21–22 e 29 (baf509ac3c7067e8d2.pdf). Guo et al., suplemento 2, PDF pp. 30–31, Tabela S4, e p. 108, §8.3.6 (a84e97b42e9c0eb9cb.pdf). Artigo DOI 10.1016/S2213-8587(26)00133-6: resumo localizado (PMID 42575111); texto integral bloqueado no ScienceDirect e em The Lancet nesta conferência. ClinicalTrials.gov NCT06041217, versão de 18/05/2026 (aafd713f68393479d2.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-6b13094b8ecf1ece5421",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Sinopse CSR NN9536-4706 v1.0, 22/08/2025, PDF pp. 11–12, 19, 21–22 e 29 (baf509ac3c7067e8d2.pdf). Guo et al., suplemento 2, PDF pp. 30–31, Tabela S4, e p. 108, §8.3.6 (a84e97b42e9c0eb9cb.pdf). Artigo DOI 10.1016/S2213-8587(26)00133-6: resumo localizado (PMID 42575111); texto integral bloqueado no ScienceDirect e em The Lancet nesta conferência. ClinicalTrials.gov NCT06041217, versão de 18/05/2026 (aafd713f68393479d2.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05646706:CANDIDATE_BLOCK",
+      "trial": "STEP UP",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-e7ac7ed792b7a6e2fd3f",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Wharton et al., PDF pp. 4, 10–11, métodos e Tabela 3 (8004a55f9a5aa9132d.pdf). Registro europeu, Adverse events (ced8cde047ec0d43bc.html). EMA CHMP, semaglutida 7,2 mg, PDF pp. 6, 74 e 78–79 (4ebb5cb4d7ecb9166f.pdf). ClinicalTrials.gov NCT05646706, versão de 23/04/2026 (5a97c4037929549bd2.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-5d4860a453e6556dde13",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Wharton et al., PDF pp. 4, 10–11, métodos e Tabela 3 (8004a55f9a5aa9132d.pdf). Registro europeu, Adverse events (ced8cde047ec0d43bc.html). EMA CHMP, semaglutida 7,2 mg, PDF pp. 6, 74 e 78–79 (4ebb5cb4d7ecb9166f.pdf). ClinicalTrials.gov NCT05646706, versão de 23/04/2026 (5a97c4037929549bd2.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05649137:CANDIDATE_BLOCK",
+      "trial": "STEP UP T2D",
+      "group": "unknown",
+      "source_positions": [
+        {
+          "id": "CJ28-6bbdcc1492db694eafc7",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Davies et al., PDF pp. 4, 11–12, métodos, Tabela 3 e nota de causas (934033efe5a3c90c2c.pdf). Apêndice 4, PDF pp. 21–22, 25–27, Tabelas 5–8 (419d62daf0ca28df84.pdf). Registro europeu, Adverse events (18cc78bc68405987ee.html). EMA CHMP, PDF pp. 6, 78–79 (4ebb5cb4d7ecb9166f.pdf). ClinicalTrials.gov NCT05649137, versão de 27/04/2026 (79d6c6731d5eaec2bf.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-ae34c9d82afe3425e62b",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "Davies et al., PDF pp. 4, 11–12, métodos, Tabela 3 e nota de causas (934033efe5a3c90c2c.pdf). Apêndice 4, PDF pp. 21–22, 25–27, Tabelas 5–8 (419d62daf0ca28df84.pdf). Registro europeu, Adverse events (18cc78bc68405987ee.html). EMA CHMP, PDF pp. 6, 78–79 (4ebb5cb4d7ecb9166f.pdf). ClinicalTrials.gov NCT05649137, versão de 27/04/2026 (79d6c6731d5eaec2bf.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04788511:CANDIDATE_BLOCK",
+      "trial": "STEP HFpEF",
+      "group": "unknown",
+      "source_positions": [
+        {
+          "id": "CJ28-c4d18ca4a519154847f1",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Kosiborod et al., PDF pp. 4, 9 e 13–14, métodos e Tabela 3 (013b84a4bcb9cd990f.pdf). Apêndice NEJM, PDF pp. 25–27, Tabela S5 (dd0b03a7e4fffd5325.pdf). Protocolo EX9536-4665 v6, §8.3, e registro europeu, Adverse events (dcc281333680fa5986.html). ClinicalTrials.gov NCT04788511, versão de 05/12/2025 (42a8b2182f58100df3.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-7843d05c6ca830f9fd5b",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "Kosiborod et al., PDF pp. 4, 9 e 13–14, métodos e Tabela 3 (013b84a4bcb9cd990f.pdf). Apêndice NEJM, PDF pp. 25–27, Tabela S5 (dd0b03a7e4fffd5325.pdf). Protocolo EX9536-4665 v6, §8.3, e registro europeu, Adverse events (dcc281333680fa5986.html). ClinicalTrials.gov NCT04788511, versão de 05/12/2025 (42a8b2182f58100df3.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04916470:CANDIDATE_BLOCK",
+      "trial": "STEP HFpEF DM",
+      "group": "unknown",
+      "source_positions": [
+        {
+          "id": "CJ28-6472fbbb77e3724d38f0",
+          "modality": "adverse_event_reports",
+          "status": "unknown",
+          "locator": "Kosiborod et al., PDF pp. 3, 6, 11–12, Tabela 3 (aa56a1e39c5a108075.pdf). Apêndice NEJM, PDF pp. 40–44, Tabelas S9–S10 (114b4e2b8c315c787a.pdf). Protocolo NEJM, PDF p. 47, §8.3, e registro europeu, Adverse events (228999893dc28ba0da.html). ClinicalTrials.gov NCT04916470: resultado recuperado de 02/11/2026 (c3d7a1c5e7c47a91f5.json); cópia de 26/11/2025 sem resultados (355b3bf8a9a38c3214.json), resultsSection.participantFlowModule e adverseEventsModule: grupos, período e termos."
+        },
+        {
+          "id": "CJ28-3cb1d2dde4b73b8e8fd2",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "Kosiborod et al., PDF pp. 3, 6, 11–12, Tabela 3 (aa56a1e39c5a108075.pdf). Apêndice NEJM, PDF pp. 40–44, Tabelas S9–S10 (114b4e2b8c315c787a.pdf). Protocolo NEJM, PDF p. 47, §8.3, e registro europeu, Adverse events (228999893dc28ba0da.html). ClinicalTrials.gov NCT04916470: resultado recuperado de 02/11/2026 (c3d7a1c5e7c47a91f5.json); cópia de 26/11/2025 sem resultados (355b3bf8a9a38c3214.json), resultsSection.participantFlowModule e adverseEventsModule.timeFrame / eventGroups.deathsNumAffected / deathsNumAtRisk."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04184622:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-1",
+      "group": "AE only",
+      "source_positions": [
+        {
+          "id": "CJ28-f0956d53a7e56344c722",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. SAP GPHK v2 (a52afc983946e5a33d), PDF pp. 19–20, 36 e 50–52, populações, janela e §6.14.3.11. ClinicalTrials.gov NCT04184622, cópia 24/07/2025 (d950bdc421e488550d), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+        },
+        {
+          "id": "CJ28-4ac76b2645dfa3bd345d",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "Jastreboff et al., suplemento NEJM 2022 (89affea5b5e992e4bc), PDF p. 33, Tabela S6, causas dos 11 óbitos da fase inicial. SAP GPHK v2 (a52afc983946e5a33d), PDF pp. 19–20, 36 e 50–52, populações, janela e §6.14.3.11. ClinicalTrials.gov NCT04184622, cópia 24/07/2025 (d950bdc421e488550d), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04657003:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-2",
+      "group": "AE only",
+      "source_positions": [
+        {
+          "id": "CJ28-e51512d30aa6d39f7d0c",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "FDA, revisão clínica NDA 217806 (4ffc5bea3995829869), PDF pp. 195–197, Suicidality e busca de relatos de EA. SAP GPHL v2 (8a2b43ea6c74c69348), PDF pp. 19–21 e 46–48, conjunto de segurança e §4.6.5.9. ClinicalTrials.gov NCT04657003, cópia 08/04/2024 (928e5d0e0d010ed530), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+        },
+        {
+          "id": "CJ28-74724456022a70f6cdbb",
+          "modality": "all_cause_mortality_derivation",
+          "status": "unknown",
+          "locator": "Garvey et al., suplemento Lancet 2023 (5eaa07a62f45e2a8ca), PDF p. 22, Tabela S4, casos fatais. Garvey et al., Lancet 2023 (309815fc7ea758643f), Results, Safety e tabela de eventos adversos. SAP GPHL v2 (8a2b43ea6c74c69348), PDF pp. 19–21 e 46–48, conjunto de segurança e §4.6.5.9. ClinicalTrials.gov NCT04657003, cópia 08/04/2024 (928e5d0e0d010ed530), participantFlowModule e adverseEventsModule, timeFrame, eventGroups e seriousEvents."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04657016:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-3",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-a3331d7fcf9b36f3c1f6",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Wadden et al., Obesity 2026, DOI 10.1002/oby.70122 (2beda1e5ae1e8b0a65), PDF pp. 3, 7–10, §§2.2–2.4 e 3.2.5, Tabelas 5–6. Wadden et al., Obesity 2026, suplemento 1 (afb53f40423bbc64bb), PDF pp. 1 e 9, período e Tabela S4 de EA psiquiátricos. SAP GPHM v3 (0d930dd43d8b297deb), PDF pp. 21, 23, 35 e 51–53, população, janela e §4.6.5.9. ClinicalTrials.gov NCT04657016, cópia 16/05/2024 (ebfd128bebb56a6ad5), participantFlowModule e adverseEventsModule, timeFrame e eventGroups. Wadden et al., Nature Medicine 2023 (9d114b4c454f554f31), Results/Safety, Tabela 3, Methods/Statistical analysis e fluxo."
+        },
+        {
+          "id": "CJ28-bf798685078212d455aa",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "SAP GPHM v3 (0d930dd43d8b297deb), PDF pp. 21, 23, 35 e 51–53, população, janela e §4.6.5.9. ClinicalTrials.gov NCT04657016, cópia 16/05/2024 (ebfd128bebb56a6ad5), participantFlowModule e adverseEventsModule, timeFrame e eventGroups. Wadden et al., Nature Medicine 2023 (9d114b4c454f554f31), Results/Safety, Tabela 3, Methods/Statistical analysis e fluxo."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05024032:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-CN",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-7f7ea0645b2051ca5b56",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Zhao et al., JAMA 2024, DOI 10.1001/jama.2024.9217, Figura 1, Métodos, Resultados e Tabela 3 (be13dced29182094f0). Suplemento 2, PDF p. 20, eTabela 6 (fea46a13a023ffb22f). SAP GPIA v1, PDF pp. 14–15, 26–27, 37 e 55 (c274583efd82596d47). Protocolo GPIA(a), PDF pp. 29, 52–54 e 67, §§5.1.1.2.2, 9.2–9.2.2 e 10.3.4.4 (fe0b5e18bdd21cda87). ClinicalTrials.gov NCT05024032, cópia de 19/01/2024 (df873650eb6978ed4e), participantFlowModule e adverseEventsModule, grupos, janela, termos graves e limiar dos demais."
+        },
+        {
+          "id": "CJ28-a436d1964c4ee8dcb5dd",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Zhao et al., JAMA 2024 (be13dced29182094f0), Fig. 1, Statistical Analysis e Tabela 3, Adverse Events and Tolerability. SAP GPIA v1 (c274583efd82596d47), PDF pp. 14–15, 26–27, 37–39 e 55, §§6.13.3.10–10.2 e apêndice 1. ClinicalTrials.gov NCT05024032, cópia 19/01/2024 (df873650eb6978ed4e), adverseEventsModule e outcomeMeasuresModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT04844918:CANDIDATE_BLOCK",
+      "trial": "SURMOUNT-J",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-bcb21fd6d21010adbc32",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "Kadowaki et al., Lancet Diabetes Endocrinol 2025, DOI 10.1016/S2213-8587(24)00377-2, PDF pp. 5 e 10, Figura 1 e Tabela 3 (c42430d9f50c5a41d3). Apêndice 2, PDF p. 11, Tabela S5 dos 17 centros, p. 12, Tabela S6, e pp. 28, 30 e 33, Tabelas S1, S3 e S5 dos 18 centros (84ecc4bf50218bd942). SAP GPHZ v1, PDF pp. 20–22, 39, 54 e 75, população, janela, §§4.5.3.1–2 e 4.5.5.9 (b2e785354d8798db26). Protocolo GPHZ(b), PDF p. 111, §10.4.2, critério de gravidade de EA (196dc9164a16e7a00d). ClinicalTrials.gov NCT04844918, cópia de 16/07/2024 (90b24e8288f8b26f71), adverseEventsModule, grupos dos 17 centros e termos graves."
+        },
+        {
+          "id": "CJ28-582dff9842b7d0a436b3",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Kadowaki et al., Lancet Diabetes Endocrinol 2025 (c42430d9f50c5a41d3), PDF pp. 3, 5 e 10, desenho, Fig. 1, Statistical Analysis e Tabela 3. Kadowaki et al., apêndice 2 (84ecc4bf50218bd942), PDF pp. 8–13, 28, 30–33, 59–75 e 118–119, segurança 17/18 centros e protocolo §8.2.5. SAP GPHZ v1 (b2e785354d8798db26), PDF pp. 20–22, 39, 54–56 e 75, Tabela GPHZ.4.1 e §§4.5.3.1, 4.5.5.9. Protocolo GPHZ (196dc9164a16e7a00d), PDF pp. 21–28 e 84–85, calendário e monitoramento de depressão e suicidabilidade. ClinicalTrials.gov NCT04844918, cópia 16/07/2024 (90b24e8288f8b26f71), eventGroups, seriousEvents, otherEvents e outcomeMeasuresModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05412004:GPI1",
+      "trial": "SURMOUNT-OSA",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-a7b4a72a0c952a7b6a3f",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos. FDA, revisão clínica NDA 215256/S-011 (Wegovy), PDF p. 184, Tabela 53, para confirmar os termos preferenciais incluídos na consulta MedDRA estreita. SHA-256 2af837e263598f12b650508854257f834dcc42b0cedd6f18f04529e1a4e94d7e. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf."
+        },
+        {
+          "id": "CJ28-142702f7fa3b9f3f17ac",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Malhotra et al., NEJM 2024 (b940ecca52e358709d), PDF pp. 5, 9–10, segurança, ausência de óbitos e Tabela 4. Malhotra et al., suplemento (d187537213ad745e3c), PDF pp. 1–34, especialmente p. 10, triagem. Protocolo GPIF(c) (7d43af56ae2a8c3c53), PDF pp. 20–24, 34 e 55–56, calendário, triagem e §8.2.6.1. Protocolo NEJM (77354cd3cdae013fb2), PDF pp. 20, 33 e 54–55. SAP GPIF v3 (fe1c41b90f27a4591c), PDF pp. 25–27, 38, 51–53 e 63, conjuntos, janela, §§4.6.3.9–9.2 e apêndice 1. ClinicalTrials.gov NCT05412004, cópia 30/04/2025 (0a16d146000a107993), participantFlowModule, adverseEventsModule e outcomeMeasuresModule."
+        }
+      ]
+    },
+    {
+      "unit_id": "NCT05412004:GPI2",
+      "trial": "SURMOUNT-OSA",
+      "group": "both",
+      "source_positions": [
+        {
+          "id": "CJ28-c4f4396d18c5697fbb00",
+          "modality": "adverse_event_reports",
+          "status": "complete_derived",
+          "locator": "FDA, revisão multidisciplinar NDA 217806/S-013, concluída em 18/12/2024, PDF pp. 155–158 (§§8.2.1–8.2.6) e pp. 167–168 (§8.2.11.7 e Tabela 36). SHA-256 f601d7c212067033dd44992572174937718319bf5955ccd38eca555c5103250d. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217806Orig1s013.pdf. ClinicalTrials.gov NCT05412004, cópia de 30/04/2025 (0a16d146000a107993.json), resultsSection.participantFlowModule, marcos STARTED e Received at Least One Dose of Study Drug, e adverseEventsModule, timeFrame, eventGroups, seriousEvents[Suicide attempt] e frequencyThreshold. SAP GPIF v3, aprovado em 28/02/2024 (fe1c41b90f27a4591c.pdf), PDF pp. 24–25, 27 e 38. Apêndice 1, p. 63, consultas MedDRA de escopo estreito 20000037 (comportamento suicida/autolesão) e 20000167 (depressão, excluindo suicídio e autolesão). Malhotra et al., NEJM 2024, PDF pp. 3–5 e 9–10 (b940ecca52e358709d.pdf), janela de seguimento, Figura 1 e Tabela 4, para confirmação dos subestudos e dos expostos. FDA, revisão clínica NDA 215256/S-011 (Wegovy), PDF p. 184, Tabela 53, para confirmar os termos preferenciais incluídos na consulta MedDRA estreita. SHA-256 2af837e263598f12b650508854257f834dcc42b0cedd6f18f04529e1a4e94d7e. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf."
+        },
+        {
+          "id": "CJ28-be6b380cbbf5a0337eb7",
+          "modality": "all_cause_mortality_derivation",
+          "status": "complete_derived",
+          "locator": "Malhotra et al., NEJM 2024 (b940ecca52e358709d), PDF pp. 5, 9–10, segurança, ausência de óbitos e Tabela 4. Malhotra et al., suplemento (d187537213ad745e3c), PDF pp. 1–34, especialmente p. 10, triagem. Protocolo GPIF(c) (7d43af56ae2a8c3c53), PDF pp. 20–24, 34 e 55–56, calendário, triagem e §8.2.6.1. Protocolo NEJM (77354cd3cdae013fb2), PDF pp. 20, 33 e 54–55. SAP GPIF v3 (fe1c41b90f27a4591c), PDF pp. 25–27, 38, 51–53 e 63, conjuntos, janela, §§4.6.3.9–9.2 e apêndice 1. ClinicalTrials.gov NCT05412004, cópia 30/04/2025 (0a16d146000a107993), participantFlowModule, adverseEventsModule e outcomeMeasuresModule."
+        }
+      ]
+    }
+  ]
+}

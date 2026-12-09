@@ -1,0 +1,251 @@
+{
+  "scope": "Screen of every formerly direct position and every complete position with a nonzero participant count. Focused source checks covered the assignment rules and reported evidence in the affected dossiers; no repeat independent human review is implied.",
+  "positions": [
+    {
+      "judgment_id": "CJ28-9741ec63b2cce4b2e992",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-7d0aaeeda779939ad25d",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-445955b29188219aae24",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-597c39a95188994f33bd",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-5e4af36cba216b45e176",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-4d39d7a79b3129b6413d",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-4018620bacba24710a6b",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-ff3079a2094190dc1123",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-b46b6ddac14518adb126",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-a9429c39c5fd97dcae18",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-62d6008ef797bece5cf5",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-55f9b6fbb81e397fb2e7",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-4e0e191fdf3929b874f6",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-aacee45251a7b1a3d332",
+      "trial": "STEP 1",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-5a7520887c6bbfc92e4b",
+      "trial": "STEP 1",
+      "reference_id": "REF_ITT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-dbcbfc949849ce800bfb",
+      "trial": "STEP 1",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-5225e518b818471af384",
+      "trial": "STEP 1",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-df4a84e3a5c6518dfefd",
+      "trial": "STEP 1",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-72258952fd10b1d4a605",
+      "trial": "STEP 1",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-8ef33831c382b0c4c4f9",
+      "trial": "STEP 2",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-ae779013c286694f8eb5",
+      "trial": "STEP 2",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-798cceb0f31bb575420b",
+      "trial": "STEP 5",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-93de957854760626d095",
+      "trial": "STEP 5",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_direct"
+    },
+    {
+      "judgment_id": "CJ28-ad0dfebd46ec4bfca44a",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-362f73be990904c52a46",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ITT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-17db44889c5401b04997",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-50571ca1f5e01af74499",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-57564fbce1bbcc7d3a69",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-31b7c8b91f9302db952f",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    },
+    {
+      "judgment_id": "CJ28-42b4a39f6edbadb2476d",
+      "trial": "SURMOUNT-OSA",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "source_scoped_status": "complete_derived"
+    }
+  ],
+  "unchanged_notes": [
+    "STEP 1 §10.8 explicitly confirms the actual product agreed with the assigned product for every participant.",
+    "SURMOUNT-1 SAP §6.2 pp. 19–20 expressly uses randomized treatment for safety; FDA NDA 217806 pp. 195–197 explicitly identifies randomized arms.",
+    "SURMOUNT-OSA GPI1 uses the dosed population by randomized arm (SAP GPIF v3 pp. 24–25, 27, 38; FDA NDA 217806/S-013 pp. 155–158, 167–168).",
+    "The pre-consensus agreement statistics use raw reviewer inputs, unaffected by this technical amendment."
+  ]
+}

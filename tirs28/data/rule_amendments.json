@@ -1,0 +1,482 @@
+{
+  "edition": "JPH28-20261202-SOURCE-RULE-REVIEW",
+  "author_ratification": "confirmed",
+  "rules": {
+    "eligibility": "Compare the actual protocol deviations against the audit population criteria. Establish n and N independently and use the same eligible population for all outcomes.",
+    "observed_coverage": "For structured assessment, require evidence of relevant postbaseline observation or an identified ascertainment rule sufficient to determine the outcome for every target participant. Retain source-reported summaries separately when coverage is unresolved.",
+    "pooled_zero": "A zero explicitly reported for the whole trial and distributed over arms with known denominators is derived. Direct support requires a compatible participant count for each original arm.",
+    "arm_attribution": "Preserve the original randomized arm for every analytical reference. A positive as-treated count needs a documented bridge to allocation. A cohort-wide zero may be transferred to exhaustive original arms with documented denominators, as a derivation."
+  },
+  "positions": [
+    {
+      "judgment_id": "CJ28-c08968c94b3c6a929853",
+      "trial": "STEP 1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "unknown",
+      "after": "complete_direct",
+      "rule": "eligibility",
+      "evidence": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1.",
+      "rationale": "All 1,961 participants were adults, met the metabolic population criterion and received their assigned product. Table 14.1.9 accounts for all 26 eligibility deviations. The flagged criteria concerned PHQ-9, pregnancy or contraception, recent glucose-lowering medication, or food diaries. None disqualified a participant under the audit criteria. The original-arm denominators are 1,306 and 655. Table 14.3.1.5 reports affected people during the in-trial window.",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 5,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 2,
+          "N": 655
+        }
+      ],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-ce8f71c066912d89e910",
+      "trial": "STEP 1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "before": "unknown",
+      "after": "complete_direct",
+      "rule": "eligibility",
+      "evidence": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1.",
+      "rationale": "All 1,961 participants were adults, met the metabolic population criterion and received their assigned product. Table 14.1.9 accounts for all 26 eligibility deviations. The flagged criteria concerned PHQ-9, pregnancy or contraception, recent glucose-lowering medication, or food diaries. None disqualified a participant under the audit criteria. The original-arm denominators are 1,306 and 655. Table 14.3.1.5 reports affected people during the in-trial window.",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 1,
+          "N": 655
+        }
+      ],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-39384d5141cb826dcce2",
+      "trial": "STEP 1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_death",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "complete_derived",
+      "rule": "eligibility",
+      "evidence": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1.",
+      "rationale": "All 1,961 participants were adults, met the metabolic population criterion and received their assigned product. Table 14.1.9 accounts for all 26 eligibility deviations. The flagged criteria concerned PHQ-9, pregnancy or contraception, recent glucose-lowering medication, or food diaries. None disqualified a participant under the audit criteria. The original-arm denominators are 1,306 and 655. Two people died. The adjudicated causes exclude suicide in both arms.",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 0,
+          "N": 655
+        }
+      ],
+      "operation": "Subtrair uma pessoa com morte adjudicada por outra causa da única pessoa falecida em cada braço. Resultado: zero por braço.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-f643678e8c18c91ef8fa",
+      "trial": "STEP 1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "before": "complete_derived",
+      "after": "complete_derived",
+      "rule": "eligibility",
+      "evidence": "NN9536-4373 v1.0, PDF pp. 37, 58, 65–66, 69–70, 84, 133–134, 210, 547 and 563. Tables 10-1, 10-2, 10-3, 14.1.9 and 14.3.1.5; sections 10.8 and 12.3.1.",
+      "rationale": "All 1,961 participants were adults, met the metabolic population criterion and received their assigned product. Table 14.1.9 accounts for all 26 eligibility deviations. The flagged criteria concerned PHQ-9, pregnancy or contraception, recent glucose-lowering medication, or food diaries. None disqualified a participant under the audit criteria. The original-arm denominators are 1,306 and 655. Two people died. The adjudicated causes exclude suicide in both arms.",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "n": 0,
+          "N": 1306
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "n": 0,
+          "N": 655
+        }
+      ],
+      "operation": "Subtrair uma pessoa com morte adjudicada por outra causa da única pessoa falecida em cada braço. Resultado: zero por braço.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-445955b29188219aae24",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "before": "complete_direct",
+      "after": "unknown",
+      "rule": "observed_coverage",
+      "evidence": "NN8022-1923 v3.0, §12.6.8, PDF pp. 237–240; Table 14.3.6.11 p. 989, Table 14.3.6.12 p. 990 and item Tables 14.3.6.13–18 pp. 991–996. Wadden et al. 2013, Fig. 1, doi:10.1038/ijo.2013.120.",
+      "rationale": "The week 0–56 SAS summary uses 212/210. The worst postbaseline item rows use 199/197 and the week-56 last-observation-carried-forward rows use 212/210. The aggregate is preserved as reported; observed outcomes among the remaining SAS members cannot be identified from these tables.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-597c39a95188994f33bd",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "before": "complete_direct",
+      "after": "unknown",
+      "rule": "observed_coverage",
+      "evidence": "NN8022-1923 v3.0, §12.6.8, PDF pp. 237–240; Table 14.3.6.11 p. 989, Table 14.3.6.12 p. 990 and item Tables 14.3.6.13–18 pp. 991–996. Wadden et al. 2013, Fig. 1, doi:10.1038/ijo.2013.120.",
+      "rationale": "The week 0–56 SAS summary uses 212/210. The worst postbaseline item rows use 199/196 and the week-56 last-observation-carried-forward rows use 212/210. The aggregate is preserved as reported; observed outcomes among the remaining SAS members cannot be identified from these tables.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-9741ec63b2cce4b2e992",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "complete_derived",
+      "rule": "pooled_zero",
+      "evidence": "NN8022-1923 v3.0, §12.6.8, PDF pp. 237–240; Table 14.3.6.11 p. 989, Table 14.3.6.12 p. 990 and item Tables 14.3.6.13–18 pp. 991–996. Wadden et al. 2013, Fig. 1, doi:10.1038/ijo.2013.120.",
+      "rationale": "Section 12.6.8 reports a trial-wide absence of ideation adverse events during the trial and follow-up. The participant flow supplies the arm denominators.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 212
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 210
+        }
+      ],
+      "operation": "Distribute an explicit zero over the exhaustive participant groups and pair it with each documented arm denominator.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-7d0aaeeda779939ad25d",
+      "trial": "SCALE Maintenance",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "complete_derived",
+      "rule": "pooled_zero",
+      "evidence": "NN8022-1923 v3.0, §12.6.8, PDF pp. 237–240; Table 14.3.6.11 p. 989, Table 14.3.6.12 p. 990 and item Tables 14.3.6.13–18 pp. 991–996. Wadden et al. 2013, Fig. 1, doi:10.1038/ijo.2013.120.",
+      "rationale": "Section 12.6.8 reports a trial-wide absence of ideation adverse events during the trial and follow-up. The participant flow supplies the arm denominators.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 212
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 210
+        }
+      ],
+      "operation": "Distribute an explicit zero over the exhaustive participant groups and pair it with each documented arm denominator.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-b46b6ddac14518adb126",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "complete_derived",
+      "rule": "pooled_zero",
+      "evidence": "NN8022-1922 v1.0, PDF pp. 195, 203 and 299–302, especially p. 301 §12.6.4.2. Davies et al. 2015, Fig. 1, doi:10.1001/jama.2015.9676.",
+      "rationale": "The only ideation adverse event was recorded at screening before exposure. The CSR describes overall absence after exposure through follow-up. The flow identifies the three original-arm denominators.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 422
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "n": 0,
+          "N": 210
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 212
+        }
+      ],
+      "operation": "Distribute an explicit zero over the exhaustive participant groups and pair it with each documented arm denominator.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-a9429c39c5fd97dcae18",
+      "trial": "SCALE Diabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "complete_derived",
+      "rule": "pooled_zero",
+      "evidence": "NN8022-1922 v1.0, PDF pp. 195, 203 and 299–302, especially p. 301 §12.6.4.2. Davies et al. 2015, Fig. 1, doi:10.1001/jama.2015.9676.",
+      "rationale": "The only ideation adverse event was recorded at screening before exposure. The CSR describes overall absence after exposure through follow-up. The flow identifies the three original-arm denominators.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 0,
+          "N": 422
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "n": 0,
+          "N": 210
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 212
+        }
+      ],
+      "operation": "Distribute an explicit zero over the exhaustive participant groups and pair it with each documented arm denominator.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-8ef33831c382b0c4c4f9",
+      "trial": "STEP 2",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "unknown",
+      "rule": "arm_attribution",
+      "evidence": "NN9536-4374 v1.0, §9.7.1.1 p. 64, Table 10-1 pp. 73–74, §10.7 p. 92, Table 12-38 p. 205 and Table 14.3.1.5 pp. 611, 638.",
+      "rationale": "The in-trial and on-treatment safety tables each record one affected person under 2.4 mg by treatment received. Disposition provides the original-arm denominators but provides no participant-level link or statement of identical assignments for the affected person.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-ae779013c286694f8eb5",
+      "trial": "STEP 2",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "unknown",
+      "rule": "arm_attribution",
+      "evidence": "NN9536-4374 v1.0, §9.7.1.1 p. 64, Table 10-1 pp. 73–74, §10.7 p. 92, Table 12-38 p. 205 and Table 14.3.1.5 pp. 611, 638.",
+      "rationale": "The in-trial and on-treatment safety tables each record one affected person under 2.4 mg by treatment received. Disposition provides the original-arm denominators but provides no participant-level link or statement of identical assignments for the affected person.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-798cceb0f31bb575420b",
+      "trial": "STEP 5",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "complete_derived",
+      "rule": "arm_attribution",
+      "evidence": "Wadden et al. 2024, eTable 8 pp. 18, 20–21 (doi:10.1001/jamainternmed.2024.4346); Garvey et al. 2022, Fig. 1 and Table 3 (doi:10.1038/s41591-022-02026-4); NN9536-4378 CSR v1.0 §§9.7, 10.5.5.2 and 10.7, PDF pp. 53, 69, 72; SAP p. 11.",
+      "rationale": "eTable 8 directly reports zero for each safety group under treatment received. All 304 randomized participants received a dose and there were 152 in each original arm. This establishes two original-arm zeros by deduction.",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ],
+      "operation": "Combine zero across both as-treated groups, exhaustive exposure of the randomized cohort, and the original 152/152 denominators.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-93de957854760626d095",
+      "trial": "STEP 5",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "before": "complete_direct",
+      "after": "complete_derived",
+      "rule": "arm_attribution",
+      "evidence": "Wadden et al. 2024, eTable 8 pp. 18, 20–21 (doi:10.1001/jamainternmed.2024.4346); Garvey et al. 2022, Fig. 1 and Table 3 (doi:10.1038/s41591-022-02026-4); NN9536-4378 CSR v1.0 §§9.7, 10.5.5.2 and 10.7, PDF pp. 53, 69, 72; SAP p. 11.",
+      "rationale": "eTable 8 directly reports zero for each safety group under treatment received. All 304 randomized participants received a dose and there were 152 in each original arm. This establishes two original-arm zeros by deduction.",
+      "arm_facts": [
+        {
+          "arm": "Semaglutide",
+          "n": 0,
+          "N": 152
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 152
+        }
+      ],
+      "operation": "Combine zero across both as-treated groups, exhaustive exposure of the randomized cohort, and the original 152/152 denominators.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-5e4af36cba216b45e176",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "unknown",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+      "rationale": "The regulatory case narratives and Table S2 support the counts by exposure. The CSR assigns adverse events by treatment at onset and documents 24 participants who used incorrectly dispensed units. The cited records do not link each relevant person to an original randomized arm.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-4d39d7a79b3129b6413d",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "unknown",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+      "rationale": "The regulatory case narratives and Table S2 support the counts by exposure. The CSR assigns adverse events by treatment at onset and documents 24 participants who used incorrectly dispensed units. The cited records do not link each relevant person to an original randomized arm.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-4018620bacba24710a6b",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "unknown",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+      "rationale": "The regulatory case narratives and Table S2 support the counts by exposure. The CSR assigns adverse events by treatment at onset and documents 24 participants who used incorrectly dispensed units. The cited records do not link each relevant person to an original randomized arm.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-ff3079a2094190dc1123",
+      "trial": "SCALE Obesity and Prediabetes",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "unknown",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-1839 v1.0 PDF pp. 217–218, 324; FDA NDA 206321, clinical review pp. 240–243; O’Neil et al. 2017, §2.4 and Table S2 (doi:10.1111/dom.12963).",
+      "rationale": "The regulatory case narratives and Table S2 support the counts by exposure. The CSR assigns adverse events by treatment at onset and documents 24 participants who used incorrectly dispensed units. The cited records do not link each relevant person to an original randomized arm.",
+      "arm_facts": [],
+      "operation": null,
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-62d6008ef797bece5cf5",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "complete_derived",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-3970 v1.0, PDF pp. 98, 113, 124, 187 and 243–246; O’Neil et al. 2017, Table S2, participant 5 (doi:10.1111/dom.12963); FDA NDA 206321 p. 243.",
+      "rationale": "The single case during active exposure can be assigned to the original active arm. Both documented wrong-product dispensations were placebo given to active-assigned participants. The adverse-event series and flow supply one affected person among 176 exposed in the original active arm and zero among 179 in the original placebo arm.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 1,
+          "N": 176
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 179
+        }
+      ],
+      "operation": "Match the individual adverse-event account to Table S2 and the only documented direction of wrong-product dispensing. Use the original exposed denominators.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-55f9b6fbb81e397fb2e7",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "complete_derived",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-3970 v1.0, PDF pp. 98, 113, 124, 187 and 243–246; O’Neil et al. 2017, Table S2, participant 5 (doi:10.1111/dom.12963); FDA NDA 206321 p. 243.",
+      "rationale": "The single case during active exposure can be assigned to the original active arm. Both documented wrong-product dispensations were placebo given to active-assigned participants. The adverse-event series and flow supply one affected person among 176 exposed in the original active arm and zero among 179 in the original placebo arm.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 1,
+          "N": 176
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 179
+        }
+      ],
+      "operation": "Match the individual adverse-event account to Table S2 and the only documented direction of wrong-product dispensing. Use the original exposed denominators.",
+      "original_arm_scope": true
+    },
+    {
+      "judgment_id": "CJ28-4e0e191fdf3929b874f6",
+      "trial": "SCALE Sleep Apnoea",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "before": "complete_derived",
+      "after": "complete_derived",
+      "rule": "arm_attribution",
+      "evidence": "NN8022-3970 v1.0, PDF pp. 98, 113, 124, 187 and 243–246; O’Neil et al. 2017, Table S2, participant 5 (doi:10.1111/dom.12963); FDA NDA 206321 p. 243.",
+      "rationale": "The single case during active exposure can be assigned to the original active arm. Both documented wrong-product dispensations were placebo given to active-assigned participants. The adverse-event series and flow supply one affected person among 176 exposed in the original active arm and zero among 179 in the original placebo arm.",
+      "arm_facts": [
+        {
+          "arm": "liraglutide3.0mg",
+          "n": 1,
+          "N": 176
+        },
+        {
+          "arm": "placebo",
+          "n": 0,
+          "N": 179
+        }
+      ],
+      "operation": "Match the individual adverse-event account to Table S2 and the only documented direction of wrong-product dispensing. Use the original exposed denominators.",
+      "original_arm_scope": true
+    }
+  ],
+  "ratification_record": "data/rule_ratification.json",
+  "proposal_sha256": "8735da25b7dd921785b7b55bbc99787c05527fa611811ad40c3cd8b56e1d2eb4"
+}

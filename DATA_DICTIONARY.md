@@ -1,4 +1,20 @@
-# Essential data dictionary
+# Data dictionary for the 28 trial populations
+
+Use the [position ledger](tirs28/results/current_position_ledger.json) for individual judgments. Each row identifies a population (`unit_id`), reference population and follow-up window (`reference_id`), outcome (`component`) and method of ascertainment (`modality`). The stable record key is `judgment_id`.
+
+| Value of `source_scoped_status` | Interpretation |
+|---|---|
+| `complete_direct` | The source reports compatible person counts and denominators for every required original arm. |
+| `complete_derived` | A documented derivation establishes the required arm counts. |
+| `bounded_not_complete` | The examined source scope is insufficient to reconstruct the counts. |
+| `unknown` | A relevant uncertainty remains. See [reasons](tirs28/results/current_unknown_reasons.json). |
+| `not_applicable` | This outcome and method combination is structurally inapplicable and excluded from the 784 applicable positions. |
+
+The [aggregate results](tirs28/results/current_documentary_results.json) use trial populations as the denominator. Primary tables separate ascertainment methods. Secondary unions count each population once per outcome and reference. The [planned-end assessment](tirs28/followup/END_WINDOW_ASSESSMENT.json) applies a separate follow-up requirement.
+
+## Historical dictionary for the earlier 182/159-unit corpus
+
+The following text and its references to current files describe the earlier audit. Use the [release index](CURRENT_STATUS_INDEX.json) for the current edition.
 
 An **operational unit** is a retained randomized drug/placebo contrast. Families, bibliographic records, clinical reports and documentary positions are separate levels. A position has six identity fields: `unit_id`, `component`, `stage`, `modality`, `reference_id`, `window_id`. Its target is baseline-eligible exposed participants under original allocation over the initial parallel phase plus applicable planned post-discontinuation observation.
 

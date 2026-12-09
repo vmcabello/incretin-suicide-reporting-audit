@@ -1,0 +1,21 @@
+{
+  "schema": "JPH28_STEP11_STRICT_FOLLOWUP_V1",
+  "evidence_sha256": "7b05513831190d4aa5797495fa86a2eeed1d0d7903d5b97385fa641924473eb3",
+  "reviewer": "R1",
+  "timestamp_utc": "2026-12-09T01:41:47.692Z",
+  "procedure": "Author review of a disclosed technical assessment of the stricter follow-up rule.",
+  "decisions": [
+    {
+      "trial": "STEP 11",
+      "registry_id": "NCT04998136",
+      "position_id": "CJ28-8aa5c2846c18f8344f0a",
+      "analysis": "sensitivity_through_planned_end",
+      "target_week": 49,
+      "proposed_status": "indeterminate",
+      "decision": "accept_indeterminate",
+      "rationale": "A cobertura do estado vital de todos os participantes até a semana 49 é indeterminada. A Figura 1 de Lim et al. (p. 840) documenta a presença dos 101 participantes do braço semaglutida e dos 49 do placebo na visita de fim de tratamento, na semana 44. Seis e dois, respectivamente, interromperam o medicamento antes do previsto. A sinopse do estudo NN9536-4707 (pp. 6 e 10) registra oito interrupções de tratamento e nenhuma retirada do ensaio. O protocolo v6.0 (§ 7.1, p. 34 impressa) permitia dispensar o contato P18 da semana 49 se o medicamento tivesse sido interrompido mais de cinco semanas antes da visita de fim de tratamento e o seguimento pós-dose já tivesse sido cumprido. O plano de análise (Tabela 3-2, p. 13 impressa) define o término individual da observação. Permanece desconhecido quantas vezes a dispensa foi usada. Falta uma contagem de contatos P18 ou outra apuração do estado vital até a semana 49 que cubra os dois braços, inclusive os oito participantes. O registro NCT04998136 informa zero óbitos por qualquer causa no período observado (0/101 com semaglutida e 0/49 com placebo). Com esta classificação, a cobertura de mortalidade confirmada pelo critério estrito passa de 1/28 para 0/28 populações. A reconstrução histórica de morte por suicídio permanece em 22/28.",
+      "locator": ""
+    }
+  ],
+  "original_file_sha256": "aaae7d1a21f4377c6032cad9a143ef84b49c5f0d02d6e1db71532b978c6114ec"
+}

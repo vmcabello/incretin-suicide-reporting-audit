@@ -1,0 +1,40 @@
+{
+  "edition": "JPH28-20261208-STEP11-WEEK49-CONSENSUS",
+  "parent_sha256": "ad41cf4c7028ed02485033e1157044ea061b0b02e1980c355cb411ab935855d2",
+  "changes_to_main_grid_classifications": 0,
+  "step11_recorded_count_clarifications": [
+    "CJ28-8aa5c2846c18f8344f0a",
+    "CJ28-49a48a191a2c2de3a9e8",
+    "CJ28-8dc0f826ac21e2fb98cc",
+    "CJ28-b5a70234434f86348e3b"
+  ],
+  "surmount_j_scale_clarifications": [
+    "CJ28-57b7149563fde76a22b1",
+    "CJ28-ee62bebc1be6224c7ac6",
+    "CJ28-7114eb361873dad3ccc0",
+    "CJ28-360c66c3376a877b976b",
+    "CJ28-0b0102d139c4e88588f6",
+    "CJ28-5ab8129d0bd1adffaf6f",
+    "CJ28-cce0fdcf713bc6804c44",
+    "CJ28-d6f7ae334c4d48821c7e",
+    "CJ28-d91f5f2e130714adfb7a",
+    "CJ28-2d97c801f772d358d8d0",
+    "CJ28-beca336f6a65ec6c146a",
+    "CJ28-1276218301fc0593504e"
+  ],
+  "changed_strict_position": "CJ28-8aa5c2846c18f8344f0a",
+  "strict_before": "confirmed",
+  "strict_after": "indeterminate",
+  "human_review_required_for": [],
+  "surmount1_window": "Prior author decision retained. Present both initial-period outcomes on the same window; show the prediabetes extension separately.",
+  "support_files": [
+    "source_review/followup_and_scales/step11.json",
+    "source_review/followup_and_scales/surmount.json"
+  ],
+  "ratified_strict_position": "CJ28-8aa5c2846c18f8344f0a",
+  "primary_classification_changes_from_ratification": 0,
+  "consensus_file": "source_review/step11_ratification/consensus.json",
+  "blinded_consensus_sha256": "e4afffa32091ebdc111748908f1676797d327c86be8b4ca4f3581da1caf4a796",
+  "issued_evidence_sha256": "7b05513831190d4aa5797495fa86a2eeed1d0d7903d5b97385fa641924473eb3",
+  "ratification_scope": "One judgment: STEP 11 ascertainment of vital status through week 49 in the strict sensitivity analysis."
+}

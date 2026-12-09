@@ -5,3 +5,6 @@ core28/** -text
 
 # Preserve the archived ESM 2 payload byte for byte.
 consensus784/** -text
+
+# Keep the submitted TIRS Online Resource 2 files byte-identical.
+tirs28/** -text

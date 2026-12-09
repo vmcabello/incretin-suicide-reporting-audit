@@ -1,0 +1,441 @@
+{
+  "schema": "TIRS15_REEXTRACTION_V1",
+  "status": "draft",
+  "reviewer": "",
+  "independence": "",
+  "independence_note": "Rascunho técnico preparado para [reviewer] após exposição às propostas técnicas de dezembro sobre estas posições. As evidências registradas vieram dos documentos do ZIP. A identidade e a declaração de independência de uma pessoa revisora ficaram sem preenchimento.",
+  "tools_used": "substantive",
+  "closed_at": null,
+  "records": [
+    {
+      "judgment_id": "CJ28-3ba9fc63df1eb6193927",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "population": "O referencial inclui os elegíveis que receberam pelo menos uma dose na fase paralela inicial. Comparação paralela original GPHK em adultos com excesso de peso ou obesidade. Na ordem da ficha, os braços sorteados tiveram N de 643, 630, 636 e 630. Todos os randomizados receberam pelo menos uma dose, conforme S10, Participant Flow, e S04, PDF p. 52. O SAP S11, PDF p. 19, mantém a alocação original.",
+      "window": "Fase inicial, da randomização e primeira dose até a semana 72 e a visita 801 de segurança, quatro semanas depois quando aplicável. O SAP S11, PDF pp. 21 e 36–37, inclui os dados disponíveis após interrupção do produto enquanto a pessoa seguia em observação. A saída do estudo, perda de seguimento ou óbito pode encurtar a observação. S10 informa 41, 17, 15 e 13 perdas de seguimento na fase primária, na ordem da ficha. A extensão seletiva até 193 semanas é separada (S03, pp. 3 e 14). Os relatos após a retirada do produto integram a janela enquanto foram efetivamente coletados na fase inicial ou no seguimento aplicável.",
+      "source_locator": "S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto precedente. S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S10, ClinicalTrials.gov NCT04184622 de 24 jul. 2025, Participant Flow, Primary Treatment Period. S11, SAP GPHK v2, PDF pp. 19, 21 e 36–37. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9. S03, Tabela S7, PDF p. 14, para separar a extensão.",
+      "rationale": "Conto pessoas com pelo menos um TEAE codificado no termo preferido «Suicidal ideation», de qualquer gravidade. A EMA informa que todas as pessoas do grupo de suicídio/autolesão da AS1C pertenciam ao GPHK. Sua Tabela 65 contém uma pessoa com o PT no placebo e zero em cada dose ativa. A FDA confirma uma única pessoa com esse PT, sorteada para placebo, na busca inicial GPHK/GPHL. As duas pessoas ativas com «Suicide attempt» pertencem a outro termo. Restringir a contagem da EMA ao ensaio de origem e usar os denominadores próprios de S10 produz 1/643, 0/630, 0/636 e 0/630. Os denominadores da AS1C agrupada não são usados."
+    },
+    {
+      "judgment_id": "CJ28-2abe948cefc9e41d92ea",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "population": "O referencial inclui todos os originalmente randomizados. Os N coincidem com os da segurança porque todos receberam alguma dose. Comparação paralela original GPHK em adultos com excesso de peso ou obesidade. Na ordem da ficha, os braços sorteados tiveram N de 643, 630, 636 e 630. Todos os randomizados receberam pelo menos uma dose, conforme S10, Participant Flow, e S04, PDF p. 52. O SAP S11, PDF p. 19, mantém a alocação original.",
+      "window": "Fase inicial, da randomização e primeira dose até a semana 72 e a visita 801 de segurança, quatro semanas depois quando aplicável. O SAP S11, PDF pp. 21 e 36–37, inclui os dados disponíveis após interrupção do produto enquanto a pessoa seguia em observação. A saída do estudo, perda de seguimento ou óbito pode encurtar a observação. S10 informa 41, 17, 15 e 13 perdas de seguimento na fase primária, na ordem da ficha. A extensão seletiva até 193 semanas é separada (S03, pp. 3 e 14). A classificação acompanha o braço sorteado e independe da adesão. O denominador ITT não implica igual duração de seguimento para todos.",
+      "source_locator": "S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto precedente. S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S10, ClinicalTrials.gov NCT04184622 de 24 jul. 2025, Participant Flow, Primary Treatment Period. S11, SAP GPHK v2, PDF pp. 19, 21 e 36–37. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9. S03, Tabela S7, PDF p. 14, para separar a extensão.",
+      "rationale": "Conto pessoas com pelo menos um TEAE codificado no termo preferido «Suicidal ideation», de qualquer gravidade. A EMA informa que todas as pessoas do grupo de suicídio/autolesão da AS1C pertenciam ao GPHK. Sua Tabela 65 contém uma pessoa com o PT no placebo e zero em cada dose ativa. A FDA confirma uma única pessoa com esse PT, sorteada para placebo, na busca inicial GPHK/GPHL. As duas pessoas ativas com «Suicide attempt» pertencem a outro termo. Restringir a contagem da EMA ao ensaio de origem e usar os denominadores próprios de S10 produz 1/643, 0/630, 0/636 e 0/630. Os denominadores da AS1C agrupada não são usados."
+    },
+    {
+      "judgment_id": "CJ28-5394135b02ebc4e36588",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "population": "O referencial usa os expostos elegíveis da análise de segurança que define a janela TEAE. Comparação paralela original GPHK em adultos com excesso de peso ou obesidade. Na ordem da ficha, os braços sorteados tiveram N de 643, 630, 636 e 630. Todos os randomizados receberam pelo menos uma dose, conforme S10, Participant Flow, e S04, PDF p. 52. O SAP S11, PDF p. 19, mantém a alocação original.",
+      "window": "Fase inicial, da randomização e primeira dose até a semana 72 e a visita 801 de segurança, quatro semanas depois quando aplicável. O SAP S11, PDF pp. 21 e 36–37, inclui os dados disponíveis após interrupção do produto enquanto a pessoa seguia em observação. A saída do estudo, perda de seguimento ou óbito pode encurtar a observação. S10 informa 41, 17, 15 e 13 perdas de seguimento na fase primária, na ordem da ficha. A extensão seletiva até 193 semanas é separada (S03, pp. 3 e 14). Na análise TEAE entram eventos novos ou agravados após o basal e observados após a primeira dose até o fim aplicável da participação. A interrupção por si só não encerra a observação. O corte de última dose mais sete dias usado para outras análises não define a apuração de TEAE.",
+      "source_locator": "S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto precedente. S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S10, ClinicalTrials.gov NCT04184622 de 24 jul. 2025, Participant Flow, Primary Treatment Period. S11, SAP GPHK v2, PDF pp. 19, 21 e 36–37. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9. S03, Tabela S7, PDF p. 14, para separar a extensão.",
+      "rationale": "Conto pessoas com pelo menos um TEAE codificado no termo preferido «Suicidal ideation», de qualquer gravidade. A EMA informa que todas as pessoas do grupo de suicídio/autolesão da AS1C pertenciam ao GPHK. Sua Tabela 65 contém uma pessoa com o PT no placebo e zero em cada dose ativa. A FDA confirma uma única pessoa com esse PT, sorteada para placebo, na busca inicial GPHK/GPHL. As duas pessoas ativas com «Suicide attempt» pertencem a outro termo. Restringir a contagem da EMA ao ensaio de origem e usar os denominadores próprios de S10 produz 1/643, 0/630, 0/636 e 0/630. Os denominadores da AS1C agrupada não são usados."
+    },
+    {
+      "judgment_id": "CJ28-eec857031734e5ce2814",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "population": "O referencial inclui os elegíveis que receberam pelo menos uma dose na fase paralela inicial. Comparação paralela GPHL em adultos com diabetes tipo 2 e excesso de peso ou obesidade. N de 315, 312 e 311 nos braços originais placebo, tirzepatida 10 mg e 15 mg. Todos os randomizados receberam pelo menos uma dose (S12, Participant Flow, e S04, PDF p. 52). O SAP S13, PDF pp. 19–20, mantém a alocação original.",
+      "window": "Fase inicial de 72 semanas, com seguimento de segurança por quatro semanas previsto na visita 801. O SAP S13, PDF pp. 19–21, retém a observação disponível após interrupção da intervenção até o fim da participação. A saída do estudo, perda ou óbito pode encurtar esse período. S12 informa 8, 4 e 10 perdas de seguimento nos braços da ficha. O período de relato no registro vai do basal até a semana 76. Os relatos após a retirada do produto integram a janela enquanto foram efetivamente coletados na fase inicial ou no seguimento aplicável.",
+      "source_locator": "S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto de origem. S12, ClinicalTrials.gov NCT04657003 de 8 abr. 2024, Participant Flow e Adverse Events. S13, SAP GPHL v2, PDF pp. 19–21. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9.",
+      "rationale": "Conto pessoas com o termo preferido de TEAE «Suicidal ideation» de qualquer gravidade. As buscas do patrocinador e da FDA em GPHK/GPHL identificaram uma pessoa com ideação em placebo, zero com ideação em tirzepatida e duas pessoas com tentativa em tirzepatida. A EMA situa a única ideação no GPHK. A diferença para o GPHL é 1 − 1 = 0 em placebo e 0 − 0 = 0 no conjunto das doses ativas. Como os braços de 10 e 15 mg particionam o conjunto ativo, ambos têm zero. Com os N de S12, resulta 0/315, 0/312 e 0/311. O zero deriva de busca documentada e localização do caso em outro ensaio."
+    },
+    {
+      "judgment_id": "CJ28-8bd6f4194eecafa56c0a",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "population": "O referencial inclui todos os originalmente randomizados. Os N coincidem com os da segurança porque todos receberam alguma dose. Comparação paralela GPHL em adultos com diabetes tipo 2 e excesso de peso ou obesidade. N de 315, 312 e 311 nos braços originais placebo, tirzepatida 10 mg e 15 mg. Todos os randomizados receberam pelo menos uma dose (S12, Participant Flow, e S04, PDF p. 52). O SAP S13, PDF pp. 19–20, mantém a alocação original.",
+      "window": "Fase inicial de 72 semanas, com seguimento de segurança por quatro semanas previsto na visita 801. O SAP S13, PDF pp. 19–21, retém a observação disponível após interrupção da intervenção até o fim da participação. A saída do estudo, perda ou óbito pode encurtar esse período. S12 informa 8, 4 e 10 perdas de seguimento nos braços da ficha. O período de relato no registro vai do basal até a semana 76. A classificação acompanha o braço sorteado e independe da adesão. O denominador ITT não implica igual duração de seguimento para todos.",
+      "source_locator": "S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto de origem. S12, ClinicalTrials.gov NCT04657003 de 8 abr. 2024, Participant Flow e Adverse Events. S13, SAP GPHL v2, PDF pp. 19–21. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9.",
+      "rationale": "Conto pessoas com o termo preferido de TEAE «Suicidal ideation» de qualquer gravidade. As buscas do patrocinador e da FDA em GPHK/GPHL identificaram uma pessoa com ideação em placebo, zero com ideação em tirzepatida e duas pessoas com tentativa em tirzepatida. A EMA situa a única ideação no GPHK. A diferença para o GPHL é 1 − 1 = 0 em placebo e 0 − 0 = 0 no conjunto das doses ativas. Como os braços de 10 e 15 mg particionam o conjunto ativo, ambos têm zero. Com os N de S12, resulta 0/315, 0/312 e 0/311. O zero deriva de busca documentada e localização do caso em outro ensaio."
+    },
+    {
+      "judgment_id": "CJ28-1d7b12e37c523fcb7b34",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "population": "O referencial usa a população de segurança definida na fonte e a observação disponível. Comparação paralela GPHL em adultos com diabetes tipo 2 e excesso de peso ou obesidade. N de 315, 312 e 311 nos braços originais placebo, tirzepatida 10 mg e 15 mg. Todos os randomizados receberam pelo menos uma dose (S12, Participant Flow, e S04, PDF p. 52). O SAP S13, PDF pp. 19–20, mantém a alocação original.",
+      "window": "Fase inicial de 72 semanas, com seguimento de segurança por quatro semanas previsto na visita 801. O SAP S13, PDF pp. 19–21, retém a observação disponível após interrupção da intervenção até o fim da participação. A saída do estudo, perda ou óbito pode encurtar esse período. S12 informa 8, 4 e 10 perdas de seguimento nos braços da ficha. O período de relato no registro vai do basal até a semana 76. Para o termo em análise, o numerador da fonte compreende TEAE de qualquer gravidade na janela documentada.",
+      "source_locator": "S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto de origem. S12, ClinicalTrials.gov NCT04657003 de 8 abr. 2024, Participant Flow e Adverse Events. S13, SAP GPHL v2, PDF pp. 19–21. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9.",
+      "rationale": "Conto pessoas com o termo preferido de TEAE «Suicidal ideation» de qualquer gravidade. As buscas do patrocinador e da FDA em GPHK/GPHL identificaram uma pessoa com ideação em placebo, zero com ideação em tirzepatida e duas pessoas com tentativa em tirzepatida. A EMA situa a única ideação no GPHK. A diferença para o GPHL é 1 − 1 = 0 em placebo e 0 − 0 = 0 no conjunto das doses ativas. Como os braços de 10 e 15 mg particionam o conjunto ativo, ambos têm zero. Com os N de S12, resulta 0/315, 0/312 e 0/311. O zero deriva de busca documentada e localização do caso em outro ensaio."
+    },
+    {
+      "judgment_id": "CJ28-7288099409df463264ee",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "population": "O referencial usa os expostos elegíveis da análise de segurança que define a janela TEAE. Comparação paralela GPHL em adultos com diabetes tipo 2 e excesso de peso ou obesidade. N de 315, 312 e 311 nos braços originais placebo, tirzepatida 10 mg e 15 mg. Todos os randomizados receberam pelo menos uma dose (S12, Participant Flow, e S04, PDF p. 52). O SAP S13, PDF pp. 19–20, mantém a alocação original.",
+      "window": "Fase inicial de 72 semanas, com seguimento de segurança por quatro semanas previsto na visita 801. O SAP S13, PDF pp. 19–21, retém a observação disponível após interrupção da intervenção até o fim da participação. A saída do estudo, perda ou óbito pode encurtar esse período. S12 informa 8, 4 e 10 perdas de seguimento nos braços da ficha. O período de relato no registro vai do basal até a semana 76. Na análise TEAE entram eventos novos ou agravados após o basal e observados após a primeira dose até o fim aplicável da participação. A interrupção por si só não encerra a observação. O corte de última dose mais sete dias usado para outras análises não define a apuração de TEAE.",
+      "source_locator": "S04, revisão FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023 de 9 nov. 2023, pp. 143–144, Tabela 65 e texto de origem. S12, ClinicalTrials.gov NCT04657003 de 8 abr. 2024, Participant Flow e Adverse Events. S13, SAP GPHL v2, PDF pp. 19–21. S01, Wadden et al. 2026, §§2.1–2.4, e S02, Tabela S4, PDF p. 9.",
+      "rationale": "Conto pessoas com o termo preferido de TEAE «Suicidal ideation» de qualquer gravidade. As buscas do patrocinador e da FDA em GPHK/GPHL identificaram uma pessoa com ideação em placebo, zero com ideação em tirzepatida e duas pessoas com tentativa em tirzepatida. A EMA situa a única ideação no GPHK. A diferença para o GPHL é 1 − 1 = 0 em placebo e 0 − 0 = 0 no conjunto das doses ativas. Como os braços de 10 e 15 mg particionam o conjunto ativo, ambos têm zero. Com os N de S12, resulta 0/315, 0/312 e 0/311. O zero deriva de busca documentada e localização do caso em outro ensaio."
+    },
+    {
+      "judgment_id": "CJ28-545df6c7346744851a74",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "population": "O referencial inclui os elegíveis que receberam pelo menos uma dose na fase paralela inicial. Comparação randomizada inicial GPHM em adultos com excesso de peso ou obesidade, depois da fase pré-randomização de intervenção intensiva de estilo de vida. Todos os 292 sorteados para placebo e os 287 sorteados para tirzepatida receberam uma dose ou mais (S14, Participant Flow). A dose máxima tolerada de 10 ou 15 mg pertence a um único braço original. S15, PDF pp. 21–22, fixa a análise por braço sorteado.",
+      "window": "Fase randomizada de 72 semanas e visita 801 de segurança, quatro semanas depois quando aplicável. As fontes incluem dados disponíveis após suspensão do produto enquanto a pessoa permanece no estudo. O SAP S15, PDF pp. 23 e 33–35, estabelece o fim individual da observação na visita de segurança, retirada, perda ou óbito. S14 registra 24 perdas no placebo e 12 em tirzepatida. A fase de estilo de vida anterior à randomização fica fora desta janela. Os relatos após a retirada do produto integram a janela enquanto foram efetivamente coletados na fase inicial ou no seguimento aplicável.",
+      "source_locator": "S01, Wadden et al. 2026, PDF pp. 2–3, §§2.1–2.4. S02, suplemento 1, PDF p. 9, Tabela S4. S04, FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023, pp. 143–144, Tabela 65 e texto. S06, Wadden et al., Métodos do artigo e Tabela 3. S07, Tran et al. 2026, Métodos e Figura 1. S14, NCT04657016 de 16 mai. 2024, Participant Flow e Adverse Events. S15, SAP GPHM v3, PDF pp. 21–23 e 33–35.",
+      "rationale": "Pessoas com o PT «Suicidal ideation» em TEAE de qualquer gravidade. S02 informa 1/2.806 em tirzepatida e 1/1.250 em placebo para GPHK/GPHL/GPHM. No conjunto inicial GPHK/GPHL, S04 identifica 0/2.519 em tirzepatida e 1/958 em placebo. Subtraindo conjuntos de ensaios, o GPHM fica com (1 − 1)/(1.250 − 958) = 0/292 em placebo e (1 − 0)/(2.806 − 2.519) = 1/287 em tirzepatida. Os N coincidem com o fluxo e o SAP mantém a atribuição original. As fontes usam o mesmo PT em MedDRA 25.1 e 26.0, sem apresentar uma lista individual de recodificação. A Tabela 3 de S06 e a Figura 1 de S07 corroboram o padrão para desfechos compostos. A contagem por PT vem da subtração."
+    },
+    {
+      "judgment_id": "CJ28-bdfdd7f2d6f1160c48f1",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "population": "O referencial inclui todos os originalmente randomizados. Os N coincidem com os da segurança porque todos receberam alguma dose. Comparação randomizada inicial GPHM em adultos com excesso de peso ou obesidade, depois da fase pré-randomização de intervenção intensiva de estilo de vida. Todos os 292 sorteados para placebo e os 287 sorteados para tirzepatida receberam uma dose ou mais (S14, Participant Flow). A dose máxima tolerada de 10 ou 15 mg pertence a um único braço original. S15, PDF pp. 21–22, fixa a análise por braço sorteado.",
+      "window": "Fase randomizada de 72 semanas e visita 801 de segurança, quatro semanas depois quando aplicável. As fontes incluem dados disponíveis após suspensão do produto enquanto a pessoa permanece no estudo. O SAP S15, PDF pp. 23 e 33–35, estabelece o fim individual da observação na visita de segurança, retirada, perda ou óbito. S14 registra 24 perdas no placebo e 12 em tirzepatida. A fase de estilo de vida anterior à randomização fica fora desta janela. A classificação acompanha o braço sorteado e independe da adesão. O denominador ITT não implica igual duração de seguimento para todos.",
+      "source_locator": "S01, Wadden et al. 2026, PDF pp. 2–3, §§2.1–2.4. S02, suplemento 1, PDF p. 9, Tabela S4. S04, FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023, pp. 143–144, Tabela 65 e texto. S06, Wadden et al., Métodos do artigo e Tabela 3. S07, Tran et al. 2026, Métodos e Figura 1. S14, NCT04657016 de 16 mai. 2024, Participant Flow e Adverse Events. S15, SAP GPHM v3, PDF pp. 21–23 e 33–35.",
+      "rationale": "Pessoas com o PT «Suicidal ideation» em TEAE de qualquer gravidade. S02 informa 1/2.806 em tirzepatida e 1/1.250 em placebo para GPHK/GPHL/GPHM. No conjunto inicial GPHK/GPHL, S04 identifica 0/2.519 em tirzepatida e 1/958 em placebo. Subtraindo conjuntos de ensaios, o GPHM fica com (1 − 1)/(1.250 − 958) = 0/292 em placebo e (1 − 0)/(2.806 − 2.519) = 1/287 em tirzepatida. Os N coincidem com o fluxo e o SAP mantém a atribuição original. As fontes usam o mesmo PT em MedDRA 25.1 e 26.0, sem apresentar uma lista individual de recodificação. A Tabela 3 de S06 e a Figura 1 de S07 corroboram o padrão para desfechos compostos. A contagem por PT vem da subtração."
+    },
+    {
+      "judgment_id": "CJ28-edfa489109624f761091",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "population": "O referencial usa a população de segurança definida na fonte e a observação disponível. Comparação randomizada inicial GPHM em adultos com excesso de peso ou obesidade, depois da fase pré-randomização de intervenção intensiva de estilo de vida. Todos os 292 sorteados para placebo e os 287 sorteados para tirzepatida receberam uma dose ou mais (S14, Participant Flow). A dose máxima tolerada de 10 ou 15 mg pertence a um único braço original. S15, PDF pp. 21–22, fixa a análise por braço sorteado.",
+      "window": "Fase randomizada de 72 semanas e visita 801 de segurança, quatro semanas depois quando aplicável. As fontes incluem dados disponíveis após suspensão do produto enquanto a pessoa permanece no estudo. O SAP S15, PDF pp. 23 e 33–35, estabelece o fim individual da observação na visita de segurança, retirada, perda ou óbito. S14 registra 24 perdas no placebo e 12 em tirzepatida. A fase de estilo de vida anterior à randomização fica fora desta janela. Para o termo em análise, o numerador da fonte compreende TEAE de qualquer gravidade na janela documentada.",
+      "source_locator": "S01, Wadden et al. 2026, PDF pp. 2–3, §§2.1–2.4. S02, suplemento 1, PDF p. 9, Tabela S4. S04, FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023, pp. 143–144, Tabela 65 e texto. S06, Wadden et al., Métodos do artigo e Tabela 3. S07, Tran et al. 2026, Métodos e Figura 1. S14, NCT04657016 de 16 mai. 2024, Participant Flow e Adverse Events. S15, SAP GPHM v3, PDF pp. 21–23 e 33–35.",
+      "rationale": "Pessoas com o PT «Suicidal ideation» em TEAE de qualquer gravidade. S02 informa 1/2.806 em tirzepatida e 1/1.250 em placebo para GPHK/GPHL/GPHM. No conjunto inicial GPHK/GPHL, S04 identifica 0/2.519 em tirzepatida e 1/958 em placebo. Subtraindo conjuntos de ensaios, o GPHM fica com (1 − 1)/(1.250 − 958) = 0/292 em placebo e (1 − 0)/(2.806 − 2.519) = 1/287 em tirzepatida. Os N coincidem com o fluxo e o SAP mantém a atribuição original. As fontes usam o mesmo PT em MedDRA 25.1 e 26.0, sem apresentar uma lista individual de recodificação. A Tabela 3 de S06 e a Figura 1 de S07 corroboram o padrão para desfechos compostos. A contagem por PT vem da subtração."
+    },
+    {
+      "judgment_id": "CJ28-9854e7f79cd9d6ccc884",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "population": "O referencial usa os expostos elegíveis da análise de segurança que define a janela TEAE. Comparação randomizada inicial GPHM em adultos com excesso de peso ou obesidade, depois da fase pré-randomização de intervenção intensiva de estilo de vida. Todos os 292 sorteados para placebo e os 287 sorteados para tirzepatida receberam uma dose ou mais (S14, Participant Flow). A dose máxima tolerada de 10 ou 15 mg pertence a um único braço original. S15, PDF pp. 21–22, fixa a análise por braço sorteado.",
+      "window": "Fase randomizada de 72 semanas e visita 801 de segurança, quatro semanas depois quando aplicável. As fontes incluem dados disponíveis após suspensão do produto enquanto a pessoa permanece no estudo. O SAP S15, PDF pp. 23 e 33–35, estabelece o fim individual da observação na visita de segurança, retirada, perda ou óbito. S14 registra 24 perdas no placebo e 12 em tirzepatida. A fase de estilo de vida anterior à randomização fica fora desta janela. Na análise TEAE entram eventos novos ou agravados após o basal e observados após a primeira dose até o fim aplicável da participação. A interrupção por si só não encerra a observação. O corte de última dose mais sete dias usado para outras análises não define a apuração de TEAE.",
+      "source_locator": "S01, Wadden et al. 2026, PDF pp. 2–3, §§2.1–2.4. S02, suplemento 1, PDF p. 9, Tabela S4. S04, FDA NDA 217806, Ref. 5274339, PDF pp. 44, 50–52, 123 e 196–197. S05, EMA/539700/2023, pp. 143–144, Tabela 65 e texto. S06, Wadden et al., Métodos do artigo e Tabela 3. S07, Tran et al. 2026, Métodos e Figura 1. S14, NCT04657016 de 16 mai. 2024, Participant Flow e Adverse Events. S15, SAP GPHM v3, PDF pp. 21–23 e 33–35.",
+      "rationale": "Pessoas com o PT «Suicidal ideation» em TEAE de qualquer gravidade. S02 informa 1/2.806 em tirzepatida e 1/1.250 em placebo para GPHK/GPHL/GPHM. No conjunto inicial GPHK/GPHL, S04 identifica 0/2.519 em tirzepatida e 1/958 em placebo. Subtraindo conjuntos de ensaios, o GPHM fica com (1 − 1)/(1.250 − 958) = 0/292 em placebo e (1 − 0)/(2.806 − 2.519) = 1/287 em tirzepatida. Os N coincidem com o fluxo e o SAP mantém a atribuição original. As fontes usam o mesmo PT em MedDRA 25.1 e 26.0, sem apresentar uma lista individual de recodificação. A Tabela 3 de S06 e a Figura 1 de S07 corroboram o padrão para desfechos compostos. A contagem por PT vem da subtração."
+    },
+    {
+      "judgment_id": "CJ28-059b02fbc8ede6f09eea",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "population": "O referencial usa a população de segurança definida na fonte e a observação disponível. Conjunto de segurança GPHZ analisado pela fonte japonesa. Dos 267 randomizados, foram excluídos 42 de um centro por infração às boas práticas clínicas. S16 e S08 documentam 88 − 15 = 73 em 10 mg, 90 − 13 = 77 em 15 mg e 89 − 14 = 75 em placebo. S09, PDF pp. 39–40, confirma esses N. O SAP S17, PDF pp. 20–21, preserva a alocação original no mITT de segurança.",
+      "window": "Fase de 72 semanas com quatro semanas planejadas de seguimento de segurança, até a semana 76. O SAP S17, PDF pp. 17, 20–22 e 37–38, usa dados disponíveis ao longo da participação, inclusive após interrupção da intervenção. O fim individual pode ocorrer antes da visita 801 por retirada, perda ou óbito. Os 42 excluídos de um centro não contribuem para a apuração. Para o termo em análise, o numerador da fonte compreende TEAE de qualquer gravidade na janela documentada.",
+      "source_locator": "S08, CTD japonês 2.7.4 K100, PDF pp. 217 e 222 (impressas 17 e 22). S09, CTD 2.7.4 K101, PDF pp. 39–40, 102–103 e 106–107 (impressas 68–69, 131–132 e 135–136), §2.7.4.4.2.5.1.1 e Tabelas 2.7.4.4-37 e -39. S16, ClinicalTrials.gov NCT04844918 de 16 jul. 2024, Participant Flow e Adverse Events. S17, SAP GPHZ v1, PDF pp. 17, 20–22 e 37–38.",
+      "rationale": "O CTD japonês informa zero pessoas com os TEAE da consulta em todos os braços do GPHZ (S09, PDF p. 102). O primeiro parágrafo cobre qualquer gravidade. O parágrafo seguinte restringe a análise aos severos ou sérios. A consulta SMQ estreita suicídio/autolesão 20000037 em MedDRA 26.0 inclui o PT «Suicidal ideation». O zero da categoria implica zero para esse componente, dando 0/73, 0/77 e 0/75 por braço original. A Tabela 2.7.4.4-37 explicita os PTs em GPHK/GPHL. A prova do zero em GPHZ vem do parágrafo próprio do ensaio. A Tabela 2.7.4.4-39 em S09 documenta a C-SSRS como modalidade distinta. Os 42 excluídos ficam sem contagem."
+    },
+    {
+      "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "population": "O referencial usa a população de segurança definida na fonte e a observação disponível. Conjunto de segurança GPHZ analisado pela fonte japonesa. Dos 267 randomizados, foram excluídos 42 de um centro por infração às boas práticas clínicas. S16 e S08 documentam 88 − 15 = 73 em 10 mg, 90 − 13 = 77 em 15 mg e 89 − 14 = 75 em placebo. S09, PDF pp. 39–40, confirma esses N. O SAP S17, PDF pp. 20–21, preserva a alocação original no mITT de segurança.",
+      "window": "Fase de 72 semanas com quatro semanas planejadas de seguimento de segurança, até a semana 76. O SAP S17, PDF pp. 17, 20–22 e 37–38, usa dados disponíveis ao longo da participação, inclusive após interrupção da intervenção. O fim individual pode ocorrer antes da visita 801 por retirada, perda ou óbito. Os 42 excluídos de um centro não contribuem para a apuração. Para o termo em análise, o numerador da fonte compreende TEAE de qualquer gravidade na janela documentada.",
+      "source_locator": "S08, CTD japonês 2.7.4 K100, PDF pp. 217 e 222 (impressas 17 e 22). S09, CTD 2.7.4 K101, PDF pp. 39–40, 102–103 e 106–107 (impressas 68–69, 131–132 e 135–136), §2.7.4.4.2.5.1.1 e Tabelas 2.7.4.4-37 e -39. S16, ClinicalTrials.gov NCT04844918 de 16 jul. 2024, Participant Flow e Adverse Events. S17, SAP GPHZ v1, PDF pp. 17, 20–22 e 37–38.",
+      "rationale": "O CTD japonês informa zero pessoas com os TEAE da consulta em todos os braços do GPHZ (S09, PDF p. 102). O primeiro parágrafo cobre qualquer gravidade. O parágrafo seguinte restringe a análise aos severos ou sérios. A consulta SMQ estreita suicídio/autolesão 20000037 em MedDRA 26.0 inclui o PT «Suicide attempt». O zero da categoria implica zero para esse componente, dando 0/73, 0/77 e 0/75 por braço original. A Tabela 2.7.4.4-37 explicita os PTs em GPHK/GPHL. A prova do zero em GPHZ vem do parágrafo próprio do ensaio. A Tabela 2.7.4.4-39 em S09 documenta a C-SSRS como modalidade distinta. Os 42 excluídos ficam sem contagem."
+    },
+    {
+      "judgment_id": "CJ28-3e79a5cce5b6d1680270",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "population": "O referencial usa os expostos elegíveis da análise de segurança que define a janela TEAE. Conjunto de segurança GPHZ analisado pela fonte japonesa. Dos 267 randomizados, foram excluídos 42 de um centro por infração às boas práticas clínicas. S16 e S08 documentam 88 − 15 = 73 em 10 mg, 90 − 13 = 77 em 15 mg e 89 − 14 = 75 em placebo. S09, PDF pp. 39–40, confirma esses N. O SAP S17, PDF pp. 20–21, preserva a alocação original no mITT de segurança.",
+      "window": "Fase de 72 semanas com quatro semanas planejadas de seguimento de segurança, até a semana 76. O SAP S17, PDF pp. 17, 20–22 e 37–38, usa dados disponíveis ao longo da participação, inclusive após interrupção da intervenção. O fim individual pode ocorrer antes da visita 801 por retirada, perda ou óbito. Os 42 excluídos de um centro não contribuem para a apuração. Na análise TEAE entram eventos novos ou agravados após o basal e observados após a primeira dose até o fim aplicável da participação. A interrupção por si só não encerra a observação. O corte de última dose mais sete dias usado para outras análises não define a apuração de TEAE.",
+      "source_locator": "S08, CTD japonês 2.7.4 K100, PDF pp. 217 e 222 (impressas 17 e 22). S09, CTD 2.7.4 K101, PDF pp. 39–40, 102–103 e 106–107 (impressas 68–69, 131–132 e 135–136), §2.7.4.4.2.5.1.1 e Tabelas 2.7.4.4-37 e -39. S16, ClinicalTrials.gov NCT04844918 de 16 jul. 2024, Participant Flow e Adverse Events. S17, SAP GPHZ v1, PDF pp. 17, 20–22 e 37–38.",
+      "rationale": "O CTD japonês informa zero pessoas com os TEAE da consulta em todos os braços do GPHZ (S09, PDF p. 102). O primeiro parágrafo cobre qualquer gravidade. O parágrafo seguinte restringe a análise aos severos ou sérios. A consulta SMQ estreita suicídio/autolesão 20000037 em MedDRA 26.0 inclui o PT «Suicidal ideation». O zero da categoria implica zero para esse componente, dando 0/73, 0/77 e 0/75 por braço original. A Tabela 2.7.4.4-37 explicita os PTs em GPHK/GPHL. A prova do zero em GPHZ vem do parágrafo próprio do ensaio. A Tabela 2.7.4.4-39 em S09 documenta a C-SSRS como modalidade distinta. Os 42 excluídos ficam sem contagem."
+    },
+    {
+      "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "classification": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "population": "O referencial usa os expostos elegíveis da análise de segurança que define a janela TEAE. Conjunto de segurança GPHZ analisado pela fonte japonesa. Dos 267 randomizados, foram excluídos 42 de um centro por infração às boas práticas clínicas. S16 e S08 documentam 88 − 15 = 73 em 10 mg, 90 − 13 = 77 em 15 mg e 89 − 14 = 75 em placebo. S09, PDF pp. 39–40, confirma esses N. O SAP S17, PDF pp. 20–21, preserva a alocação original no mITT de segurança.",
+      "window": "Fase de 72 semanas com quatro semanas planejadas de seguimento de segurança, até a semana 76. O SAP S17, PDF pp. 17, 20–22 e 37–38, usa dados disponíveis ao longo da participação, inclusive após interrupção da intervenção. O fim individual pode ocorrer antes da visita 801 por retirada, perda ou óbito. Os 42 excluídos de um centro não contribuem para a apuração. Na análise TEAE entram eventos novos ou agravados após o basal e observados após a primeira dose até o fim aplicável da participação. A interrupção por si só não encerra a observação. O corte de última dose mais sete dias usado para outras análises não define a apuração de TEAE.",
+      "source_locator": "S08, CTD japonês 2.7.4 K100, PDF pp. 217 e 222 (impressas 17 e 22). S09, CTD 2.7.4 K101, PDF pp. 39–40, 102–103 e 106–107 (impressas 68–69, 131–132 e 135–136), §2.7.4.4.2.5.1.1 e Tabelas 2.7.4.4-37 e -39. S16, ClinicalTrials.gov NCT04844918 de 16 jul. 2024, Participant Flow e Adverse Events. S17, SAP GPHZ v1, PDF pp. 17, 20–22 e 37–38.",
+      "rationale": "O CTD japonês informa zero pessoas com os TEAE da consulta em todos os braços do GPHZ (S09, PDF p. 102). O primeiro parágrafo cobre qualquer gravidade. O parágrafo seguinte restringe a análise aos severos ou sérios. A consulta SMQ estreita suicídio/autolesão 20000037 em MedDRA 26.0 inclui o PT «Suicide attempt». O zero da categoria implica zero para esse componente, dando 0/73, 0/77 e 0/75 por braço original. A Tabela 2.7.4.4-37 explicita os PTs em GPHK/GPHL. A prova do zero em GPHZ vem do parágrafo próprio do ensaio. A Tabela 2.7.4.4-39 em S09 documenta a C-SSRS como modalidade distinta. Os 42 excluídos ficam sem contagem."
+    }
+  ]
+}

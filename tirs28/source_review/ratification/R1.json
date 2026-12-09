@@ -1,0 +1,71 @@
+{
+  "schema": "JPH28_SOURCE_RULE_DECISIONS_20261208_V1",
+  "source_assessment_sha256": "79fe36c52a9bef0a9a9ede60202d33e8684d71b1e51de30256ceb8f97ae63d78",
+  "reviewer": "R1",
+  "timestamp_utc": "2026-12-08T21:01:35.927Z",
+  "procedure": "Review of disclosed technical proposals; this return does not constitute blinded re-extraction.",
+  "decisions": [
+    {
+      "id": "g1",
+      "trial": "SURMOUNT-1",
+      "positions": [
+        "CJ28-3ba9fc63df1eb6193927",
+        "CJ28-2abe948cefc9e41d92ea",
+        "CJ28-5394135b02ebc4e36588"
+      ],
+      "proposal": "complete_derived",
+      "decision": "accept",
+      "reason": "Aceitar as três posições de ideação registrada como evento adverso na fase inicial. A EMA (EMA/539700/2023, pp. 143–144, texto e Tabela 65) localiza no SURMOUNT-1 o único participante com ideação no placebo. A revisão da FDA (NDA 217806, PDF pp. 196–197) confirma a enumeração dos casos nos dois primeiros ensaios. O fluxo de NCT04184622 e o plano de análise, p. 19, sustentam os denominadores por braço sorteado. Reconstrução derivada de 1/643 no placebo e 0/630, 0/636 e 0/630 com 5, 10 e 15 mg, respectivamente. A contagem se refere ao período observado da fase inicial, com o seguimento de segurança aplicável."
+    },
+    {
+      "id": "g2",
+      "trial": "SURMOUNT-2",
+      "positions": [
+        "CJ28-eec857031734e5ce2814",
+        "CJ28-8bd6f4194eecafa56c0a",
+        "CJ28-1d7b12e37c523fcb7b34",
+        "CJ28-7288099409df463264ee"
+      ],
+      "proposal": "complete_derived",
+      "decision": "accept",
+      "reason": "Aceitar as quatro posições de ideação como reconstruções derivadas. Na enumeração da FDA para SURMOUNT-1 e -2, as duas pessoas dos braços ativos tiveram tentativa e a única pessoa com ideação estava no placebo. A EMA atribui os três participantes ao SURMOUNT-1. Assim, o SURMOUNT-2 contribui com 0/315 no placebo, 0/312 com 10 mg e 0/311 com 15 mg para o termo de ideação durante a observação inicial. Os denominadores e a atribuição por sorteio constam no fluxo de NCT04657003 e no plano de análise, pp. 19–20. Localizadores dos numeradores: FDA NDA 217806, PDF pp. 196–197, e EMA/539700/2023, pp. 143–144, Tabela 65 e texto."
+    },
+    {
+      "id": "g3",
+      "trial": "SURMOUNT-3",
+      "positions": [
+        "CJ28-545df6c7346744851a74",
+        "CJ28-bdfdd7f2d6f1160c48f1",
+        "CJ28-edfa489109624f761091",
+        "CJ28-9854e7f79cd9d6ccc884"
+      ],
+      "proposal": "complete_derived",
+      "decision": "accept",
+      "reason": "Aceitar as quatro posições de ideação como reconstruções derivadas. Wadden et al., suplemento 1, Tabela S4 (p. 9), registram uma pessoa com o termo de ideação em cada grupo nos três ensaios. A FDA (NDA 217806, PDF pp. 196–197) identifica zero com esse termo no ativo e uma no placebo nos dois primeiros. Subtraindo as pessoas e os denominadores correspondentes, obtêm-se 1/287 com tirzepatida e 0/292 no placebo (2.806 − 2.519 e 1.250 − 958). O fluxo de NCT04657016 e o plano de análise (Tabela 3.1, §§ 4.1 e 4.6.2.1, PDF pp. 21–24 e 35) sustentam o braço sorteado e a observação disponível durante a participação, inclusive após a retirada do medicamento. A Figura 1 de Tran et al. corrobora o padrão para o desfecho composto."
+    },
+    {
+      "id": "g4",
+      "trial": "SURMOUNT-J",
+      "positions": [
+        "CJ28-059b02fbc8ede6f09eea",
+        "CJ28-289c0f5bf347b595dd8b",
+        "CJ28-3e79a5cce5b6d1680270",
+        "CJ28-8f5a7bfbbe302458f7b1"
+      ],
+      "proposal": "complete_derived",
+      "decision": "accept",
+      "reason": "Aceitar as quatro posições de eventos adversos, relativas a ideação e tentativa nos referenciais de segurança e de eventos emergentes do tratamento. No dossiê japonês, a consulta que abrange ambos os termos e todas as gravidades retornou zero em cada braço (PMDA, K101, PDF pp. 102–103, § 2.7.4.4.2.5.1.1 e Tabela 2.7.4.4-37). Para cada desfecho, os zeros derivados são 0/75 no placebo, 0/73 com 10 mg e 0/77 com 15 mg. A análise de segurança reteve 225 dos 267 participantes. Os resultados dos 42 participantes do centro excluído por infração de boas práticas permanecem desconhecidos (K100, PDF p. 222). A C-SSRS mediu ideação por outra via em 224 respondentes, com uma pessoa no placebo (K101, Tabela 2.7.4.4-39, PDF p. 107)."
+    },
+    {
+      "id": "window",
+      "trial": "SURMOUNT-1",
+      "positions": [
+        "CJ28-facbf2ea84824ff55c4f"
+      ],
+      "proposal": "distinct_window_rule",
+      "decision": "retain_193",
+      "reason": "Manter como análise principal a janela de segurança até a semana 193 fixada para ideação em NCT04184622 (registro de 24/07/2025, módulo Adverse Events, campo Time Frame). Isso preserva a pergunta original mesmo após a identificação de uma contagem na fase inicial. A extensão se destinou a 1.032 participantes com pré-diabetes. Wadden et al., suplemento 2, pp. 3 e 14, Tabela S7, apresenta a categoria agrupada e os termos de depressão. A mesma pessoa pode ter depressão e ideação, e as doses ativas estão agrupadas. A contagem por braço até 193 semanas permanece desconhecida. Apresentar como sensibilidade a fase inicial de 72 semanas com mais quatro de seguimento quando aplicável, tal como para tentativa. Com as 15 reclassificações, a ideação é reconstruível em 14/28 populações na análise principal de segurança, em 15/28 na sensibilidade e em 14/28 nos tratados históricos em ambos os cenários."
+    }
+  ],
+  "original_file_sha256": "7288867f89b525f95dbc5b3fa2bbf4ea3721a6f2163320df8395e6b8c6addd17"
+}

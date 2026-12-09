@@ -1,0 +1,104 @@
+{
+  "trial": "STEP 11",
+  "registry_id": "NCT04998136",
+  "sponsor_trial_id": "NN9536-4707",
+  "audit_date": "2026-12-08",
+  "scope": "Public documentation of complete week-49 vital-status ascertainment in STEP 11. Both authors accepted the reassessment under the existing strict rule.",
+  "recorded_all_cause_deaths": [
+    {
+      "original_arm": "Semaglutide 2.4 mg",
+      "people_with_recorded_death": 0,
+      "denominator": 101,
+      "early_treatment_discontinuations": 6
+    },
+    {
+      "original_arm": "Placebo",
+      "people_with_recorded_death": 0,
+      "denominator": 49,
+      "early_treatment_discontinuations": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clinical study protocol, version 6.0, 16 December 2022",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04998136/Prot_000.pdf#page=35",
+      "sha256": "44be00368fb6f44cf2f4b33274d566da86732944be8f7e161ca38eb952e9a56d",
+      "locator": "Schedule of activities, printed pp. 10–11; section 4.4, printed pp. 22–23; section 7.1, printed p. 34 (PDF p. 35); section 9.2, Table 9-2, printed p. 46.",
+      "finding": "The schedule assigns the end-of-treatment visit (V17) to week 44 and the end-of-study contact (P18) to week 49. Section 4.4 gives the general completion rule. Section 7.1 permits omission of visit 18 when trial product stopped more than five weeks before the end-of-treatment visit and the required post-dose follow-up had been fulfilled. A participant could therefore complete the protocol without a week-49 contact."
+    },
+    {
+      "title": "Clinical study report synopsis, version 1.0, 19 February 2024",
+      "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4707-csr-synopsis-nn-trials-redacted.pdf#page=10",
+      "sha256": "b316245091f9239acbed46b82f1f74e8385473780cacc6944f77d0ae3db51799",
+      "locator": "p. 6, Tables 2 and 3; p. 10, participant disposition.",
+      "finding": "All 150 randomized participants received the assigned treatment. Eight permanently discontinued treatment and none withdrew from the trial. The in-trial observation period ended at the first applicable participant-specific endpoint. The synopsis gives neither actual P18 attendance nor an alternative week-49 vital-status ascertainment count."
+    },
+    {
+      "title": "Statistical analysis plan, version 1.0, 28 November 2023",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04998136/SAP_001.pdf#page=14",
+      "sha256": "b077dea832ecd689ae5746d7ba807528ec4d91b2230eade8f8bc62873dab3321",
+      "locator": "Section 3, Table 3-2, printed p. 13 (PDF p. 14).",
+      "finding": "The in-trial observation period ends at the end-of-trial visit, withdrawal of consent, last contact if lost, or death, whichever occurs first. This analysis rule supplies no dates of actual endpoint ascertainment."
+    },
+    {
+      "title": "ClinicalTrials.gov results, version publicly posted 30 December 2025",
+      "url": "https://clinicaltrials.gov/study/NCT04998136?tab=results",
+      "locator": "Participant Flow / Overall Study; Adverse Events / All-Cause Mortality; Outcome Measures.",
+      "finding": "Both arms have the same started and completed denominators (101 and 49); all-cause mortality is 0/101 and 0/49 over the nominal week-0-to-49 reporting frame. The flow table reports completion for the overall study, without a week-49 visit milestone. The efficacy outcome rows end at week 44. No row documents participant-specific vital status through week 49 for the eight who stopped treatment early."
+    },
+    {
+      "title": "Lim et al. Once-weekly semaglutide 2.4 mg in an Asian population with obesity (STEP 11), 2025",
+      "url": "https://doi.org/10.1016/S2213-8587(25)00164-0",
+      "sha256_examined_article": "d5facc202fabc2be4e9a964c0358c226f324445ef9b29a7acc910a4971de2e0f",
+      "sha256_examined_appendix_4": "0c3cef2cfa71639dfc36d99a2c61194db01a7aa36ec7f6ffa2229b7ae326f299",
+      "locator": "Figure 1, journal p. 840 (PDF p. 3); Results, journal p. 842; Table 2, journal p. 845 (PDF p. 8); supplementary appendix 4, trial design and adverse-event tables.",
+      "finding": "Figure 1 identifies six active-arm and two placebo-arm treatment discontinuations. All 101 and 49 participants attended the end-of-treatment visit. This is the week-44 visit. The article and supplementary tables provide no arm-level enumeration of actual week-49 contacts covering all participants."
+    },
+    {
+      "title": "Novo Nordisk study results index and lay summary",
+      "url": "https://www.novonordisk-trials.com/study-results.html",
+      "lay_summary_url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4707-lay-summary.pdf#page=2",
+      "sha256_examined_lay_summary": "7831e4be331b487a51bd9bc9f73d0140c70370dbb2554ddb2d6c029909d97a7e",
+      "locator": "Sponsor results index, NN9536-4707 entry; lay summary, p. 2.",
+      "finding": "The index supplies the CSR synopsis and lay summary. The lay summary repeats the 150 completers. No participant-level listing of final contact dates was identified in these public materials."
+    }
+  ],
+  "strict_coverage": {
+    "position_id": "CJ28-8aa5c2846c18f8344f0a",
+    "method": "all_cause_mortality_derivation",
+    "target_boundary": "week 49",
+    "previous_strict_coverage_status": "confirmed",
+    "reason": "The sources do not report whether all eight early treatment discontinuers had visit 18 or another documented confirmation of vital status covering week 49. The protocol permitted an earlier end. The use and frequency of that exception are unknown.",
+    "evidence_that_would_resolve_it": "Attendance at P18 or another documented ascertainment of vital status through week 49 covering all 101 semaglutide and 49 placebo participants, including the eight who stopped treatment early.",
+    "observed_mortality_classification": "complete_derived",
+    "historical_documentary_unions": {
+      "suicidal_ideation": 14,
+      "suicide_attempt": 13,
+      "suicide_death": 22,
+      "denominator": 28
+    },
+    "strict_confirmed_populations": {
+      "suicidal_ideation": 0,
+      "suicide_attempt": 0,
+      "suicide_death": 0,
+      "denominator": 28
+    },
+    "strict_positions": {
+      "baseline_positive": 65,
+      "confirmed": 0,
+      "indeterminate": 65
+    },
+    "trial_population_outcome_pairs": {
+      "baseline_positive": 49,
+      "confirmed": 0,
+      "indeterminate": 49
+    },
+    "ratified_strict_coverage_status": "indeterminate",
+    "consensus_decision": "accept_indeterminate"
+  },
+  "edition": "JPH28-20261208-STEP11-WEEK49-CONSENSUS",
+  "consensus_file": "source_review/step11_ratification/consensus.json",
+  "blinded_consensus_sha256": "e4afffa32091ebdc111748908f1676797d327c86be8b4ca4f3581da1caf4a796",
+  "issued_evidence_sha256": "7b05513831190d4aa5797495fa86a2eeed1d0d7903d5b97385fa641924473eb3",
+  "ratification_scope": "One judgment: STEP 11 ascertainment of vital status through week 49 in the strict sensitivity analysis."
+}

@@ -1,26 +1,29 @@
 {
-  "version": "v2.1.0",
-  "prepared": "2026-11-26",
-  "publication_date": "2026-11-30",
+  "version": "v2.2.0",
+  "prepared": "2026-12-09",
+  "publication_date": "2026-12-09",
   "kind": "Research data and analysis code",
+  "title": "Public reconstructibility of suicide-related outcomes in 28 trial populations of liraglutide, semaglutide, and tirzepatide",
   "repository": "https://github.com/vmcabello/incretin-suicide-reporting-audit",
-  "release_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.1.0",
-  "direct_zip_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/download/v2.1.0/ESM_2.zip",
-  "current_analysis_path": "consensus784/",
-  "previous_version": "v2.0.0",
-  "source_edition": "JPH28-20261126-CONSENSO-INTEGRAL-784-R1-EXPOSURE-DECLARATION",
+  "release_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.2.0",
+  "direct_zip_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/download/v2.2.0/ESM_2.zip",
+  "current_analysis_path": "tirs28/",
+  "previous_version": "v2.1.0",
+  "source_edition": "TIRS28-20261209-REEXTRACTION15",
+  "underlying_study_edition": "JPH28-20261208-STEP11-WEEK49-CONSENSUS",
   "source_archive": {
     "name": "ESM_2.zip",
-    "sha256": "865ce34da251b82a5985bee55fb19da9148eedcb5e5bf977fc26edf5cf52ec3f",
-    "bytes": 1692770
+    "sha256": "79a4e5a149bbc41cd9692c4448bbde91e8bfceea532caad7a09485c32e8d7b7d",
+    "bytes": 20848016,
+    "members": 73
   },
-  "source_results_sha256": "ffb5104b2ec98083792df1e587cf854f8780bab1930bbe7a9b09747b50add063",
+  "source_results_sha256": "8c84c740b2809384991bd1349c9f1cfc4efd34d15e7be31b4777f93d07ad715b",
+  "source_manifest_sha256": "bcd2ea807aae08b53dd094fab3b4239d6f435f557a54bcbdf262131213ac9e2d",
   "current_dataset": {
     "trial_populations": 28,
     "registry_ids": 27,
     "references": 4,
-    "applicable_positions": 784,
-    "joint_adjudications": 784
+    "applicable_positions": 784
   },
   "source_archive_identical_to_release_asset": true,
   "historical_snapshot_bytes_changed": false,
@@ -31,6 +34,5 @@
     "author_owned_classifications_and_documentation": "CC-BY-4.0",
     "software": "MIT"
   },
-  "current_author_approval": "Both reviewers confirmed the joint consensus in the archived decision record.",
   "journal_submission_sent_by_release": false
 }

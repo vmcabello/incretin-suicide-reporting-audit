@@ -1,0 +1,38 @@
+{
+  "trial": "SCALE Maintenance",
+  "window": "0–56 weeks",
+  "arm_order": [
+    "liraglutide 3.0 mg",
+    "placebo"
+  ],
+  "source": "NN8022-1923, Tables 14.3.6.11–18, pp. 989–996.",
+  "nominal_safety_denominators": [
+    212,
+    210
+  ],
+  "summary_reported": {
+    "ideation": [
+      5,
+      2
+    ],
+    "actual_attempt": [
+      0,
+      0
+    ]
+  },
+  "worst_postbaseline_item_denominators": {
+    "ideation_items": [
+      199,
+      197
+    ],
+    "actual_attempt": [
+      199,
+      196
+    ]
+  },
+  "week56_LOCF_denominators": [
+    212,
+    210
+  ],
+  "interpretation": "The observed postbaseline coverage for the items differs from the nominal analysis total. The available material does not settle the outcomes of every treated participant. The data do not establish the exact missing-data handling of the aggregate."
+}

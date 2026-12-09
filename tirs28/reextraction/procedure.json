@@ -1,0 +1,12 @@
+{
+  "edition": "JPH28-20261208-REEXTRACTION19",
+  "date": "2026-12-08",
+  "review_round": "JPH28-REEXTRACTION-20261202-v1",
+  "basis_of_clarification": "Account provided by the study coordinator after receipt of the closed return.",
+  "draft_and_scientific_decisions": "The additional reviewer authored the draft and the substantive extractions.",
+  "ai_use_in_this_return": "Language editing only, according to the coordinator. This qualification applies to this round.",
+  "registered_form_declaration": "The final export records that the reviewer did not produce the classifications being checked and completed the re-extraction without consulting existing labels, rationales, proposals, peer answers or AI judgments. The attestation field was recorded on the submitter's instruction.",
+  "record_check": "Draft and final had matching classifications, counts, source locators, endpoints, population/time windows and strict-coverage fields for all 19 cases. The only within-record edits were to wording of the rationale. These checks describe file contents; procedural information comes from the reported account.",
+  "received_export_sha256": "028efe790489f3d5eeead91c1c4afd94f13dbdaa04c945d883b212a7424944e8",
+  "draft_export_sha256": "a06dd007cf2b9017e39a0d814b363f48eb089778dd9aadb7dfbd58cadcff8a63"
+}

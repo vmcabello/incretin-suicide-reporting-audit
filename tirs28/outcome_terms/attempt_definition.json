@@ -1,0 +1,13 @@
+{
+  "version": "JPH28-attempt-terms-1.0",
+  "date": "2026-12-02",
+  "applies_to": "Documentary reconstruction of distinct affected people by original randomized arm. Preserve the type of evidence and its observation window.",
+  "AE": "Include the source-coded 'suicide attempt' preferred term or a documented equivalent for an AE count. Preserve the original label and any separately supported clinical subtype. A trial-wide zero or exhaustive prespecified search can support a derived count when the scope, denominator and attribution requirements hold. Omission from a thresholded list is insufficient.",
+  "structured": {
+    "actual_nonfatal": "Count a person with at least one actual/nonfatal attempt under the specified instrument and window.",
+    "interrupted": "Extract as interrupted. This item alone does not qualify for the structured actual-attempt count.",
+    "aborted_self_interrupted": "Extract as aborted/self-interrupted. This item alone does not qualify for the structured actual-attempt count.",
+    "preparatory": "Extract preparatory acts or behavior separately. This item alone does not qualify for the structured actual-attempt count."
+  },
+  "aggregation": "Within each arm and modality, count people once even if multiple events or items occur. An AE term alone cannot establish a clinical subtype. A secondary union counts trial populations where at least one modality supports its own definition. It does not pool event counts or translate AE codes into structured actual attempts."
+}

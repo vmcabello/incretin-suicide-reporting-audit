@@ -1,0 +1,121 @@
+[
+  {
+    "id": "S01",
+    "title": "Wadden et al. Psychiatric safety of tirzepatide in the SURMOUNT trials. Obesity, 2026",
+    "link": "https://doi.org/10.1002/oby.70122",
+    "locator": "Methods §§2.1–2.4, PDF pp. 2–3; results tables.",
+    "sha256": "2beda1e5ae1e8b0a65b108e9b5cf7e53dec6b100b97e22535e5fdde63d9ad8e8"
+  },
+  {
+    "id": "S02",
+    "title": "Wadden et al., Supporting Information 1",
+    "link": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0001-Suppl1.pdf",
+    "locator": "Supporting Information 1, Table S4, PDF p. 9.",
+    "sha256": "afb53f40423bbc64bbd6ef1bf8318c731a6e4301640c6aa91219b674876868ba"
+  },
+  {
+    "id": "S03",
+    "title": "Wadden et al., Supporting Information 2",
+    "link": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0002-Suppl2.pdf",
+    "locator": "Supporting Information 2, PDF pp. 3 and 14, Table S7.",
+    "sha256": "7f36800d69255768fa2e500df497a216f434181b13f688a9771e64be54688e46"
+  },
+  {
+    "id": "S04",
+    "title": "FDA clinical review, NDA 217806, Reference ID 5274339",
+    "link": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf#page=196",
+    "locator": "Clinical review, PDF pp. 44, 50–52, 123, 196–197 (printed pp. 43, 49–51, 122, 195–196).",
+    "sha256": "4ffc5bea39958298693d4c7c340173b79647651c940c95b7cf4b4233e7ddda4e"
+  },
+  {
+    "id": "S05",
+    "title": "EMA/539700/2023. Mounjaro variation assessment report, 9 November 2023",
+    "link": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0007-epar-assessment-report-variation_en.pdf#page=144",
+    "locator": "Variation assessment report, pp. 143–144, Table 65 and surrounding text.",
+    "sha256": "893fa42c3f1a887aeb26f714200a9958a0a3f4681c1ba258e58005eb156dcb94"
+  },
+  {
+    "id": "S06",
+    "title": "Wadden et al. Tirzepatide after intensive lifestyle intervention in adults with overweight or obesity: the SURMOUNT-3 phase 3 trial",
+    "link": "https://doi.org/10.1038/s41591-023-02597-w",
+    "locator": "Methods; main Table 3 (full text in JATS XML).",
+    "sha256": "9d114b4c454f554f31f65f7d336e1136dd02c02afddf7f3e20c4604159e468ab"
+  },
+  {
+    "id": "S07",
+    "title": "Tran et al., 2026",
+    "link": "https://doi.org/10.1007/s40267-026-01266-5",
+    "locator": "Methods and Figure 1.",
+    "sha256": "a03ab339ecf8fa8f1e3b93a3b3f1f5635cd95ea70cf4c6703cd821a57e25e904"
+  },
+  {
+    "id": "S08",
+    "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+    "link": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K100_1.pdf#page=222",
+    "locator": "CTD 2.7.4, K100, PDF pp. 217, 222 (printed pp. 17, 22), §2.7.4.1.2.1.1.",
+    "sha256": "b58c09e66a8f82ed600fcba4e5adf12e39806049837850105cf3cb33a59f1df1"
+  },
+  {
+    "id": "S09",
+    "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+    "link": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K101_1.pdf#page=102",
+    "locator": "CTD 2.7.4, K101, PDF pp. 39–40, 102–103, 106–107 (printed pp. 68–69, 131–132, 135–136); §§2.7.4.4.2.5.1.1–2, Tables 2.7.4.4-37 and -39.",
+    "sha256": "559837cdcbd1479d43fd2d87185b3bd39ea1a201b44b4e1c0e9605a74fa64c84"
+  },
+  {
+    "id": "S10",
+    "title": "SURMOUNT-1, ClinicalTrials.gov results snapshot, 2025-07-24",
+    "link": "https://clinicaltrials.gov/study/NCT04184622?tab=results",
+    "locator": "Results modules: Participant Flow, Baseline, Adverse Events.",
+    "sha256": "d950bdc421e488550d5f2642d3660311a726114cf377969c858f3767df10b0e3"
+  },
+  {
+    "id": "S11",
+    "title": "SURMOUNT-1 statistical analysis plan",
+    "link": "https://cdn.clinicaltrials.gov/large-docs/22/NCT04184622/SAP_001.pdf",
+    "locator": "p. 19, analysis sets and assigned treatment.",
+    "sha256": "a52afc983946e5a33d8ec4273f0cb2fce17ea9b078e989291d5daab5b68193fa"
+  },
+  {
+    "id": "S12",
+    "title": "SURMOUNT-2, ClinicalTrials.gov results snapshot, 2024-04-08",
+    "link": "https://clinicaltrials.gov/study/NCT04657003?tab=results",
+    "locator": "Results modules: Participant Flow, Baseline, Adverse Events.",
+    "sha256": "928e5d0e0d010ed5308d084087859cb7ca3cef707ad7a948a643aef81b529f36"
+  },
+  {
+    "id": "S13",
+    "title": "SURMOUNT-2 statistical analysis plan",
+    "link": "https://cdn.clinicaltrials.gov/large-docs/03/NCT04657003/SAP_001.pdf",
+    "locator": "pp. 19–20, analysis sets and assigned treatment.",
+    "sha256": "8a2b43ea6c74c69348014483d6b46fc3e451104d89fb7cfe084cc0cdce304e46"
+  },
+  {
+    "id": "S14",
+    "title": "SURMOUNT-3, ClinicalTrials.gov results snapshot, 2024-05-16",
+    "link": "https://clinicaltrials.gov/study/NCT04657016?tab=results",
+    "locator": "Results modules: Participant Flow, Baseline, Adverse Events.",
+    "sha256": "ebfd128bebb56a6ad5dbd996489e30619827adb6739cf700b5885a8c29afcfbe"
+  },
+  {
+    "id": "S15",
+    "title": "SURMOUNT-3 statistical analysis plan",
+    "link": "https://cdn.clinicaltrials.gov/large-docs/16/NCT04657016/SAP_001.pdf",
+    "locator": "PDF pp. 21–24 and 35, Table 3.1, §§4.1 and 4.6.2.1.",
+    "sha256": "0d930dd43d8b297debc0d0969a3860773f084a89e9614e57f2c82dc9f340d881"
+  },
+  {
+    "id": "S16",
+    "title": "SURMOUNT-J, ClinicalTrials.gov results snapshot, 2024-07-16",
+    "link": "https://clinicaltrials.gov/study/NCT04844918?tab=results",
+    "locator": "Results modules: Participant Flow, Baseline, Adverse Events.",
+    "sha256": "90b24e8288f8b26f7199d114924704bd172b61319a7cd5f1c6760e6e2cd3a59e"
+  },
+  {
+    "id": "S17",
+    "title": "SURMOUNT-J statistical analysis plan",
+    "link": "https://cdn.clinicaltrials.gov/large-docs/18/NCT04844918/SAP_001.pdf",
+    "locator": "PDF pp. 17 and 20–22, §4.5; follow-up visit 801.",
+    "sha256": "b2e785354d8798db263d5f71d00b5a87e706838b16f94cef45f822ad52a162e9"
+  }
+]

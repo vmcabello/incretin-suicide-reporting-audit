@@ -1,0 +1,1003 @@
+{
+  "schema": "JPH28.paired19.results.v1",
+  "rows": [
+    {
+      "case_id": "V01",
+      "judgment_id": "CJ28-53f8fb4c1a533100547f",
+      "trial": "SCALE Diabetes",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "liraglutide3.0mg",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            422
+          ],
+          "matched": null
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            210
+          ],
+          "matched": null
+        },
+        {
+          "arm": "placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            212
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "no_prior_strict_assessment",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V02",
+      "judgment_id": "CJ28-597c39a95188994f33bd",
+      "trial": "SCALE Maintenance",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "liraglutide3.0mg",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            212
+          ],
+          "matched": null
+        },
+        {
+          "arm": "placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            210
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V03",
+      "judgment_id": "CJ28-b46b6ddac14518adb126",
+      "trial": "SCALE Diabetes",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "complete_derived",
+      "returned_category": "complete_derived",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "liraglutide3.0mg",
+          "comparator_n_N": [
+            0,
+            422
+          ],
+          "returned_n_N": [
+            0,
+            422
+          ],
+          "matched": true
+        },
+        {
+          "arm": "liraglutide1.8mg",
+          "comparator_n_N": [
+            0,
+            210
+          ],
+          "returned_n_N": [
+            0,
+            210
+          ],
+          "matched": true
+        },
+        {
+          "arm": "placebo",
+          "comparator_n_N": [
+            0,
+            212
+          ],
+          "returned_n_N": [
+            0,
+            212
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "comparable",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": "indeterminate",
+        "matched": true
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V04",
+      "judgment_id": "CJ28-df4a84e3a5c6518dfefd",
+      "trial": "STEP 1",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_ON_TREATMENT",
+      "selection_reason": "observed_event_direct",
+      "comparator_category": "complete_direct",
+      "returned_category": "complete_direct",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "comparator_n_N": [
+            4,
+            1306
+          ],
+          "returned_n_N": [
+            4,
+            1306
+          ],
+          "matched": true
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "comparator_n_N": [
+            2,
+            655
+          ],
+          "returned_n_N": [
+            2,
+            655
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V05",
+      "judgment_id": "CJ28-ce8f71c066912d89e910",
+      "trial": "STEP 1",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "observed_event_direct",
+      "comparator_category": "complete_direct",
+      "returned_category": "complete_direct",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide s.c. 2.4 mg once weekly",
+          "comparator_n_N": [
+            0,
+            1306
+          ],
+          "returned_n_N": [
+            0,
+            1306
+          ],
+          "matched": true
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "comparator_n_N": [
+            1,
+            655
+          ],
+          "returned_n_N": [
+            1,
+            655
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "comparable",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": "indeterminate",
+        "matched": true
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V06",
+      "judgment_id": "CJ28-08f67cac6461423e18ac",
+      "trial": "STEP 7",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "selection_reason": "indeterminate_with_unavailable",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            249
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Placebo (semaglutide)",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            126
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V07",
+      "judgment_id": "CJ28-5393358928b4949a4975",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            643
+          ],
+          "matched": null
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            630
+          ],
+          "matched": null
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            636
+          ],
+          "matched": null
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            630
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "no_prior_strict_assessment",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V08",
+      "judgment_id": "CJ28-4ac76b2645dfa3bd345d",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            643
+          ],
+          "matched": null
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            630
+          ],
+          "matched": null
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            636
+          ],
+          "matched": null
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            630
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "no_prior_strict_assessment",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": "The follow-up FDA narrative identifies the polytrauma as a traffic accident involving a passenger. Intent remains unresolved for the hepatic-failure/polysubstance death. The mortality classification remains unknown."
+    },
+    {
+      "case_id": "V09",
+      "judgment_id": "CJ28-8ef33831c382b0c4c4f9",
+      "trial": "STEP 2",
+      "component": "suicidal_ideation",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "selection_reason": "indeterminate_examined",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide 1.0 mg",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            402
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Semaglutide 2.4 mg",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            403
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Semaglutide placebo I/II",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            402
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V10",
+      "judgment_id": "CJ28-ddf093f3fb51abb2250b",
+      "trial": "STEP 3",
+      "component": "suicide_attempt",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_ITT",
+      "selection_reason": "indeterminate_examined",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            407
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Semaglutide placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            204
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V11",
+      "judgment_id": "CJ28-1d5584e67c15c8e21001",
+      "trial": "STEP 10",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "selection_reason": "bounded_incomplete",
+      "comparator_category": "bounded_not_complete",
+      "returned_category": "bounded_not_complete",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            138
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Placebo (semaglutide)",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            69
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V12",
+      "judgment_id": "CJ28-ad0dfebd46ec4bfca44a",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "complete_derived",
+      "returned_category": "complete_derived",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "comparator_n_N": [
+            0,
+            643
+          ],
+          "returned_n_N": [
+            0,
+            643
+          ],
+          "matched": true
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "comparator_n_N": [
+            0,
+            630
+          ],
+          "returned_n_N": [
+            0,
+            630
+          ],
+          "matched": true
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "comparator_n_N": [
+            1,
+            636
+          ],
+          "returned_n_N": [
+            1,
+            636
+          ],
+          "matched": true
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "comparator_n_N": [
+            1,
+            630
+          ],
+          "returned_n_N": [
+            1,
+            630
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "comparable",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": "indeterminate",
+        "matched": true
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V13",
+      "judgment_id": "CJ28-ad45e466861e4c6a2692",
+      "trial": "SCALE Insulin",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "reference_id": "REF_ON_TREATMENT",
+      "selection_reason": "retained_derivation",
+      "comparator_category": "complete_derived",
+      "returned_category": "complete_derived",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "liraglutide3.0mg",
+          "comparator_n_N": [
+            0,
+            195
+          ],
+          "returned_n_N": [
+            0,
+            195
+          ],
+          "matched": true
+        },
+        {
+          "arm": "placebo",
+          "comparator_n_N": [
+            0,
+            197
+          ],
+          "returned_n_N": [
+            0,
+            197
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V14",
+      "judgment_id": "CJ28-f0956d53a7e56344c722",
+      "trial": "SURMOUNT-1",
+      "component": "suicide_death",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "complete_derived",
+      "returned_category": "complete_derived",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "comparator_n_N": [
+            0,
+            643
+          ],
+          "returned_n_N": [
+            0,
+            643
+          ],
+          "matched": true
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "comparator_n_N": [
+            0,
+            630
+          ],
+          "returned_n_N": [
+            0,
+            630
+          ],
+          "matched": true
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "comparator_n_N": [
+            0,
+            636
+          ],
+          "returned_n_N": [
+            0,
+            636
+          ],
+          "matched": true
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "comparator_n_N": [
+            0,
+            630
+          ],
+          "returned_n_N": [
+            0,
+            630
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "comparable",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": "indeterminate",
+        "matched": true
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V15",
+      "judgment_id": "CJ28-221173b11dad9ab3d38c",
+      "trial": "STEP 5",
+      "component": "suicide_attempt",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "retained_derivation",
+      "comparator_category": "complete_derived",
+      "returned_category": "complete_derived",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide",
+          "comparator_n_N": [
+            0,
+            152
+          ],
+          "returned_n_N": [
+            0,
+            152
+          ],
+          "matched": true
+        },
+        {
+          "arm": "Placebo",
+          "comparator_n_N": [
+            0,
+            152
+          ],
+          "returned_n_N": [
+            0,
+            152
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "comparable",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": "indeterminate",
+        "matched": true
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V16",
+      "judgment_id": "CJ28-74724456022a70f6cdbb",
+      "trial": "SURMOUNT-2",
+      "component": "suicide_death",
+      "modality": "all_cause_mortality_derivation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            0,
+            315
+          ],
+          "matched": null
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            312
+          ],
+          "matched": null
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            0,
+            311
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "no_prior_strict_assessment",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": "Two partial arm counts are specified in the return. The numerator remains unresolved for the 10-mg arm, so the position remains unknown. The frozen ledger has no structured counts for this position."
+    },
+    {
+      "case_id": "V17",
+      "judgment_id": "CJ28-e51512d30aa6d39f7d0c",
+      "trial": "SURMOUNT-2",
+      "component": "suicide_death",
+      "modality": "adverse_event_reports",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "prespecified_case",
+      "comparator_category": "complete_derived",
+      "returned_category": "complete_derived",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Placebo",
+          "comparator_n_N": [
+            0,
+            315
+          ],
+          "returned_n_N": [
+            0,
+            315
+          ],
+          "matched": true
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "comparator_n_N": [
+            0,
+            312
+          ],
+          "returned_n_N": [
+            0,
+            312
+          ],
+          "matched": true
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "comparator_n_N": [
+            0,
+            311
+          ],
+          "returned_n_N": [
+            0,
+            311
+          ],
+          "matched": true
+        }
+      ],
+      "all_arm_pairs_match": true,
+      "strict": {
+        "scope": "comparable",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": "indeterminate",
+        "matched": true
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V18",
+      "judgment_id": "CJ28-5c6e86d4b18137fda36b",
+      "trial": "SURMOUNT-OSA",
+      "component": "suicide_death",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_ON_TREATMENT",
+      "selection_reason": "bounded_incomplete",
+      "comparator_category": "bounded_not_complete",
+      "returned_category": "bounded_not_complete",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Tirzepatide MTD_GPI1",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            114
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Placebo_GPI1",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            120
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "outside_historical_reference",
+        "returned": null,
+        "returned_interpretation": null,
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    },
+    {
+      "case_id": "V19",
+      "judgment_id": "CJ28-83d35ca5dba651a4c9b7",
+      "trial": "STEP 12",
+      "component": "suicidal_ideation",
+      "modality": "suicidality_specific_structured_assessment",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "selection_reason": "indeterminate_with_unavailable",
+      "comparator_category": "unknown",
+      "returned_category": "unknown",
+      "category_matched": true,
+      "arms": [
+        {
+          "arm": "Semaglutide 2.4 milligram (mg)",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            161
+          ],
+          "matched": null
+        },
+        {
+          "arm": "Placebo",
+          "comparator_n_N": null,
+          "returned_n_N": [
+            null,
+            81
+          ],
+          "matched": null
+        }
+      ],
+      "all_arm_pairs_match": null,
+      "strict": {
+        "scope": "no_prior_strict_assessment",
+        "returned": "gap",
+        "returned_interpretation": "indeterminate",
+        "comparator": null,
+        "matched": null
+      },
+      "documentary_note": null
+    }
+  ],
+  "summary": {
+    "positions": 19,
+    "selection": {
+      "bounded_incomplete": 2,
+      "indeterminate_examined": 2,
+      "indeterminate_with_unavailable": 2,
+      "observed_event_direct": 2,
+      "prespecified_case": 9,
+      "retained_derivation": 2
+    },
+    "comparator_categories": {
+      "bounded_not_complete": 2,
+      "complete_derived": 6,
+      "complete_direct": 2,
+      "unknown": 9
+    },
+    "returned_categories": {
+      "bounded_not_complete": 2,
+      "complete_derived": 6,
+      "complete_direct": 2,
+      "unknown": 9
+    },
+    "category_matches": 19,
+    "category_disagreements": [],
+    "complete_arm_pair_sets_comparable": 8,
+    "complete_arm_pair_sets_matched": 8,
+    "arm_pairs_compared": 22,
+    "arm_pairs_matched": 22,
+    "strict_positions_compared": 6,
+    "strict_positions_matched": 6,
+    "strict_scope": {
+      "comparable": 6,
+      "no_prior_strict_assessment": 5,
+      "outside_historical_reference": 8
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "scope": "Supplemental factual notes to read with the original frozen ledger. The case-level return supplies the additional references and exact locators. Six related position identifiers are provided as cross-references.",
+  "cases": [
+    {
+      "reviewed_case": "V08",
+      "trial": "SURMOUNT-1",
+      "reviewed_position": "CJ28-4ac76b2645dfa3bd345d",
+      "current_factual_note": "FDA's follow-up account identifies the participant with polytrauma as a passenger in a traffic accident. Intent remains unresolved for the death involving hepatic failure and substance use.",
+      "overall_mortality_route_in_reviewed_position": "unknown",
+      "regulatory_source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf#page=126",
+      "locator": "FDA NDA 217806 medical review, printed pp. 124–126, Table 41 and narratives.",
+      "linked_mortality_positions_by_reference": [
+        {
+          "reference": "REF_HISTORICAL_TREATED",
+          "judgment_id": "CJ28-4ac76b2645dfa3bd345d",
+          "reviewed_in_this_round": true
+        },
+        {
+          "reference": "REF_ITT",
+          "judgment_id": "CJ28-6fad1d60b88097b87e4f",
+          "reviewed_in_this_round": false
+        },
+        {
+          "reference": "REF_SAFETY_SOURCE",
+          "judgment_id": "CJ28-d5d9a69189139131fd4f",
+          "reviewed_in_this_round": false
+        },
+        {
+          "reference": "REF_ON_TREATMENT",
+          "judgment_id": "CJ28-cb0d07a39320eefe4797",
+          "reviewed_in_this_round": false
+        }
+      ]
+    },
+    {
+      "reviewed_case": "V16",
+      "trial": "SURMOUNT-2",
+      "reviewed_position": "CJ28-74724456022a70f6cdbb",
+      "current_factual_note": "The two deaths occurred in the 10-mg group (312 exposed). Sources describe a house fire and a second death with suspected cardiopulmonary arrest whose underlying cause remained undetermined. All-cause mortality was zero for placebo (315) and 15 mg (311). The other two arms can thus be resolved separately for the historical reference.",
+      "overall_mortality_route_in_reviewed_position": "unknown",
+      "regulatory_source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf#page=126",
+      "locator": "FDA NDA 217806 medical review, printed pp. 124–126, Table 41 and narratives.",
+      "linked_mortality_positions_by_reference": [
+        {
+          "reference": "REF_HISTORICAL_TREATED",
+          "judgment_id": "CJ28-74724456022a70f6cdbb",
+          "reviewed_in_this_round": true
+        },
+        {
+          "reference": "REF_ITT",
+          "judgment_id": "CJ28-55cc8573db06681985e6",
+          "reviewed_in_this_round": false
+        },
+        {
+          "reference": "REF_SAFETY_SOURCE",
+          "judgment_id": "CJ28-459e04b8366bb222e182",
+          "reviewed_in_this_round": false
+        },
+        {
+          "reference": "REF_ON_TREATMENT",
+          "judgment_id": "CJ28-ffa73d443f39ea29b43b",
+          "reviewed_in_this_round": false
+        }
+      ]
+    }
+  ]
+}

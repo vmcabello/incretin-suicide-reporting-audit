@@ -1,0 +1,7 @@
+{
+  "protocol": "FROZEN_FOLLOWUP_RULES.txt",
+  "sha256": "a63056d021a9bccb36a34bf748c1dc6639ce1018861d8147b40502d86ceff34b",
+  "input_esm2_sha256": "40639aba0427e478d027e09890b1b6039162765b2f7c9e185759cd9efdf3e805",
+  "frozen_at": "2026-12-02T22:49:25.6715160-03:00",
+  "sequence": "Created before extracting input ledger, locating primary sources, screening, or counting the new outcome."
+}

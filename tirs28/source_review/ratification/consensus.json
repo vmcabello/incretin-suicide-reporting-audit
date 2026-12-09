@@ -1,0 +1,778 @@
+{
+  "schema": "JPH28_SOURCE_RULE_CONSENSUS_20261208_V1",
+  "edition": "JPH28-20261208-TRAN-SURMOUNT-TECHNICAL",
+  "source_assessment_sha256": "79fe36c52a9bef0a9a9ede60202d33e8684d71b1e51de30256ceb8f97ae63d78",
+  "reconciled_at": "2026-12-08T21:24:32.812748+00:00",
+  "status": "final",
+  "author_ratification": "confirmed",
+  "provenance": "Both study authors confirmed the four groups of proposed reclassifications and the separate main-window decision. The returned forms record their assessments of disclosed technical proposals.",
+  "summary": {
+    "form_groups_compared": 5,
+    "reclassifications_agreed": 15,
+    "by_component": {
+      "suicidal_ideation": 13,
+      "suicide_attempt": 2
+    },
+    "separate_window_decisions_agreed": 1,
+    "discordant_decisions": 0,
+    "unresolved_reviewer_disagreements": []
+  },
+  "decisions": [
+    {
+      "id": "g1",
+      "trial": "SURMOUNT-1",
+      "proposal": "complete_derived",
+      "individual_responses": {
+        "R1": {
+          "decision": "accept",
+          "reason": "Aceitar as três posições de ideação registrada como evento adverso na fase inicial. A EMA (EMA/539700/2023, pp. 143–144, texto e Tabela 65) localiza no SURMOUNT-1 o único participante com ideação no placebo. A revisão da FDA (NDA 217806, PDF pp. 196–197) confirma a enumeração dos casos nos dois primeiros ensaios. O fluxo de NCT04184622 e o plano de análise, p. 19, sustentam os denominadores por braço sorteado. Reconstrução derivada de 1/643 no placebo e 0/630, 0/636 e 0/630 com 5, 10 e 15 mg, respectivamente. A contagem se refere ao período observado da fase inicial, com o seguimento de segurança aplicável."
+        },
+        "R2": {
+          "decision": "accept",
+          "reason": "A EMA atribui ao SURMOUNT-1 todas as pessoas da categoria suicídio/autolesão da AS1C. A linha do termo preferido Suicidal ideation registra uma pessoa em placebo e zero nas três doses ativas (EMA/539700/2023, pp. 143–144, Tabela 65). A busca FDA para os dois ensaios confirma uma ideação em pessoa sorteada para placebo e nenhum caso adicional (NDA 217806, PDF pp. 196–197). O fluxo de NCT04184622 e o SAP GPHK, p. 19, sustentam os N dos braços originais e a equivalência entre randomizados e expostos. Aceito a derivação nas três posições da fase inicial, com 1/643, 0/630, 0/636 e 0/630 na ordem placebo, 5, 10 e 15 mg. A apuração corresponde aos relatos observados até a saída do estudo ou a visita de segurança aplicável."
+        }
+      },
+      "agreement": true,
+      "consensus_decision": "accept",
+      "rationale_pt": "A EMA identifica no SURMOUNT-1 o participante do placebo com ideação e documenta zero em cada dose ativa. A FDA confirma os casos do conjunto dos dois primeiros ensaios. O fluxo e o plano de análise do SURMOUNT-1 identificam os denominadores por braço sorteado. As três posições descrevem eventos registrados na fase inicial e no seguimento de segurança aplicável.",
+      "positions": [
+        {
+          "judgment_id": "CJ28-3ba9fc63df1eb6193927",
+          "registration": "NCT04184622",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_HISTORICAL_TREATED",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 1,
+              "N": 643
+            },
+            {
+              "arm": "5 mg Tirzepatide",
+              "n": 0,
+              "N": 630
+            },
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 636
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 630
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHK-REG",
+            "GPHK-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-2abe948cefc9e41d92ea",
+          "registration": "NCT04184622",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ITT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 1,
+              "N": 643
+            },
+            {
+              "arm": "5 mg Tirzepatide",
+              "n": 0,
+              "N": 630
+            },
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 636
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 630
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHK-REG",
+            "GPHK-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-5394135b02ebc4e36588",
+          "registration": "NCT04184622",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ON_TREATMENT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 1,
+              "N": 643
+            },
+            {
+              "arm": "5 mg Tirzepatide",
+              "n": 0,
+              "N": 630
+            },
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 636
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 630
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHK-REG",
+            "GPHK-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "trial": "SURMOUNT-2",
+      "proposal": "complete_derived",
+      "individual_responses": {
+        "R1": {
+          "decision": "accept",
+          "reason": "Aceitar as quatro posições de ideação como reconstruções derivadas. Na enumeração da FDA para SURMOUNT-1 e -2, as duas pessoas dos braços ativos tiveram tentativa e a única pessoa com ideação estava no placebo. A EMA atribui os três participantes ao SURMOUNT-1. Assim, o SURMOUNT-2 contribui com 0/315 no placebo, 0/312 com 10 mg e 0/311 com 15 mg para o termo de ideação durante a observação inicial. Os denominadores e a atribuição por sorteio constam no fluxo de NCT04657003 e no plano de análise, pp. 19–20. Localizadores dos numeradores: FDA NDA 217806, PDF pp. 196–197, e EMA/539700/2023, pp. 143–144, Tabela 65 e texto."
+        },
+        "R2": {
+          "decision": "accept",
+          "reason": "A busca por termos de suicídio/autolesão da FDA encontra uma única pessoa com ideação nos conjuntos iniciais GPHK/GPHL e a EMA a localiza em GPHK (FDA NDA 217806, PDF pp. 123 e 196–197, e EMA/539700/2023, pp. 143–144, Tabela 65). A diferença deixa zero relatos de ideação em GPHL. O fluxo de NCT04657003 confirma que todos os randomizados foram expostos, e o SAP GPHL, pp. 19–20, preserva a alocação e inclui a segurança observada após cessar a intervenção. Aceito a derivação nas quatro posições, com 0/315 em placebo, 0/312 em 10 mg e 0/311 em 15 mg, na janela inicial de TEAE definida pela fonte."
+        }
+      },
+      "agreement": true,
+      "consensus_decision": "accept",
+      "rationale_pt": "A FDA identifica um único participante com ideação nos dois ensaios iniciais, e a EMA o localiza no placebo do SURMOUNT-1. Isso permite derivar zero em cada braço do SURMOUNT-2. O registro e o plano de análise desse ensaio identificam os denominadores da fase inicial e a observação disponível até o fim da participação.",
+      "positions": [
+        {
+          "judgment_id": "CJ28-eec857031734e5ce2814",
+          "registration": "NCT04657003",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_HISTORICAL_TREATED",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 315
+            },
+            {
+              "arm": "10 Milligrams (mg) Tirzepatide",
+              "n": 0,
+              "N": 312
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 311
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHL-REG",
+            "GPHL-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-8bd6f4194eecafa56c0a",
+          "registration": "NCT04657003",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ITT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 315
+            },
+            {
+              "arm": "10 Milligrams (mg) Tirzepatide",
+              "n": 0,
+              "N": 312
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 311
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHL-REG",
+            "GPHL-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-1d7b12e37c523fcb7b34",
+          "registration": "NCT04657003",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_SAFETY_SOURCE",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 315
+            },
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 312
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 311
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHL-REG",
+            "GPHL-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-7288099409df463264ee",
+          "registration": "NCT04657003",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ON_TREATMENT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 315
+            },
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 312
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 311
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHL-REG",
+            "GPHL-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "trial": "SURMOUNT-3",
+      "proposal": "complete_derived",
+      "individual_responses": {
+        "R1": {
+          "decision": "accept",
+          "reason": "Aceitar as quatro posições de ideação como reconstruções derivadas. Wadden et al., suplemento 1, Tabela S4 (p. 9), registram uma pessoa com o termo de ideação em cada grupo nos três ensaios. A FDA (NDA 217806, PDF pp. 196–197) identifica zero com esse termo no ativo e uma no placebo nos dois primeiros. Subtraindo as pessoas e os denominadores correspondentes, obtêm-se 1/287 com tirzepatida e 0/292 no placebo (2.806 − 2.519 e 1.250 − 958). O fluxo de NCT04657016 e o plano de análise (Tabela 3.1, §§ 4.1 e 4.6.2.1, PDF pp. 21–24 e 35) sustentam o braço sorteado e a observação disponível durante a participação, inclusive após a retirada do medicamento. A Figura 1 de Tran et al. corrobora o padrão para o desfecho composto."
+        },
+        "R2": {
+          "decision": "accept",
+          "reason": "Wadden et al. (2026), §§2.1–2.4 e suplemento 1, Tabela S4, registram 1 ativo e 1 placebo com o termo Suicidal ideation de qualquer gravidade nos três ensaios na fase inicial. A busca exaustiva da FDA em GPHK/GPHL registra 0 ativo e 1 placebo para esse termo (NDA 217806, PDF pp. 123 e 196–197). A subtração dos numeradores dá 1 e 0, e a dos denominadores dá 2.806 − 2.519 = 287 e 1.250 − 958 = 292. O fluxo de NCT04657016 e o SAP GPHM, PDF pp. 21–23 e 35, confirmam os braços sorteados e a apuração de TEAE durante a participação, incluindo o seguimento aplicável. O composto de Tran et al., Figura 1, corrobora o padrão. A comparação usa o mesmo termo preferido em MedDRA 25.1 e 26.0. As fontes públicas não apresentam a listagem individual que permitiria verificar a recodificação do caso. Aceito 1/287 em tirzepatida de dose máxima tolerada e 0/292 em placebo como reconstrução derivada nas quatro posições."
+        }
+      },
+      "agreement": true,
+      "consensus_decision": "accept",
+      "rationale_pt": "A Tabela S4 de Wadden et al. registra uma pessoa com ideação em cada grupo dos três ensaios. Subtraindo o conjunto dos dois primeiros ensaios, descrito pela FDA, resta uma pessoa com ideação entre 287 no braço de tirzepatida e zero entre 292 no placebo. O fluxo e o plano de análise confirmam os braços sorteados. A Figura 1 de Tran et al. corrobora o resultado para o desfecho composto. A comparação usa o mesmo termo preferido nas versões 25.1 e 26.0 do MedDRA. A ausência de uma listagem individual pública impede verificar a recodificação do caso.",
+      "positions": [
+        {
+          "judgment_id": "CJ28-545df6c7346744851a74",
+          "registration": "NCT04657016",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_HISTORICAL_TREATED",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 292
+            },
+            {
+              "arm": "Tirzepatide",
+              "n": 1,
+              "N": 287
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHM-REG",
+            "GPHM-SAP",
+            "GPHM-P",
+            "TRAN"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-bdfdd7f2d6f1160c48f1",
+          "registration": "NCT04657016",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ITT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 292
+            },
+            {
+              "arm": "Tirzepatide",
+              "n": 1,
+              "N": 287
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHM-REG",
+            "GPHM-SAP",
+            "GPHM-P",
+            "TRAN"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-edfa489109624f761091",
+          "registration": "NCT04657016",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_SAFETY_SOURCE",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 292
+            },
+            {
+              "arm": "Tirzepatide",
+              "n": 1,
+              "N": 287
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHM-REG",
+            "GPHM-SAP",
+            "GPHM-P",
+            "TRAN"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-9854e7f79cd9d6ccc884",
+          "registration": "NCT04657016",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ON_TREATMENT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 292
+            },
+            {
+              "arm": "Tirzepatide",
+              "n": 1,
+              "N": 287
+            }
+          ],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHM-REG",
+            "GPHM-SAP",
+            "GPHM-P",
+            "TRAN"
+          ],
+          "consensus_classification": "complete_derived"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "trial": "SURMOUNT-J",
+      "proposal": "complete_derived",
+      "individual_responses": {
+        "R1": {
+          "decision": "accept",
+          "reason": "Aceitar as quatro posições de eventos adversos, relativas a ideação e tentativa nos referenciais de segurança e de eventos emergentes do tratamento. No dossiê japonês, a consulta que abrange ambos os termos e todas as gravidades retornou zero em cada braço (PMDA, K101, PDF pp. 102–103, § 2.7.4.4.2.5.1.1 e Tabela 2.7.4.4-37). Para cada desfecho, os zeros derivados são 0/75 no placebo, 0/73 com 10 mg e 0/77 com 15 mg. A análise de segurança reteve 225 dos 267 participantes. Os resultados dos 42 participantes do centro excluído por infração de boas práticas permanecem desconhecidos (K100, PDF p. 222). A C-SSRS mediu ideação por outra via em 224 respondentes, com uma pessoa no placebo (K101, Tabela 2.7.4.4-39, PDF p. 107)."
+        },
+        "R2": {
+          "decision": "accept",
+          "reason": "O CTD japonês K101, PDF pp. 102–103, §2.7.4.4.2.5.1, registra zero TEAE em todos os braços de GPHZ na consulta SMQ de qualquer gravidade que abrange ideação e tentativa. A seção seguinte trata especificamente dos eventos severos ou sérios. O K100, PDF pp. 217 e 222, delimita a análise aos 225 participantes e exclui 42 de um centro. O K101, PDF pp. 39–40, dá os N 75/73/77 e o SAP GPHZ, PDF pp. 20–22 e 37–38, confirma alocação original e a janela entre primeira dose e fim da participação, com a visita de segurança quando aplicável. Aceito as quatro reconstruções derivadas com 0/75 em placebo, 0/73 em 10 mg e 0/77 em 15 mg para cada desfecho. Os 42 excluídos permanecem sem contagem, e o N de 224 na C-SSRS pertence à avaliação estruturada."
+        }
+      },
+      "agreement": true,
+      "consensus_decision": "accept",
+      "rationale_pt": "A consulta regulatória japonesa abrange ideação e tentativa de qualquer gravidade e registra zero em cada braço. Para cada desfecho derivam-se 0/75 com placebo, 0/73 com 10 mg e 0/77 com 15 mg entre os 225 participantes da análise de segurança. Os 42 participantes do centro excluído permanecem sem contagem, o que mantém a incerteza para os 267 randomizados. A C-SSRS documenta separadamente uma pessoa com ideação no placebo entre os 224 respondentes do instrumento ao todo.",
+      "positions": [
+        {
+          "judgment_id": "CJ28-059b02fbc8ede6f09eea",
+          "registration": "NCT04844918",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_SAFETY_SOURCE",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 73
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 77
+            },
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 75
+            }
+          ],
+          "source_keys": [
+            "JP-POP",
+            "JP-AE",
+            "GPHZ-REG",
+            "GPHZ-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+          "registration": "NCT04844918",
+          "component": "suicide_attempt",
+          "reference_id": "REF_SAFETY_SOURCE",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 73
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 77
+            },
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 75
+            }
+          ],
+          "source_keys": [
+            "JP-POP",
+            "JP-AE",
+            "GPHZ-REG",
+            "GPHZ-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-3e79a5cce5b6d1680270",
+          "registration": "NCT04844918",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_ON_TREATMENT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 73
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 77
+            },
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 75
+            }
+          ],
+          "source_keys": [
+            "JP-POP",
+            "JP-AE",
+            "GPHZ-REG",
+            "GPHZ-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        },
+        {
+          "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+          "registration": "NCT04844918",
+          "component": "suicide_attempt",
+          "reference_id": "REF_ON_TREATMENT",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [
+            {
+              "arm": "10 mg Tirzepatide",
+              "n": 0,
+              "N": 73
+            },
+            {
+              "arm": "15 mg Tirzepatide",
+              "n": 0,
+              "N": 77
+            },
+            {
+              "arm": "Placebo",
+              "n": 0,
+              "N": 75
+            }
+          ],
+          "source_keys": [
+            "JP-POP",
+            "JP-AE",
+            "GPHZ-REG",
+            "GPHZ-SAP"
+          ],
+          "consensus_classification": "complete_derived"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "trial": "SURMOUNT-1",
+      "proposal": "distinct_window_rule",
+      "individual_responses": {
+        "R1": {
+          "decision": "retain_193",
+          "reason": "Manter como análise principal a janela de segurança até a semana 193 fixada para ideação em NCT04184622 (registro de 24/07/2025, módulo Adverse Events, campo Time Frame). Isso preserva a pergunta original mesmo após a identificação de uma contagem na fase inicial. A extensão se destinou a 1.032 participantes com pré-diabetes. Wadden et al., suplemento 2, pp. 3 e 14, Tabela S7, apresenta a categoria agrupada e os termos de depressão. A mesma pessoa pode ter depressão e ideação, e as doses ativas estão agrupadas. A contagem por braço até 193 semanas permanece desconhecida. Apresentar como sensibilidade a fase inicial de 72 semanas com mais quatro de seguimento quando aplicável, tal como para tentativa. Com as 15 reclassificações, a ideação é reconstruível em 14/28 populações na análise principal de segurança, em 15/28 na sensibilidade e em 14/28 nos tratados históricos em ambos os cenários."
+        },
+        "R2": {
+          "decision": "retain_193",
+          "reason": "Mantenho as 193 semanas na análise principal de segurança de ideação (CJ28-facbf2ea84824ff55c4f), para preservar a janela congelada após a identificação do novo resultado. O registro NCT04184622 informa a janela até a semana 193. Wadden et al., suplemento 2, Tabela S7, apresenta o subgrupo de 1.032 pessoas com pré-diabetes e não fornece uma contagem específica de ideação na extensão. A concordância dos totais de depressão com os do grupo ampliado não exclui sobreposição. A fase inicial de 72 semanas e o seguimento aplicável de quatro semanas ficam documentados em análise de sensibilidade, sustentada pelo suplemento 1, Tabela S4, pela EMA, pp. 143–144, e pela FDA, PDF pp. 196–197. Com as demais decisões confirmadas, são 14/28 na análise principal de segurança, 15/28 na janela inicial e 14/28 nos tratados históricos em ambos os cenários. A contagem até a semana 193 permanece indeterminada."
+        }
+      },
+      "agreement": true,
+      "consensus_decision": "retain_193",
+      "rationale_pt": "Manter na análise principal de ideação a janela previamente fixada de 193 semanas. A extensão abrange 1.032 participantes com pré-diabetes. A Tabela S7 do suplemento 2 de Wadden et al. agrupa as doses ativas e admite sobreposição entre depressão e ideação, impedindo a reconstrução por braço até a semana 193. Apresentar em análise de sensibilidade a fase inicial de 72 semanas com mais quatro de seguimento quando aplicável, como para tentativa.",
+      "positions": [
+        {
+          "judgment_id": "CJ28-facbf2ea84824ff55c4f",
+          "registration": "NCT04184622",
+          "component": "suicidal_ideation",
+          "reference_id": "REF_SAFETY_SOURCE",
+          "modality": "adverse_event_reports",
+          "previous": "unknown",
+          "arm_facts": [],
+          "source_keys": [
+            "WS4",
+            "FDA",
+            "EMA",
+            "WMAIN",
+            "GPHK-REG",
+            "GPHK-SAP",
+            "WS2"
+          ],
+          "consensus_classification": "unknown"
+        }
+      ],
+      "window_resolution": {
+        "main_weeks": 193,
+        "main_classification": "unknown",
+        "sensitivity_period": "72 semanas mais quatro de seguimento quando aplicável",
+        "sensitivity_classification": "complete_derived",
+        "sensitivity_arm_facts": [
+          {
+            "arm": "Placebo",
+            "n": 1,
+            "N": 643
+          },
+          {
+            "arm": "5 mg Tirzepatide",
+            "n": 0,
+            "N": 630
+          },
+          {
+            "arm": "10 mg Tirzepatide",
+            "n": 0,
+            "N": 636
+          },
+          {
+            "arm": "15 mg Tirzepatide",
+            "n": 0,
+            "N": 630
+          }
+        ],
+        "populations_with_reconstructible_ideation": {
+          "REF_SAFETY_SOURCE": {
+            "denominator": 28,
+            "main": 14,
+            "sensitivity": 15
+          },
+          "REF_HISTORICAL_TREATED": {
+            "denominator": 28,
+            "main": 14,
+            "sensitivity": 14
+          }
+        }
+      }
+    }
+  ],
+  "source_catalog": {
+    "EMA": {
+      "title": "EMA/539700/2023. Mounjaro variation assessment report, 9 November 2023",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0007-epar-assessment-report-variation_en.pdf#page=144",
+      "locator": "pp. 143–144, text immediately before Table 65 and continuation of Table 65"
+    },
+    "FDA": {
+      "title": "FDA clinical review, NDA 217806, Reference ID 5274339",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf#page=196",
+      "locator": "PDF pp. 44, 50–52, 123 and 196–197 (printed pp. 43, 49–51, 122 and 195–196)"
+    },
+    "GPHK-REG": {
+      "title": "SURMOUNT-1, ClinicalTrials.gov results snapshot, 2025-07-24",
+      "url": "https://clinicaltrials.gov/study/NCT04184622?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules"
+    },
+    "GPHK-SAP": {
+      "title": "SURMOUNT-1 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/22/NCT04184622/SAP_001.pdf",
+      "locator": "p. 19, analysis sets and assigned treatment"
+    },
+    "GPHL-REG": {
+      "title": "SURMOUNT-2, ClinicalTrials.gov results snapshot, 2024-04-08",
+      "url": "https://clinicaltrials.gov/study/NCT04657003?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules"
+    },
+    "GPHL-SAP": {
+      "title": "SURMOUNT-2 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT04657003/SAP_001.pdf",
+      "locator": "pp. 19–20, analysis sets and assigned treatment"
+    },
+    "GPHM-P": {
+      "title": "Wadden et al. Tirzepatide after intensive lifestyle intervention in adults with overweight or obesity: the SURMOUNT-3 phase 3 trial",
+      "url": "https://doi.org/10.1038/s41591-023-02597-w",
+      "locator": "Main Table 3, severe/serious major depressive disorder or suicidal ideation/behavior"
+    },
+    "GPHM-REG": {
+      "title": "SURMOUNT-3, ClinicalTrials.gov results snapshot, 2024-05-16",
+      "url": "https://clinicaltrials.gov/study/NCT04657016?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules"
+    },
+    "GPHM-SAP": {
+      "title": "SURMOUNT-3 statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/16/NCT04657016/SAP_001.pdf",
+      "locator": "PDF pp. 21–24 and 35, Table 3.1 and §§4.1, 4.6.2.1"
+    },
+    "GPHZ-REG": {
+      "title": "SURMOUNT-J, ClinicalTrials.gov results snapshot, 2024-07-16",
+      "url": "https://clinicaltrials.gov/study/NCT04844918?tab=results",
+      "locator": "Participant Flow, Baseline and Adverse Events modules"
+    },
+    "GPHZ-SAP": {
+      "title": "SURMOUNT-J statistical analysis plan",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT04844918/SAP_001.pdf",
+      "locator": "PDF pp. 17, 20–22 and §4.5; protocol follow-up visit 801"
+    },
+    "JP-AE": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K101_1.pdf#page=102",
+      "locator": "K101 PDF pp. 39–40, 102–103, 106–107 (printed pp. 68–69, 131–132, 135–136); §§2.7.4.4.2.5.1.1–2; Tables 2.7.4.4-37, -39"
+    },
+    "JP-POP": {
+      "title": "Japanese regulatory dossier: tirzepatide in obesity, CTD 2.7.4, Clinical Safety",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20241223001/530471000_30600AMX00288_K100_1.pdf#page=222",
+      "locator": "K100 PDF pp. 217, 222 (printed pp. 17, 22), §2.7.4.1.2.1.1"
+    },
+    "TRAN": {
+      "title": "Tran et al., 2026",
+      "url": "https://doi.org/10.1007/s40267-026-01266-5",
+      "locator": "Methods and Figure 1, GPHM and GPHK rows"
+    },
+    "WMAIN": {
+      "title": "Wadden et al. Psychiatric safety of tirzepatide in the SURMOUNT trials. Obesity, 2026",
+      "url": "https://doi.org/10.1002/oby.70122",
+      "locator": "Methods §§2.1–2.4, PDF pp. 2–3"
+    },
+    "WS2": {
+      "title": "Wadden et al., Supporting Information 2",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0002-Suppl2.pdf",
+      "locator": "PDF pp. 3, 14 (Table S7)"
+    },
+    "WS4": {
+      "title": "Wadden et al., Supporting Information 1",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Foby.70122&file=oby70122-sup-0001-Suppl1.pdf",
+      "locator": "Table S4, PDF p. 9; beside the severe/serious subset and the broader category"
+    }
+  },
+  "original_file_sha256": {
+    "R1": "7288867f89b525f95dbc5b3fa2bbf4ea3721a6f2163320df8395e6b8c6addd17",
+    "R2": "558df2240ee9c8905d52fc8b01cd8e40c64eb010749f68ce237aad1ac2b51b7a",
+    "consensus": "41231ce1be932d0527cc8feb4e660db1e7d9d3b581ca3d15e8b3ece9646863e1"
+  }
+}

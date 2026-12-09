@@ -1,0 +1,21 @@
+{
+  "schema": "JPH28_STEP11_STRICT_FOLLOWUP_V1",
+  "evidence_sha256": "7b05513831190d4aa5797495fa86a2eeed1d0d7903d5b97385fa641924473eb3",
+  "reviewer": "R2",
+  "timestamp_utc": "2026-12-09T01:42:19.676Z",
+  "procedure": "Author review of a disclosed technical assessment of the stricter follow-up rule.",
+  "decisions": [
+    {
+      "trial": "STEP 11",
+      "registry_id": "NCT04998136",
+      "position_id": "CJ28-8aa5c2846c18f8344f0a",
+      "analysis": "sensitivity_through_planned_end",
+      "target_week": 49,
+      "proposed_status": "indeterminate",
+      "decision": "accept_indeterminate",
+      "rationale": "O protocolo NN9536-4707 v6.0, §7.1, p. 34, permite dispensar P18 quando a interrupção ocorreu mais de cinco semanas antes da visita de fim do tratamento e o seguimento exigido já foi cumprido. A Figura 1 de Lim et al., p. 840, documenta a visita da semana 44 em 101 participantes com semaglutida e 49 com placebo, incluindo os 6 e 2 que interromperam o tratamento. A sinopse clínica, pp. 6 e 10, a Tabela 3-2 do plano de análise e o registro NCT04998136 não estabelecem se houve contato P18 ou outra comprovação do estado vital até a semana 49 para os oito. Os 0/101 e 0/49 óbitos registrados se referem ao período observado.",
+      "locator": ""
+    }
+  ],
+  "original_file_sha256": "c4052d39c92805d87e738739ad0bd030dcd09bdee791e6b3a5410aa394c8550a"
+}

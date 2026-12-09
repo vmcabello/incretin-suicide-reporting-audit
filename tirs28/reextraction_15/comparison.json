@@ -1,0 +1,999 @@
+{
+  "summary": {
+    "checked_positions": 15,
+    "matching_classifications": 15,
+    "by_component": {
+      "suicidal_ideation": 13,
+      "suicide_attempt": 2
+    },
+    "by_trial": {
+      "SURMOUNT-1": 3,
+      "SURMOUNT-2": 4,
+      "SURMOUNT-3": 4,
+      "SURMOUNT-J": 4
+    },
+    "by_returned_class": {
+      "complete_derived": 15
+    },
+    "position_arm_pairs": 44,
+    "matching_n_N_pairs": 44,
+    "previous_check_positions": 19,
+    "overlap_with_previous_check": [],
+    "reporting_totals_identical": true
+  },
+  "by_position": [
+    {
+      "judgment_id": "CJ28-3ba9fc63df1eb6193927",
+      "trial": "SURMOUNT-1",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          1,
+          643
+        ],
+        "5 mg tirzepatide": [
+          0,
+          630
+        ],
+        "10 mg tirzepatide": [
+          0,
+          636
+        ],
+        "15 mg tirzepatide": [
+          0,
+          630
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          1,
+          643
+        ],
+        "5 mg tirzepatide": [
+          0,
+          630
+        ],
+        "10 mg tirzepatide": [
+          0,
+          636
+        ],
+        "15 mg tirzepatide": [
+          0,
+          630
+        ]
+      },
+      "matched_pairs": 4,
+      "pairs": 4,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-2abe948cefc9e41d92ea",
+      "trial": "SURMOUNT-1",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ITT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          1,
+          643
+        ],
+        "5 mg tirzepatide": [
+          0,
+          630
+        ],
+        "10 mg tirzepatide": [
+          0,
+          636
+        ],
+        "15 mg tirzepatide": [
+          0,
+          630
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          1,
+          643
+        ],
+        "5 mg tirzepatide": [
+          0,
+          630
+        ],
+        "10 mg tirzepatide": [
+          0,
+          636
+        ],
+        "15 mg tirzepatide": [
+          0,
+          630
+        ]
+      },
+      "matched_pairs": 4,
+      "pairs": 4,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-5394135b02ebc4e36588",
+      "trial": "SURMOUNT-1",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ON_TREATMENT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          1,
+          643
+        ],
+        "5 mg tirzepatide": [
+          0,
+          630
+        ],
+        "10 mg tirzepatide": [
+          0,
+          636
+        ],
+        "15 mg tirzepatide": [
+          0,
+          630
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          1,
+          643
+        ],
+        "5 mg tirzepatide": [
+          0,
+          630
+        ],
+        "10 mg tirzepatide": [
+          0,
+          636
+        ],
+        "15 mg tirzepatide": [
+          0,
+          630
+        ]
+      },
+      "matched_pairs": 4,
+      "pairs": 4,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-eec857031734e5ce2814",
+      "trial": "SURMOUNT-2",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-8bd6f4194eecafa56c0a",
+      "trial": "SURMOUNT-2",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ITT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-1d7b12e37c523fcb7b34",
+      "trial": "SURMOUNT-2",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-7288099409df463264ee",
+      "trial": "SURMOUNT-2",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ON_TREATMENT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          315
+        ],
+        "10 mg tirzepatide": [
+          0,
+          312
+        ],
+        "15 mg tirzepatide": [
+          0,
+          311
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-545df6c7346744851a74",
+      "trial": "SURMOUNT-3",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "matched_pairs": 2,
+      "pairs": 2,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-bdfdd7f2d6f1160c48f1",
+      "trial": "SURMOUNT-3",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ITT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "matched_pairs": 2,
+      "pairs": 2,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-edfa489109624f761091",
+      "trial": "SURMOUNT-3",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "matched_pairs": 2,
+      "pairs": 2,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-9854e7f79cd9d6ccc884",
+      "trial": "SURMOUNT-3",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ON_TREATMENT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "returned_n_N": {
+        "placebo": [
+          0,
+          292
+        ],
+        "tirzepatide": [
+          1,
+          287
+        ]
+      },
+      "matched_pairs": 2,
+      "pairs": 2,
+      "source_ids_in_returned_locator": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-059b02fbc8ede6f09eea",
+      "trial": "SURMOUNT-J",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "returned_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S08",
+        "S09",
+        "S16",
+        "S17"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+      "trial": "SURMOUNT-J",
+      "component": "suicide_attempt",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "returned_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S08",
+        "S09",
+        "S16",
+        "S17"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-3e79a5cce5b6d1680270",
+      "trial": "SURMOUNT-J",
+      "component": "suicidal_ideation",
+      "reference_id": "REF_ON_TREATMENT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "returned_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S08",
+        "S09",
+        "S16",
+        "S17"
+      ]
+    },
+    {
+      "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+      "trial": "SURMOUNT-J",
+      "component": "suicide_attempt",
+      "reference_id": "REF_ON_TREATMENT",
+      "modality": "adverse_event_reports",
+      "frozen_class": "complete_derived",
+      "returned_class": "complete_derived",
+      "class_matches": true,
+      "frozen_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "returned_n_N": {
+        "10 mg tirzepatide": [
+          0,
+          73
+        ],
+        "15 mg tirzepatide": [
+          0,
+          77
+        ],
+        "placebo": [
+          0,
+          75
+        ]
+      },
+      "matched_pairs": 3,
+      "pairs": 3,
+      "source_ids_in_returned_locator": [
+        "S08",
+        "S09",
+        "S16",
+        "S17"
+      ]
+    }
+  ],
+  "frozen_totals": {
+    "applicable_classifications": 784,
+    "classifications": {
+      "bounded_not_complete": 129,
+      "complete_derived": 241,
+      "complete_direct": 8,
+      "unknown": 406
+    },
+    "historical_treated": {
+      "suicidal_ideation": {
+        "populations": 28,
+        "reconstructed": 14,
+        "all_arms_zero": 10,
+        "at_least_one_positive_arm": 4,
+        "complete_by_modality": {
+          "adverse_event_reports": 14
+        },
+        "coverage_through_planned_end_confirmed": 0
+      },
+      "suicide_attempt": {
+        "populations": 28,
+        "reconstructed": 13,
+        "all_arms_zero": 10,
+        "at_least_one_positive_arm": 3,
+        "complete_by_modality": {
+          "adverse_event_reports": 13
+        },
+        "coverage_through_planned_end_confirmed": 0
+      },
+      "suicide_death": {
+        "populations": 28,
+        "reconstructed": 22,
+        "all_arms_zero": 22,
+        "at_least_one_positive_arm": 0,
+        "complete_by_modality": {
+          "adverse_event_reports": 18,
+          "all_cause_mortality_derivation": 20
+        },
+        "coverage_through_planned_end_confirmed": 0
+      }
+    },
+    "death_support": {
+      "any": 22,
+      "mortality_records": 20,
+      "adverse_event_records": 18,
+      "both": 16,
+      "mortality_only": 4,
+      "adverse_events_only": [
+        "SURMOUNT-1",
+        "SURMOUNT-2"
+      ]
+    },
+    "source_defined_safety": {
+      "suicidal_ideation": {
+        "as_frozen": {
+          "reconstructed": 14,
+          "indeterminate": 14,
+          "incomplete_in_examined_sources": 0
+        },
+        "SURMOUNT_1_common_initial_window": {
+          "reconstructed": 15,
+          "indeterminate": 13,
+          "incomplete_in_examined_sources": 0
+        }
+      },
+      "suicide_attempt": {
+        "as_frozen": {
+          "reconstructed": 14,
+          "indeterminate": 14,
+          "incomplete_in_examined_sources": 0
+        },
+        "SURMOUNT_1_common_initial_window": {
+          "reconstructed": 14,
+          "indeterminate": 14,
+          "incomplete_in_examined_sources": 0
+        }
+      }
+    },
+    "SURMOUNT_1": {
+      "frozen_ideation": "Source safety analysis through week 193; ideation indeterminate.",
+      "common_window": "Use the 72-week initial phase and the applicable four-week safety window, as in the frozen attempt position.",
+      "ideation_initial_arms": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "attempt_initial_arms": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ],
+      "extended_attempt": "Outside the paired extension comparison"
+    },
+    "strictly_assessed_historical_positions": 65
+  },
+  "totals_using_returned_counts": {
+    "applicable_classifications": 784,
+    "classifications": {
+      "bounded_not_complete": 129,
+      "complete_derived": 241,
+      "complete_direct": 8,
+      "unknown": 406
+    },
+    "historical_treated": {
+      "suicidal_ideation": {
+        "populations": 28,
+        "reconstructed": 14,
+        "all_arms_zero": 10,
+        "at_least_one_positive_arm": 4,
+        "complete_by_modality": {
+          "adverse_event_reports": 14
+        },
+        "coverage_through_planned_end_confirmed": 0
+      },
+      "suicide_attempt": {
+        "populations": 28,
+        "reconstructed": 13,
+        "all_arms_zero": 10,
+        "at_least_one_positive_arm": 3,
+        "complete_by_modality": {
+          "adverse_event_reports": 13
+        },
+        "coverage_through_planned_end_confirmed": 0
+      },
+      "suicide_death": {
+        "populations": 28,
+        "reconstructed": 22,
+        "all_arms_zero": 22,
+        "at_least_one_positive_arm": 0,
+        "complete_by_modality": {
+          "adverse_event_reports": 18,
+          "all_cause_mortality_derivation": 20
+        },
+        "coverage_through_planned_end_confirmed": 0
+      }
+    },
+    "death_support": {
+      "any": 22,
+      "mortality_records": 20,
+      "adverse_event_records": 18,
+      "both": 16,
+      "mortality_only": 4,
+      "adverse_events_only": [
+        "SURMOUNT-1",
+        "SURMOUNT-2"
+      ]
+    },
+    "source_defined_safety": {
+      "suicidal_ideation": {
+        "as_frozen": {
+          "reconstructed": 14,
+          "indeterminate": 14,
+          "incomplete_in_examined_sources": 0
+        },
+        "SURMOUNT_1_common_initial_window": {
+          "reconstructed": 15,
+          "indeterminate": 13,
+          "incomplete_in_examined_sources": 0
+        }
+      },
+      "suicide_attempt": {
+        "as_frozen": {
+          "reconstructed": 14,
+          "indeterminate": 14,
+          "incomplete_in_examined_sources": 0
+        },
+        "SURMOUNT_1_common_initial_window": {
+          "reconstructed": 14,
+          "indeterminate": 14,
+          "incomplete_in_examined_sources": 0
+        }
+      }
+    },
+    "SURMOUNT_1": {
+      "frozen_ideation": "Source safety analysis through week 193; ideation indeterminate.",
+      "common_window": "Use the 72-week initial phase and the applicable four-week safety window, as in the frozen attempt position.",
+      "ideation_initial_arms": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "attempt_initial_arms": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 1,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 1,
+          "N": 630
+        }
+      ],
+      "extended_attempt": "Outside the paired extension comparison"
+    },
+    "strictly_assessed_historical_positions": 65
+  }
+}

@@ -1,0 +1,2158 @@
+{
+  "scope": "Neutral source inventory of the full-review dossier. Archive filenames identify source versions in the review workflow. Copies are not required to reproduce the analysis from coded judgments.",
+  "source_dossiers_by_population": {
+    "NCT00781937:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT00781937",
+        "href": "https://clinicaltrials.gov/study/NCT00781937",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Wadden TA, Hollander P, Klein S, Niswender K, Woo V, Hale PM, Aronne L; NN8022-1923 Investigators. Weight maintenance and additional weight loss with liraglutide after low-calorie-diet-induced weight loss: the SCALE Maintenance randomized study. Int J Obes (Lond). 2013 Nov;37(11):1443-51. https://doi.org/10.1038/ijo.2013.120. Epub 2013 Jul 1.",
+        "href": "https://doi.org/10.1038/ijo.2013.120",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "Publicação ou outro documento · 761ed5f7baa5",
+        "href": "fontes/761ed5f7baa578ebf3.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "761ed5f7baa578ebf3f1e6cceffe3542353b9a3ecb3b8c5d711c7c79b47c79f2"
+      },
+      {
+        "label": "Publicação ou outro documento · 832d37874015",
+        "href": "fontes/832d3787401577fc9a.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "832d3787401577fc9a3d361b631486983faba1335146702c8a536b6ded86e234"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT00781937 — cópia de 2017-11-01",
+        "href": "fontes/5817951f41f0add966.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "5817951f41f0add966e0823e3ca94697e68659cfae95996b7ad1089d86085ebf"
+      },
+      {
+        "label": "SCALE Maintenance, CSR NN8022-1923",
+        "href": "fontes/28e001e7898d9b2388.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "28e001e7898d9b238821cffe3b4e2e419ebad20a1ff49c1befb6e7f157f5597b"
+      },
+      {
+        "label": "oneil_S1.png",
+        "href": "fontes/fdeeee0c45a7c6e11b.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "fdeeee0c45a7c6e11b05aedffcd7d10b3227e7c66376515e6a80ad364f747bdd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p3.png",
+        "href": "fontes/6eec09871120f9875d.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "6eec09871120f9875d695ad452d1ff087cc79a994102adfbd736ab8ea1593ebd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p4.png",
+        "href": "fontes/b8da239ce1a4894023.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "b8da239ce1a48940238ae6b4f23e591b1e276e5d59ddbff345f35588e487a006",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S3_p5.png",
+        "href": "fontes/c920b99e3ff0a008ef.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "c920b99e3ff0a008efefe776dc91fd7cc503ab7d167909b8c788ea1e75b4da9c",
+        "url": "https://doi.org/10.1111/dom.12963"
+      }
+    ],
+    "NCT01272219:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT01272219",
+        "href": "https://clinicaltrials.gov/study/NCT01272219",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Pi-Sunyer X, Astrup A, Fujioka K, Greenway F, Halpern A, Krempf M, Lau DC, le Roux CW, Violante Ortiz R, Jensen CB, Wilding JP; SCALE Obesity and Prediabetes NN8022-1839 Study Group. A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management. N Engl J Med. 2015 Jul 2;373(1):11-22. https://doi.org/10.1056/NEJMoa1411892.",
+        "href": "https://doi.org/10.1056/NEJMoa1411892",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "Publicação ou outro documento · 611ae22e0f3c",
+        "href": "fontes/611ae22e0f3c94e9b9.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "611ae22e0f3c94e9b990bcfb6abbc9e53747cb280a0e2f768a8d85d06c206ed9"
+      },
+      {
+        "label": "pi-sunyer2015.pdf",
+        "href": "fontes/52ac9a1348abd6606d.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "52ac9a1348abd6606de4adfa425fd8ea28e3c0557e8b29ec7c35edc470173f91"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT01272219 — cópia de 2018-01-19",
+        "href": "fontes/4d6de3cf9621b5559e.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "4d6de3cf9621b5559e63e9fa68296b82d33058e8a3d728d8a98a3dc59fabb4bc",
+        "url": "https://clinicaltrials.gov/study/NCT01272219"
+      },
+      {
+        "label": "SCALE Obesity and Prediabetes, CSR NN8022-1839",
+        "href": "fontes/a2a9e4ccc938c9bb91.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "a2a9e4ccc938c9bb913552c7017b0eca64961c34d42cd5326e1d2e6e7be31736"
+      },
+      {
+        "label": "oneil_S1.png",
+        "href": "fontes/fdeeee0c45a7c6e11b.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "fdeeee0c45a7c6e11b05aedffcd7d10b3227e7c66376515e6a80ad364f747bdd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p3.png",
+        "href": "fontes/6eec09871120f9875d.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "6eec09871120f9875d695ad452d1ff087cc79a994102adfbd736ab8ea1593ebd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p4.png",
+        "href": "fontes/b8da239ce1a4894023.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "b8da239ce1a48940238ae6b4f23e591b1e276e5d59ddbff345f35588e487a006",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S3_p5.png",
+        "href": "fontes/c920b99e3ff0a008ef.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "c920b99e3ff0a008efefe776dc91fd7cc503ab7d167909b8c788ea1e75b4da9c",
+        "url": "https://doi.org/10.1111/dom.12963"
+      }
+    ],
+    "NCT01272232:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT01272232",
+        "href": "https://clinicaltrials.gov/study/NCT01272232",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Davies MJ, Bergenstal R, Bode B, Kushner RF, Lewin A, Skjoth TV, Andreasen AH, Jensen CB, DeFronzo RA; NN8022-1922 Study Group. Efficacy of Liraglutide for Weight Loss Among Patients With Type 2 Diabetes: The SCALE Diabetes Randomized Clinical Trial. JAMA. 2015 Aug 18;314(7):687-99. https://doi.org/10.1001/jama.2015.9676.",
+        "href": "https://doi.org/10.1001/jama.2015.9676",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "EMA_Saxenda_current.pdf",
+        "href": "fontes/357d6ea14e3f7cd7f3.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "357d6ea14e3f7cd7f368c344031642fb028c08e95b657181ef2b4674a30f65e4"
+      },
+      {
+        "label": "FDA_Saxenda_summary2014_lookup.pdf",
+        "href": "fontes/5a65471ae1879060cd.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "5a65471ae1879060cdb6accc181c9adff43eda0a32a7b8a019c46de0e1b63c67"
+      },
+      {
+        "label": "Publicação ou outro documento · 161a136b6046",
+        "href": "fontes/161a136b604674a6a3.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "161a136b604674a6a3bf11571bfb12928f1bd3de79540350cd5ac7781ae58355"
+      },
+      {
+        "label": "Publicação ou outro documento · 832d37874015",
+        "href": "fontes/832d3787401577fc9a.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "832d3787401577fc9a3d361b631486983faba1335146702c8a536b6ded86e234"
+      },
+      {
+        "label": "SCALE Diabetes, Davies et al., JAMA",
+        "href": "fontes/c0622c3d1c810fde08.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "c0622c3d1c810fde08cfbd42e6792f3d9b3bbe0b846361c0bf065b5116fd8dc4"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT01272232 — cópia de 2017-12-29",
+        "href": "fontes/985cc062e3f607b046.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "985cc062e3f607b0466f8f2900178cc1ff129bfaaaca5099138f94d32afe104e",
+        "url": "https://clinicaltrials.gov/study/NCT01272232"
+      },
+      {
+        "label": "SCALE Diabetes, CSR NN8022-1922",
+        "href": "fontes/1e09dc2a545d683fea.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "1e09dc2a545d683feacd0535e8a2fdadcff0bf31e7e645c419f2df31e7434c42"
+      },
+      {
+        "label": "oneil_S1.png",
+        "href": "fontes/fdeeee0c45a7c6e11b.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "fdeeee0c45a7c6e11b05aedffcd7d10b3227e7c66376515e6a80ad364f747bdd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p3.png",
+        "href": "fontes/6eec09871120f9875d.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "6eec09871120f9875d695ad452d1ff087cc79a994102adfbd736ab8ea1593ebd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p4.png",
+        "href": "fontes/b8da239ce1a4894023.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "b8da239ce1a48940238ae6b4f23e591b1e276e5d59ddbff345f35588e487a006",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S3_p5.png",
+        "href": "fontes/c920b99e3ff0a008ef.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "c920b99e3ff0a008efefe776dc91fd7cc503ab7d167909b8c788ea1e75b4da9c",
+        "url": "https://doi.org/10.1111/dom.12963"
+      }
+    ],
+    "NCT01557166:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT01557166",
+        "href": "https://clinicaltrials.gov/study/NCT01557166",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Blackman A, Foster GD, Zammit G, Rosenberg R, Aronne L, Wadden T, Claudius B, Jensen CB, Mignot E. Effect of liraglutide 3.0 mg in individuals with obesity and moderate or severe obstructive sleep apnea: the SCALE Sleep Apnea randomized clinical trial. Int J Obes (Lond). 2016 Aug;40(8):1310-9. https://doi.org/10.1038/ijo.2016.52. Epub 2016 Mar 23.",
+        "href": "https://doi.org/10.1038/ijo.2016.52",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "Effect of liraglutide 3.0 mg in individuals with obesity and moderate or severe obstructive sleep apnea: the SCALE Sleep Apnea randomized clinical trial",
+        "href": "fontes/814ac34e6d7213fa5b.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "814ac34e6d7213fa5b79cf58af1c17af010ac0c29db3ca20c0ab91c349f64320"
+      },
+      {
+        "label": "Publicação ou outro documento · 832d37874015",
+        "href": "fontes/832d3787401577fc9a.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "832d3787401577fc9a3d361b631486983faba1335146702c8a536b6ded86e234"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT01557166 — cópia de 2017-11-01",
+        "href": "fontes/72a3a10985a571fa25.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "72a3a10985a571fa25d0629bcd09d97c428ac4c495eb0655ef53bfc6d807b372",
+        "url": "https://clinicaltrials.gov/study/NCT01557166"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT01557166 — cópia de 2017-11-01",
+        "href": "fontes/e85fb032a377c6e1a2.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "e85fb032a377c6e1a23d95eed0856d90645fb210680e66611eb5294a051576f3",
+        "url": "https://clinicaltrials.gov/study/NCT01557166"
+      },
+      {
+        "label": "CSR NCT01557166",
+        "href": "fontes/2444875b096f6f124b.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "2444875b096f6f124b01b66a3db5e87448ab7e373ac9d2d6fe5a2a26143a7f5c",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/1558_3970-ctr-redacted.pdf"
+      },
+      {
+        "label": "Synopsis NCT01557166",
+        "href": "fontes/3d9999298682b9392c.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "3d9999298682b9392c15ce184b4d87842b7dfb4a3ab8e1a1fa1a5594392b5d7a",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/1558_3970-ctr-synopsis-redacted.pdf"
+      },
+      {
+        "label": "Suplemento ou figura · SCALE_SLEEP_",
+        "href": "fontes/2064967361ef9100ad.jpg",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "2064967361ef9100ad738d8abc04b11192de4ae5e5319bf0eb381cc839a609f8",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5dc3/4973216/fe39d773f2b3/ijo201652f1.jpg"
+      },
+      {
+        "label": "oneil_S1.png",
+        "href": "fontes/fdeeee0c45a7c6e11b.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "fdeeee0c45a7c6e11b05aedffcd7d10b3227e7c66376515e6a80ad364f747bdd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p3.png",
+        "href": "fontes/6eec09871120f9875d.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "6eec09871120f9875d695ad452d1ff087cc79a994102adfbd736ab8ea1593ebd",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S2_p4.png",
+        "href": "fontes/b8da239ce1a4894023.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "b8da239ce1a48940238ae6b4f23e591b1e276e5d59ddbff345f35588e487a006",
+        "url": "https://doi.org/10.1111/dom.12963"
+      },
+      {
+        "label": "oneil_S3_p5.png",
+        "href": "fontes/c920b99e3ff0a008ef.png",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "c920b99e3ff0a008efefe776dc91fd7cc503ab7d167909b8c788ea1e75b4da9c",
+        "url": "https://doi.org/10.1111/dom.12963"
+      }
+    ],
+    "NCT02963922:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT02963922",
+        "href": "https://clinicaltrials.gov/study/NCT02963922",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Garvey WT, Birkenfeld AL, Dicker D, Mingrone G, Pedersen SD, Satylganova A, Skovgaard D, Sugimoto D, Jensen C, Mosenzon O. Efficacy and Safety of Liraglutide 3.0 mg in Individuals With Overweight or Obesity and Type 2 Diabetes Treated With Basal Insulin: The SCALE Insulin Randomized Controlled Trial. Diabetes Care. 2020 May;43(5):1085-1093. https://doi.org/10.2337/dc19-1745. Epub 2020 Mar 5.",
+        "href": "https://doi.org/10.2337/dc19-1745",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/adbdf4908fedd9f019.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "adbdf4908fedd9f0191ff9d380eb6ebbadf2aaaf13dbb7338ddccfac46f272eb"
+      },
+      {
+        "label": "SCALE Insulin, protocolo NN8022-4272",
+        "href": "fontes/b952ba809e71fbfda3.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "b952ba809e71fbfda359dfd40d53b05fa31a4533248417b422340afc9c95ed95"
+      },
+      {
+        "label": "Efficacy and Safety of Liraglutide 3.0 mg in Individuals With Overweight or Obesity and Type 2 Diabetes Treated With Basal Insulin: The SCALE Insulin Randomized Controlled Trial",
+        "href": "fontes/f478ed090cf748c793.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "f478ed090cf748c793792de08f06046980d06f025bfe0f38c090cedccb6a83c5"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT02963922 — cópia de 2020-03-30",
+        "href": "fontes/bdd95b098c037f19da.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "bdd95b098c037f19dadaa93c6a5870d7a531927c1ebe2476ae60fe4398f2bd38",
+        "url": "https://clinicaltrials.gov/study/NCT02963922"
+      },
+      {
+        "label": "CSR NCT02963922",
+        "href": "fontes/51dbbedd380718e1c0.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "51dbbedd380718e1c039d6681220233fe1e3f20651068f4f0adab8affd13eab9",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/2145_4272-ctr-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "Synopsis NCT02963922",
+        "href": "fontes/a07ddbf26c704b62c2.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "a07ddbf26c704b62c222d3bb4944c533d1daec841d9a1090300ea867532ac6d6",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/2145_4272-ctr-synopsis-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "DC191745SupplementaryData.pdf",
+        "href": "fontes/a97a86aebf8255ab3a.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "a97a86aebf8255ab3a69407c66a7cc50586211ee3f0e971593b6220a0139de05"
+      }
+    ],
+    "NCT02963935:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT02963935",
+        "href": "https://clinicaltrials.gov/study/NCT02963935",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Wadden TA, Tronieri JS, Sugimoto D, Lund MT, Auerbach P, Jensen C, Rubino D. Liraglutide 3.0 mg and Intensive Behavioral Therapy (IBT) for Obesity in Primary Care: The SCALE IBT Randomized Controlled Trial. Obesity (Silver Spring). 2020 Mar;28(3):529-536. https://doi.org/10.1002/oby.22726.",
+        "href": "https://doi.org/10.1002/oby.22726",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SCALE IBT, protocolo NN8022-4274",
+        "href": "fontes/5044f3b461e694abfc.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "5044f3b461e694abfc8513a09e6144849b3175950212e3971e20209bfb4e7317"
+      },
+      {
+        "label": "Publicação ou outro documento · 684d06493ee4",
+        "href": "fontes/684d06493ee453b168.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "684d06493ee453b1683e2eebb235572584ade095979dffa2ebab1e5a7c3e0981"
+      },
+      {
+        "label": "SCALE IBT, Wadden et al.",
+        "href": "fontes/68b26133b075855917.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "68b26133b0758559170e49d1e6e166851487cdc6efc21402fa1eaaaa70da3270"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT02963935 — cópia de 2020-03-11",
+        "href": "fontes/ae94535eee89507e13.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "ae94535eee89507e13ed6fdf7381cfe4a447f37a7427d9723387d331e83dfc2e"
+      },
+      {
+        "label": "CSR NCT02963935",
+        "href": "fontes/1b6bc830e6e5d7fd06.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "1b6bc830e6e5d7fd061470d6fbf685c7e0f22190c3b06edc9c13af91e35939ef",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/2215_4274-ctr-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "Synopsis NCT02963935",
+        "href": "fontes/37bd7fd9b2cab5f6a0.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "37bd7fd9b2cab5f6a0d344deafbec22c7536b374b36943b0f0ca815f82031ceb",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/2215_4274-ctr-synopsis-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "SCALE IBT, suplemento de Wadden et al.",
+        "href": "fontes/ee96bc49494062b4ca.docx",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "ee96bc49494062b4ca4199674aaa7ad95f6eb2623e4f75f08dd7775a3773a026"
+      }
+    ],
+    "NCT03548935:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT03548935",
+        "href": "https://clinicaltrials.gov/study/NCT03548935",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Wilding JPH, Batterham RL, Calanna S, Davies M, Van Gaal LF, Lingvay I, McGowan BM, Rosenstock J, Tran MTD, Wadden TA, Wharton S, Yokote K, Zeuthen N, Kushner RF; STEP 1 Study Group. Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med. 2021 Mar 18;384(11):989-1002. https://doi.org/10.1056/NEJMoa2032183. Epub 2021 Feb 10.",
+        "href": "https://doi.org/10.1056/NEJMoa2032183",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_003.pdf",
+        "href": "fontes/2fd4c89647b2c995ab.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "2fd4c89647b2c995ab852042a64348a96ae5b7de067180a83ed91ad4c7fde95f"
+      },
+      {
+        "label": "Prot_002.pdf",
+        "href": "fontes/742a7445824c605fae.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "742a7445824c605fae1e16f7069f12d44a3c2037414215782adcf90af931b7c9"
+      },
+      {
+        "label": "Wadden et al. 2024, análise agrupada STEP 1–3",
+        "href": "fontes/4715d6e6be70bf9015.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "4715d6e6be70bf9015ab490782d38cae99d1776e2e92d05f9f6c6ffcc01a47d9",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372653/"
+      },
+      {
+        "label": "editora_repository.pdf",
+        "href": "fontes/6f9b733543eda61db2.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "6f9b733543eda61db264d37c580940b060ae1f7440c708e6670671b8d3eec3f0"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT03548935 — cópia de 2021-11-19",
+        "href": "fontes/eea955ece75b54d317.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "eea955ece75b54d3172087a5eb3d078a432800daf4ade5c4bf08b7823fc461e5",
+        "url": "https://clinicaltrials.gov/study/NCT03548935"
+      },
+      {
+        "label": "STEP 1 CSR NN9536-4373",
+        "href": "fontes/7c231d3c278b40e3e3.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "7c231d3c278b40e3e354625b0502e8ca77ecdb82368efda2cbf357f2ed50ceed"
+      },
+      {
+        "label": "Wadden et al. 2024, suplemento",
+        "href": "fontes/23e891d47a17c21baa.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "23e891d47a17c21baa1211bf9b6be180cd1aa2372650548602a4db3846e5f23c",
+        "url": "https://doi.org/10.1001/jamainternmed.2024.4346"
+      },
+      {
+        "label": "nejmoa2032183_appendix.pdf",
+        "href": "fontes/5758661dfc0a9fe8ae.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "5758661dfc0a9fe8ae03fda3ddb733a6955464d96d5583ebd04c7ed2ad4fe709"
+      }
+    ],
+    "NCT03552757:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT03552757",
+        "href": "https://clinicaltrials.gov/study/NCT03552757",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Davies M, Faerch L, Jeppesen OK, Pakseresht A, Pedersen SD, Perreault L, Rosenstock J, Shimomura I, Viljoen A, Wadden TA, Lingvay I; STEP 2 Study Group. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2): a randomised, double-blind, double-dummy, placebo-controlled, phase 3 trial. Lancet. 2021 Mar 13;397(10278):971-984. https://doi.org/10.1016/S0140-6736(21)00213-0. Epub 2021 Mar 2.",
+        "href": "https://doi.org/10.1016/S0140-6736(21)00213-0",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_003.pdf",
+        "href": "fontes/c30ec7689ba50519bd.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "c30ec7689ba50519bdd6de3d5cdec401f289233dec4f570e4ff6e84809c4aa8a"
+      },
+      {
+        "label": "Prot_002.pdf",
+        "href": "fontes/4fcca9c7b0d755f72c.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "4fcca9c7b0d755f72cc9bddfaee37326f81ac8df10251ee9b222a2430e5ea0e4"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/91655aff8d1f877f94.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "91655aff8d1f877f945cd1ac5997d5b312fb3bd6a1b28d2c54e9240a324fe1f8",
+        "url": "https://doi.org/10.1016/S0140-6736(21)00213-0"
+      },
+      {
+        "label": "Sponsor layperson summary NCT03552757",
+        "href": "fontes/9f2ec146ca1d925ca9.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "9f2ec146ca1d925ca91f48fc6a969bbd943f4a10801902ef1e34a76c73ceae2f",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/2367_4374-lay-summary.pdf"
+      },
+      {
+        "label": "Wadden et al. 2024, análise agrupada STEP 1–3",
+        "href": "fontes/4715d6e6be70bf9015.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "4715d6e6be70bf9015ab490782d38cae99d1776e2e92d05f9f6c6ffcc01a47d9",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372653/"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT03552757 — cópia de 2021-11-09",
+        "href": "fontes/b0edd27556e9e8bb03.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "b0edd27556e9e8bb03586306df08b2d5f357b33bd194264d4a532e097521b9cd",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT03552757"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT03552757 — cópia de 2021-11-09",
+        "href": "fontes/eda2a390e2af89ae45.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "eda2a390e2af89ae45e3c4406e74a04c933d36cc789c2d3869593675426173af",
+        "url": "https://clinicaltrials.gov/study/NCT03552757"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT03552757",
+        "href": "fontes/b1804d2195b43038b4.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "b1804d2195b43038b4129e84e8b005b6456e2ba6a35f7b8306a9c1088571ed8b",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-003414-10/results"
+      },
+      {
+        "label": "Full sponsor clinical study report NN9536-4374 v1.0",
+        "href": "fontes/acdbe377e5b800cfe8.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "acdbe377e5b800cfe896d16a3ea90e72bb03d9c38b6100a644be0f2de612d925",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/4374-ctr-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "Sponsor report synopsis",
+        "href": "fontes/2c06e3405d496e61ae.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "2c06e3405d496e61ae0c345690c8378eb12f008ed681575a23707579ec14afe5",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/2367_4374-ctr-synopsis-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "Appendix to the original report",
+        "href": "fontes/379cc078866c881acd.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "379cc078866c881acd7eeb20da610995e354b2b03d77a08de0959af4f47eb827",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673621002130-mmc1.pdf"
+      },
+      {
+        "label": "Wadden et al. 2024, suplemento",
+        "href": "fontes/23e891d47a17c21baa.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "23e891d47a17c21baa1211bf9b6be180cd1aa2372650548602a4db3846e5f23c",
+        "url": "https://doi.org/10.1001/jamainternmed.2024.4346"
+      }
+    ],
+    "NCT03611582:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT03611582",
+        "href": "https://clinicaltrials.gov/study/NCT03611582",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Wadden TA, Bailey TS, Billings LK, Davies M, Frias JP, Koroleva A, Lingvay I, O'Neil PM, Rubino DM, Skovgaard D, Wallenstein SOR, Garvey WT; STEP 3 Investigators. Effect of Subcutaneous Semaglutide vs Placebo as an Adjunct to Intensive Behavioral Therapy on Body Weight in Adults With Overweight or Obesity: The STEP 3 Randomized Clinical Trial. JAMA. 2021 Apr 13;325(14):1403-1413. https://doi.org/10.1001/jama.2021.1831.",
+        "href": "https://doi.org/10.1001/jama.2021.1831",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/a675818f68d2f81df8.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "a675818f68d2f81df84a37734ad0c63125f0ed8b82ed39efebec3231a8cfa6ba"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/7302e60759ea4158ea.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "7302e60759ea4158ea20aca83c5caa5a6da0b674ab707a6d408e9065e1fd8174"
+      },
+      {
+        "label": "Wadden et al. 2024, análise agrupada STEP 1–3",
+        "href": "fontes/4715d6e6be70bf9015.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "4715d6e6be70bf9015ab490782d38cae99d1776e2e92d05f9f6c6ffcc01a47d9",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372653/"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT03611582 — cópia de 2021-11-11",
+        "href": "fontes/bdaf55236501d46390.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "bdaf55236501d463907e8f73be80d324093d2602dba7f8ec565cc5fb69092e5c",
+        "url": "https://clinicaltrials.gov/study/NCT03611582"
+      },
+      {
+        "label": "Relatório regulatório · K104",
+        "href": "fontes/c13a9abba373faf6a1.pdf",
+        "category": "Relatório regulatório",
+        "status": "copia_local",
+        "sha256": "c13a9abba373faf6a1ab50e0b97fadfd66a71d3cb2931879545c989c9b11d59f",
+        "url": "https://www.pmda.go.jp/drugs/2023/P20230303002/620023000_30500AMX00105_K104_1.pdf"
+      },
+      {
+        "label": "Wadden et al. 2024, suplemento",
+        "href": "fontes/23e891d47a17c21baa.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "23e891d47a17c21baa1211bf9b6be180cd1aa2372650548602a4db3846e5f23c",
+        "url": "https://doi.org/10.1001/jamainternmed.2024.4346"
+      },
+      {
+        "label": "joi210014supp1_prod_1618250237.05292.pdf",
+        "href": "fontes/762e47e62c9e7e3632.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "762e47e62c9e7e3632d33d053c118dcfcbd13a36d99e4b9414b88dbe7297ef02"
+      },
+      {
+        "label": "joi210014supp3_prod_1618250237.06296.pdf",
+        "href": "fontes/e2360c46f4213ad0be.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "e2360c46f4213ad0beddf217f10a7b895f70290618d54bd0ebfaef9f11a28649"
+      }
+    ],
+    "NCT03693430:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT03693430",
+        "href": "https://clinicaltrials.gov/study/NCT03693430",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Garvey WT, Batterham RL, Bhatta M, Buscemi S, Christensen LN, Frias JP, Jodar E, Kandler K, Rigas G, Wadden TA, Wharton S; STEP 5 Study Group. Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial. Nat Med. 2022 Oct;28(10):2083-2091. https://doi.org/10.1038/s41591-022-02026-4. Epub 2022 Oct 10.",
+        "href": "https://doi.org/10.1038/s41591-022-02026-4",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/defe8ca426006bce14.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "defe8ca426006bce14004f638b8fe353214bd23453a6a94c9aa51a96e2491ce4"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/943e538e2505e2a4ff.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "943e538e2505e2a4ffc42122febcffcaa5dca229a7440107977a73a2db0138d1"
+      },
+      {
+        "label": "41591_2022_2026_MOESM1_ESM1.pdf",
+        "href": "fontes/a3ea1a6185b448ae6d.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "a3ea1a6185b448ae6d60a8090e84cdf5e982a6e0287e86261e202cbd21521567"
+      },
+      {
+        "label": "41591_2022_2026_MOESM3_ESM.pdf",
+        "href": "fontes/dbd7d4f5a66853be6e.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "dbd7d4f5a66853be6e906577ec649615c6e069a76268d7b499f3f49281c11ee6"
+      },
+      {
+        "label": "Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial",
+        "href": "fontes/004c57415274e43ef0.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "004c57415274e43ef0c1e0f33774c44afa1b2bab74826ab94e3c29dd6e06c778",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556320/"
+      },
+      {
+        "label": "Wadden et al. 2024, análise agrupada STEP 1–3",
+        "href": "fontes/4715d6e6be70bf9015.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "4715d6e6be70bf9015ab490782d38cae99d1776e2e92d05f9f6c6ffcc01a47d9",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372653/"
+      },
+      {
+        "label": "paper.pdf",
+        "href": "fontes/7e8b89568cd512d364.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "7e8b89568cd512d3647cbc8f19beb2112ec374373eb6ae35004d0ab67bd41faf"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT03693430 — cópia de 2023-07-06",
+        "href": "fontes/efddb11ec3161e8295.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "efddb11ec3161e8295aa8245d9b2fd43abca5c0e49c7797b3dd93ae1fecf4f65",
+        "url": "https://clinicaltrials.gov/study/NCT03693430"
+      },
+      {
+        "label": "Wadden et al. 2024, suplemento",
+        "href": "fontes/23e891d47a17c21baa.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "23e891d47a17c21baa1211bf9b6be180cd1aa2372650548602a4db3846e5f23c",
+        "url": "https://doi.org/10.1001/jamainternmed.2024.4346"
+      }
+    ],
+    "NCT03811574:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT03811574",
+        "href": "https://clinicaltrials.gov/study/NCT03811574",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Kadowaki T, Isendahl J, Khalid U, Lee SY, Nishida T, Ogawa W, Tobe K, Yamauchi T, Lim S; STEP 6 investigators. Semaglutide once a week in adults with overweight or obesity, with or without type 2 diabetes in an east Asian population (STEP 6): a randomised, double-blind, double-dummy, placebo-controlled, phase 3a trial. Lancet Diabetes Endocrinol. 2022 Mar;10(3):193-206. https://doi.org/10.1016/S2213-8587(22)00008-0. Epub 2022 Feb 4.",
+        "href": "https://doi.org/10.1016/S2213-8587(22)00008-0",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/664f1db0cf88e01e3e.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "664f1db0cf88e01e3ec529a62a3602854b4d9f7cfd136c59a57f80e6003090c6"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/0148463428215f3e6a.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "0148463428215f3e6a9cd489588948d08f3a865c96a11610b3c762125923a7af"
+      },
+      {
+        "label": "NCT03811574_main.pdf",
+        "href": "fontes/dd8591da03ad8a8c53.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "dd8591da03ad8a8c53fb59e478c344590f0ed69a61374637eed7de293c882c75"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT03811574 — cópia de 2022-03-22",
+        "href": "fontes/83454861d9e647855c.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "83454861d9e647855c84cfcf4ded090d698c1c85dfc8c4570c032378631beba2",
+        "url": "https://clinicaltrials.gov/study/NCT03811574"
+      },
+      {
+        "label": "STEP6_supp.pdf",
+        "href": "fontes/db8e145207776b1dd7.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "db8e145207776b1dd76d401d7e3a750c19134b2bd88d3b232a8eb1192a0b75c0"
+      }
+    ],
+    "NCT04251156:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04251156",
+        "href": "https://clinicaltrials.gov/study/NCT04251156",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Mu Y, Bao X, Eliaschewitz FG, Hansen MR, Kim BT, Koroleva A, Ma RCW, Yang T, Zu N, Liu M; STEP 7 Study Group. Efficacy and safety of once weekly semaglutide 2.4 mg for weight management in a predominantly east Asian population with overweight or obesity (STEP 7): a double-blind, multicentre, randomised controlled trial. Lancet Diabetes Endocrinol. 2024 Mar;12(3):184-195. https://doi.org/10.1016/S2213-8587(23)00388-1. Epub 2024 Feb 5.",
+        "href": "https://doi.org/10.1016/S2213-8587(23)00388-1",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/f3a644e2be812d1308.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "f3a644e2be812d1308bf22a0f65bb5c209f3985501898e6a8719fe4894a67f8e"
+      },
+      {
+        "label": "Registered protocol NN9536-4379 v6",
+        "href": "fontes/a4fba2ea7e502f6512.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "a4fba2ea7e502f6512dac9eb0e73411f992a1635ac2cb6b55e21d15cac84103c",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT04251156/Prot_000.pdf"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/c72f731e42388b6c48.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "c72f731e42388b6c487227dad81361bf2b56f64ac8875063ae06dab8d9c2ce7c",
+        "url": "https://doi.org/10.1016/S2213-8587(23)00388-1"
+      },
+      {
+        "label": "Sponsor layperson summary NCT04251156",
+        "href": "fontes/8536ab51fc2aa6c5d8.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "8536ab51fc2aa6c5d8ea11e19822373bc50abde7bb47a5e51dbe5f965a584b9e",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4379%20lay%20summary.pdf"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04251156 — cópia de 2026-01-29",
+        "href": "fontes/9d724442bcf9b13267.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "9d724442bcf9b13267dd21a7c54c036f560c4c0972ad5822597e77776350c8a9",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT04251156"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04251156 — cópia de 2026-01-29",
+        "href": "fontes/eb7bd2e8152a8a33b8.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "eb7bd2e8152a8a33b8c6177f0427522999a316adfde0082ae52269b4be9765f0",
+        "url": "https://clinicaltrials.gov/study/NCT04251156"
+      },
+      {
+        "label": "Sponsor report synopsis",
+        "href": "fontes/d20b95887234cf216d.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "d20b95887234cf216d725ac682a5ffa227fe931e13ec4f6b28dfe8566ac1947b",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4379%20ctr%20synopsis%20nn-trials%20redacted.pdf"
+      },
+      {
+        "label": "Main results appendix 4",
+        "href": "fontes/aaa58e71bb0107b522.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "aaa58e71bb0107b5228b487c03b7bb508bd5369937d6a62e403d9c3859aff12d",
+        "url": "https://doi.org/10.1016/S2213-8587(23)00388-1"
+      }
+    ],
+    "NCT04074161:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04074161",
+        "href": "https://clinicaltrials.gov/study/NCT04074161",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Rubino DM, Greenway FL, Khalid U, O'Neil PM, Rosenstock J, Sorrig R, Wadden TA, Wizert A, Garvey WT; STEP 8 Investigators. Effect of Weekly Subcutaneous Semaglutide vs Daily Liraglutide on Body Weight in Adults With Overweight or Obesity Without Diabetes: The STEP 8 Randomized Clinical Trial. JAMA. 2022 Jan 11;327(2):138-150. https://doi.org/10.1001/jama.2021.23619.",
+        "href": "https://doi.org/10.1001/jama.2021.23619",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/bb6ca9bc2fc0d1bae8.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "bb6ca9bc2fc0d1bae8fb8509710a95c854e83190917438f57fb90d8e649d420a"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/3f32151617cbf8dd2e.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "3f32151617cbf8dd2e0500317c62f9cc93eeab995bb5c23751e8e870a99fe52a"
+      },
+      {
+        "label": "Ease‐of‐use and acceptability of the novel semaglutide 2.4 mg single‐dose pen‐injector in people with overweight or obesity in the STEP 8 phase III trial",
+        "href": "fontes/4124546b3c288dcd15.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "4124546b3c288dcd15561e63dce7e1a2d8536e82ff49e6f256c7f62eef8e3854",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805145/"
+      },
+      {
+        "label": "STEP8_PMC.html",
+        "href": "fontes/0667c9806fb6800fc4.html",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "0667c9806fb6800fc4421bd342d6fd9f304ed0a5bc463673d7f50ff217e218f6"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04074161 — cópia de 2023-05-19",
+        "href": "fontes/bf00aca16f3db1c292.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "bf00aca16f3db1c2923654c483481c731da16bc7c065ff1dea898b3997450cab",
+        "url": "https://clinicaltrials.gov/study/NCT04074161"
+      },
+      {
+        "label": "DOM-24-2273-s001.docx",
+        "href": "fontes/09ace8ca382e4d8970.docx",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "09ace8ca382e4d8970252c707f63513042e5c10a98d4ea705a19b820cc3dce3b"
+      }
+    ],
+    "NCT05064735:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05064735",
+        "href": "https://clinicaltrials.gov/study/NCT05064735",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Bliddal H, Bays H, Czernichow S, Udden Hemmingsson J, Hjelmesaeth J, Hoffmann Morville T, Koroleva A, Skov Neergaard J, Velez Sanchez P, Wharton S, Wizert A, Kristensen LE; STEP 9 Study Group. Once-Weekly Semaglutide in Persons with Obesity and Knee Osteoarthritis. N Engl J Med. 2024 Oct 31;391(17):1573-1583. https://doi.org/10.1056/NEJMoa2403664.",
+        "href": "https://doi.org/10.1056/NEJMoa2403664",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "Registered statistical analysis plan and term lists",
+        "href": "fontes/8bc0c2bf0cb0db0d49.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "8bc0c2bf0cb0db0d491342493774697caf24f5259276e3dd520f0a8364e4b37a",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT05064735/SAP_002.pdf"
+      },
+      {
+        "label": "Registered protocol NN9536-4578 v3",
+        "href": "fontes/d8275afc00e302044a.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "d8275afc00e302044aaf899dfe09ab5caf1f1285a81c14ad1ef089273b43fe4e",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT05064735/Prot_000.pdf"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/4ebb5b9183d93d6444.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "4ebb5b9183d93d644418e019ba43c54314363508d2bd460b8317b599635f3658",
+        "url": "https://doi.org/10.1056/NEJMoa2403664"
+      },
+      {
+        "label": "Sponsor layperson summary NCT05064735",
+        "href": "fontes/ecd1fe35102fb03aad.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "ecd1fe35102fb03aad7f48ada31ea6ea1078a75409a7a82de9e5a664f4557abb",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4578%20lay%20summary%20nn-trials%20redacted.pdf"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05064735 — cópia de 2025-11-17",
+        "href": "fontes/2f2d88ce80594ddbba.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "2f2d88ce80594ddbba7d58be7063cedc1db832478966905b84f382721763327c",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT05064735"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05064735 — cópia de 2025-11-17",
+        "href": "fontes/8ba4dfe92c259c42aa.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "8ba4dfe92c259c42aa473be30da9607d7ddbc9e9d8c69cb241604b2f9fb4975d",
+        "url": "https://clinicaltrials.gov/study/NCT05064735?tab=results"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT05064735",
+        "href": "fontes/009ab58a52c3ee9d8e.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "009ab58a52c3ee9d8efcfb79887c07ec566073fb2603f796160b9d41465f914e",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000204-11/results"
+      },
+      {
+        "label": "Sponsor report synopsis",
+        "href": "fontes/21c08bed1a0b08782d.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "21c08bed1a0b08782d9f7a2f1be81b3981ecd254f70bb5bc7dd90d745fdb9386",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4578%20synopsis%20nn-trials%20redacted.pdf"
+      },
+      {
+        "label": "Main results appendix",
+        "href": "fontes/20d6884193e51b7fed.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "20d6884193e51b7fed4cb649907f332a34d0de6e549176b26f9cadcd71816ae6",
+        "url": "https://doi.org/10.1056/NEJMoa2403664"
+      }
+    ],
+    "NCT05040971:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05040971",
+        "href": "https://clinicaltrials.gov/study/NCT05040971",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "McGowan BM, Bruun JM, Capehorn M, Pedersen SD, Pietilainen KH, Muniraju HAK, Quiroga M, Varbo A, Lau DCW; STEP 10 Study Group. Efficacy and safety of once-weekly semaglutide 2.4 mg versus placebo in people with obesity and prediabetes (STEP 10): a randomised, double-blind, placebo-controlled, multicentre phase 3 trial. Lancet Diabetes Endocrinol. 2024 Sep;12(9):631-642. https://doi.org/10.1016/S2213-8587(24)00182-7. Epub 2024 Jul 29.",
+        "href": "https://doi.org/10.1016/S2213-8587(24)00182-7",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/b170f5e4cd9500f802.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "b170f5e4cd9500f802453ef79f5d8e4e5d142d4bb217f06d353503b64261ffff"
+      },
+      {
+        "label": "Registered protocol NN9536-4734 v4",
+        "href": "fontes/0e74a08f2f530a5ec1.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "0e74a08f2f530a5ec18ff294bd8fefb9fbec83428cb931b1b380c97667c1192b",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/71/NCT05040971/Prot_000.pdf"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/630445699587d67d49.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "630445699587d67d49e9f708519d72acdd9a906982dab9bb76b1cecfcc18bff4",
+        "url": "https://doi.org/10.1016/S2213-8587(24)00182-7"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05040971 — cópia de 2026-01-29",
+        "href": "fontes/36d0f9218985e2e924.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "36d0f9218985e2e9248c1d0749abf1457dc62b23847e401942ae33cef790f274",
+        "url": "https://clinicaltrials.gov/study/NCT05040971"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05040971 — cópia de 2026-01-29",
+        "href": "fontes/f555cb457c36151c59.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "f555cb457c36151c595030e14cc354bb9af3ca2ff5398ad74a3f3c4031fb0303",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT05040971"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT05040971",
+        "href": "fontes/40ab90af9da10ff8b5.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "40ab90af9da10ff8b58e26678c66ede689554154d619dddc5a0d8b3f8f525d56",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002939-29/results"
+      },
+      {
+        "label": "Main results appendix 2",
+        "href": "fontes/4cef1dc21732701f2a.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "4cef1dc21732701f2aa7bd928a08323cf075fb6666cfb98758c44e3b70c6aeb3",
+        "url": "https://doi.org/10.1016/S2213-8587(24)00182-7"
+      }
+    ],
+    "NCT04998136:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04998136",
+        "href": "https://clinicaltrials.gov/study/NCT04998136",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Lim S, Buranapin S, Bao X, Quiroga M, Park KH, Kang JH, Rinnov AR, Suwanagool A. Once-weekly semaglutide 2.4 mg in an Asian population with obesity, defined as BMI ≥25 kg/m², in South Korea and Thailand (STEP 11): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet Diabetes Endocrinol. 2025 Oct;13(10):838-847. https://doi.org/10.1016/S2213-8587(25)00164-0. Epub 2025 Aug 15.",
+        "href": "https://doi.org/10.1016/S2213-8587(25)00164-0",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/b077dea832ecd689ae.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "b077dea832ecd689ae5746d7ba807528ec4d91b2230eade8f8bc62873dab3321"
+      },
+      {
+        "label": "Protocol appendix 3",
+        "href": "fontes/fde0f0b063b047504d.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "fde0f0b063b047504ddcd8a2b50b5c4542b2305a883c643f8c97d6fde064d02c",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00164-0"
+      },
+      {
+        "label": "Registered protocol NN9536-4707 v6",
+        "href": "fontes/44be00368fb6f44cf2.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "44be00368fb6f44cf2f4b33274d566da86732944be8f7e161ca38eb952e9a56d",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04998136/Prot_000.pdf"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/d5facc202fabc2be4e.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "d5facc202fabc2be4e9a964c0358c226f324445ef9b29a7acc910a4971de2e0f",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00164-0"
+      },
+      {
+        "label": "Sponsor layperson summary NCT04998136",
+        "href": "fontes/7831e4be331b487a51.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "7831e4be331b487a51bd9bc9f73d0140c70370dbb2554ddb2d6c029909d97a7e",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4707-lay-summary.pdf"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04998136 — cópia de 2025-12-30",
+        "href": "fontes/cfd427854fcac260d1.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "cfd427854fcac260d15472d17dc3b71d0594719f778338c071202fb873f06efb",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT04998136"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04998136 — cópia de 2025-12-30",
+        "href": "fontes/eacdf475e6708d1767.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "eacdf475e6708d17670f8c1986ac3954518dd5784a4b3a9e1f8b0fd905658b50",
+        "url": "https://clinicaltrials.gov/study/NCT04998136"
+      },
+      {
+        "label": "Sponsor report synopsis",
+        "href": "fontes/b316245091f9239acb.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "b316245091f9239acbed46b82f1f74e8385473780cacc6944f77d0ae3db51799",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4707-csr-synopsis-nn-trials-redacted.pdf"
+      },
+      {
+        "label": "STEP 11, apêndice 4",
+        "href": "fontes/0c3cef2cfa71639dfc.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "0c3cef2cfa71639dfc36d99a2c61194db01a7aa36ec7f6ffa2229b7ae326f299",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00164-0"
+      }
+    ],
+    "NCT06041217:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT06041217",
+        "href": "https://clinicaltrials.gov/study/NCT06041217",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Guo L, Bao X, Huang KC, Kolnes KJ, Laugesen C, Lu Y, Luo B, Yuan G, Kushner RF. Efficacy and safety of once-weekly semaglutide 2.4 mg in Chinese adults with overweight or obesity (STEP 12): a randomised, double-blind, placebo-controlled, multicentre, phase 3b trial. Lancet Diabetes Endocrinol. 2026 Aug 10:S2213-8587(26)00133-6. https://doi.org/10.1016/S2213-8587(26)00133-6. Online ahead of print.",
+        "href": "https://doi.org/10.1016/S2213-8587(26)00133-6",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT06041217 — cópia de 2026-05-18",
+        "href": "fontes/aafd713f68393479d2.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "aafd713f68393479d28f4887bd06c64ef3e9636589f27306a10453008bf5ece2",
+        "url": "https://clinicaltrials.gov/study/NCT06041217?tab=results"
+      },
+      {
+        "label": "Synopsis NCT06041217",
+        "href": "fontes/baf509ac3c7067e8d2.pdf",
+        "category": "Relatório do patrocinador",
+        "status": "copia_local",
+        "sha256": "baf509ac3c7067e8d282bd212c5e27347b0bd944e1c1b436c2d312f35ca6646e",
+        "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/data/4706%20ctr%20synopsis%20nn-trials%20redaction%20markup.pdf"
+      },
+      {
+        "label": "Guo et al., supplementary appendix 2",
+        "href": "fontes/a84e97b42e9c0eb9cb.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "a84e97b42e9c0eb9cb2b8584bb9d460e96b36aebacd5c41e127f05d23fb736cd",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2213858726001336-mmc2.pdf"
+      }
+    ],
+    "NCT05646706:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05646706",
+        "href": "https://clinicaltrials.gov/study/NCT05646706",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Wharton S, Freitas P, Hjelmesaeth J, Kabisch M, Kandler K, Lingvay I, Quiroga M, Rosenstock J, Garvey WT; STEP UP trial group. Once-weekly semaglutide 7.2 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial. Lancet Diabetes Endocrinol. 2025 Nov;13(11):949-963. https://doi.org/10.1016/S2213-8587(25)00226-8. Epub 2025 Sep 14.",
+        "href": "https://doi.org/10.1016/S2213-8587(25)00226-8",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/fc33420620f6d4b2a1.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "fc33420620f6d4b2a15963f3a6980d255c2ce317bf87cb2f10043674c53c3251"
+      },
+      {
+        "label": "Registered protocol",
+        "href": "fontes/f71e5e34a21e7b7f9c.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "f71e5e34a21e7b7f9c37b4b7cd337cee35bde558e5db5bef4f5c6b75fcefe9fb",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05646706/Prot_000.pdf"
+      },
+      {
+        "label": "STEP UP, protocolo",
+        "href": "fontes/3b27e4cd1f36de2a8b.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "3b27e4cd1f36de2a8bf588832ee385c4891d67406613d3f34f3c85377769528d",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00226-8"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/8004a55f9a5aa9132d.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "8004a55f9a5aa9132d2868764899e526fd55e0518b8c6ccbb19354f48d7d0daa",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00226-8"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05646706 — cópia de 2026-04-23",
+        "href": "fontes/5a97c4037929549bd2.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "5a97c4037929549bd226be1761285e4e6e659e697247aad9f268465bbf242bd5",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT05646706"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05646706 — cópia de 2026-04-23",
+        "href": "fontes/caa8a6775bacc0cd91.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "caa8a6775bacc0cd91dfe8766622bb68a027d600427d5331bfcb041ce2c83601",
+        "url": "https://clinicaltrials.gov/study/NCT05646706"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT05646706",
+        "href": "fontes/ced8cde047ec0d43bc.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "ced8cde047ec0d43bc878e1eafab0358408c02b4a0c99f6f53253a422e74acf2",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-000790-94/results"
+      },
+      {
+        "label": "EMA CHMP assessment report, semaglutide 7.2 mg",
+        "href": "fontes/4ebb5cb4d7ecb9166f.pdf",
+        "category": "Relatório regulatório",
+        "status": "copia_local",
+        "sha256": "4ebb5cb4d7ecb9166f9f1e84735c1ea93e53f91486b00c1cce69b261f5c9221f",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/wegovy-vr-0000284664-epar-assessment-report-variation_en.pdf"
+      }
+    ],
+    "NCT05649137:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05649137",
+        "href": "https://clinicaltrials.gov/study/NCT05649137",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Lingvay I, Bergenheim SJ, Buse JB, Freitas P, Garvey WT, Harder-Lauridsen NM, Rosenstock J, Sahu K, Wharton S; STEP UP T2D trial group. Once-weekly semaglutide 7.2 mg in adults with obesity and type 2 diabetes (STEP UP T2D): a randomised, controlled, phase 3b trial. Lancet Diabetes Endocrinol. 2025 Nov;13(11):935-948. https://doi.org/10.1016/S2213-8587(25)00225-6. Epub 2025 Sep 14.",
+        "href": "https://doi.org/10.1016/S2213-8587(25)00225-6",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_001.pdf",
+        "href": "fontes/a9c1e254b9b3e4b331.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "a9c1e254b9b3e4b3310a22e7e606f00914fc1d1dafa1e57aa997e1e681548832"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/4a09a225bb661a0dc3.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "4a09a225bb661a0dc33c2c8498a0924d8544b47f866e89e5096b6a6f3640f615"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/934033efe5a3c90c2c.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "934033efe5a3c90c2c849172861efb05a73ed19ed1da767d03104bfc5f36b386",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00225-6"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05649137 — cópia de 2026-04-27",
+        "href": "fontes/79d6c6731d5eaec2bf.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "79d6c6731d5eaec2bf7f13c96046028e83a25b1bc5f2128148833ecbe6e4a8e2",
+        "url": "https://clinicaltrials.gov/study/NCT05649137"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05649137 — cópia de 2026-04-27",
+        "href": "fontes/f128cdde84fa5907ba.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "f128cdde84fa5907ba309895b5af2e043169ab13c5172807aff6467a75442b74",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT05649137"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT05649137",
+        "href": "fontes/18cc78bc68405987ee.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "18cc78bc68405987ee129e011ace0773cd8d1d7209b1cb12daa76462fba3497d",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002235-60/results"
+      },
+      {
+        "label": "EMA CHMP assessment report, semaglutide 7.2 mg",
+        "href": "fontes/4ebb5cb4d7ecb9166f.pdf",
+        "category": "Relatório regulatório",
+        "status": "copia_local",
+        "sha256": "4ebb5cb4d7ecb9166f9f1e84735c1ea93e53f91486b00c1cce69b261f5c9221f",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/wegovy-vr-0000284664-epar-assessment-report-variation_en.pdf"
+      },
+      {
+        "label": "Main results appendix 4",
+        "href": "fontes/419d62daf0ca28df84.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "419d62daf0ca28df8496b60d7321dd462a986b4275e964aceb4d27cba937c465",
+        "url": "https://doi.org/10.1016/S2213-8587(25)00225-6"
+      }
+    ],
+    "NCT04788511:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04788511",
+        "href": "https://clinicaltrials.gov/study/NCT04788511",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Kosiborod MN, Abildstrom SZ, Borlaug BA, Butler J, Rasmussen S, Davies M, Hovingh GK, Kitzman DW, Lindegaard ML, Moller DV, Shah SJ, Treppendahl MB, Verma S, Abhayaratna W, Ahmed FZ, Chopra V, Ezekowitz J, Fu M, Ito H, Lelonek M, Melenovsky V, Merkely B, Nunez J, Perna E, Schou M, Senni M, Sharma K, Van der Meer P, von Lewinski D, Wolf D, Petrie MC; STEP-HFpEF Trial Committees and Investigators. Semaglutide in Patients with Heart Failure with Preserved Ejection Fraction and Obesity. N Engl J Med. 2023 Sep 21;389(12):1069-1084. https://doi.org/10.1056/NEJMoa2306963. Epub 2023 Aug 25.",
+        "href": "https://doi.org/10.1056/NEJMoa2306963",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SAP_003.pdf",
+        "href": "fontes/87a2e4986ee6b51fd6.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "87a2e4986ee6b51fd60c429fe472afaca85738884823c731149db3d88688d4ca"
+      },
+      {
+        "label": "STEP HFpEF, protocolo",
+        "href": "fontes/033f996a9a96086050.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "033f996a9a96086050d1beb2cbc088e188d7fb0cd2a3e0a4d1ff919dc32a8ee0",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT04788511/Prot_002.pdf"
+      },
+      {
+        "label": "Effects of Semaglutide on Symptoms, Function, and Quality of Life in Patients With Heart Failure With Preserved Ejection Fraction and Obesity: A Prespecified Analysis of the STEP-HFpEF Trial",
+        "href": "fontes/9c929f0cd1ac76f535.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "9c929f0cd1ac76f5352c4b4040c471a21b367f1df021ad0d1af20d3bf9614b6e",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782938/"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/013b84a4bcb9cd990f.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "013b84a4bcb9cd990f80e240d6796997a7d342b94ad6a1f97f194e33d9a1ca01",
+        "url": "https://doi.org/10.1056/NEJMoa2306963"
+      },
+      {
+        "label": "Semaglutide and diuretic use in obesity-related heart failure with preserved ejection fraction: a pooled analysis of the STEP-HFpEF and STEP-HFpEF-DM trials",
+        "href": "fontes/757d22dc7da0308369.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "757d22dc7da0308369c9ca3b0333c57ed66b8dae21c561f1e50b406a440a9bcc",
+        "url": "https://doi.org/10.1093/eurheartj/ehae322"
+      },
+      {
+        "label": "cir-149-204-s001.pdf",
+        "href": "fontes/8159f9c538a07085de.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "8159f9c538a07085de8c3068a932f6f9d20b22ec37507d41fc957fe2d4c9e96f"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04788511 — cópia de 2025-12-05",
+        "href": "fontes/42a8b2182f58100df3.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "42a8b2182f58100df35384657e9f16c8cf9c9afff18c0f6fe2665cc651e8e8ba",
+        "url": "https://clinicaltrials.gov/study/NCT04788511"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04788511 — cópia de 2025-12-05",
+        "href": "fontes/74a883b4f85ecf6457.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "74a883b4f85ecf6457047c012b8de0ca5d8200a1298287309ec94e03963367a9",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT04788511"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT04788511",
+        "href": "fontes/dcc281333680fa5986.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "dcc281333680fa59865bfabeca5fb8081083377f6ca52ce70b3a716915f29b9e",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004452-11/results"
+      },
+      {
+        "label": "NEJM main-trial appendix",
+        "href": "fontes/dd0b03a7e4fffd5325.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "dd0b03a7e4fffd532514ef50bc72e485a5b7205ef5e110492f3d9153add39447",
+        "url": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2306963_appendix.pdf"
+      },
+      {
+        "label": "Semaglutide and diuretic use in obesity-related heart failure with preserved ejection fraction: a pooled analysis of the STEP-HFpEF and STEP-HFpEF-DM trials. — linked supplement ehae322_supplementary_data.docx",
+        "href": "fontes/2377a82ec9c2145853.docx",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "2377a82ec9c21458539cc3ad0ac4113afc3a02084252514f379e76fc3472f14d",
+        "url": "https://doi.org/10.1093/eurheartj/ehae322"
+      }
+    ],
+    "NCT04916470:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04916470",
+        "href": "https://clinicaltrials.gov/study/NCT04916470",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Kosiborod MN, Petrie MC, Borlaug BA, Butler J, Davies MJ, Hovingh GK, Kitzman DW, Moller DV, Treppendahl MB, Verma S, Jensen TJ, Liisberg K, Lindegaard ML, Abhayaratna W, Ahmed FZ, Ben-Gal T, Chopra V, Ezekowitz JA, Fu M, Ito H, Lelonek M, Melenovsky V, Merkely B, Nunez J, Perna E, Schou M, Senni M, Sharma K, van der Meer P, Von Lewinski D, Wolf D, Shah SJ; STEP-HFpEF DM Trial Committees and Investigators. Semaglutide in Patients with Obesity-Related Heart Failure and Type 2 Diabetes. N Engl J Med. 2024 Apr 18;390(15):1394-1407. https://doi.org/10.1056/NEJMoa2313917. Epub 2024 Apr 6.",
+        "href": "https://doi.org/10.1056/NEJMoa2313917",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "Registered statistical analysis plan",
+        "href": "fontes/944e2541476408f478.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "944e2541476408f4784deb670d3bc5be57a78aa3d645e74734736c567bf3196e",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT04916470/SAP_001.pdf"
+      },
+      {
+        "label": "NEJM protocol and amendments",
+        "href": "fontes/7edc6671f287f120da.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "7edc6671f287f120da31b022facc2ce9cb61526a5d8dce854335c3ad8cdecb9a",
+        "url": "https://doi.org/10.1056/NEJMoa2313917"
+      },
+      {
+        "label": "Registered protocol EX9536-4773 v7",
+        "href": "fontes/de0a5a6faf30901d7a.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "de0a5a6faf30901d7adac8f6ac45788ea8429d1bb217f56398319ddf01e5c6c8",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT04916470/Prot_000.pdf"
+      },
+      {
+        "label": "Atrial Fibrillation and Semaglutide Effects in Obesity-Related Heart Failure With Preserved Ejection Fraction",
+        "href": "fontes/19c553c58225b20d7b.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "19c553c58225b20d7b2777c6987c230417d6cd9c6e59898a3401f4f3d4d94fc6",
+        "url": "https://doi.org/10.1016/j.jacc.2024.08.023"
+      },
+      {
+        "label": "Original report",
+        "href": "fontes/aa56a1e39c5a108075.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "aa56a1e39c5a108075f478994b7d2a25277bc483b59a64deaf556d56ece60c88",
+        "url": "https://doi.org/10.1056/NEJMoa2313917"
+      },
+      {
+        "label": "Semaglutide and diuretic use in obesity-related heart failure with preserved ejection fraction: a pooled analysis of the STEP-HFpEF and STEP-HFpEF-DM trials",
+        "href": "fontes/757d22dc7da0308369.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "757d22dc7da0308369c9ca3b0333c57ed66b8dae21c561f1e50b406a440a9bcc",
+        "url": "https://doi.org/10.1093/eurheartj/ehae322"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04916470 — cópia de 2025-11-26",
+        "href": "fontes/355b3bf8a9a38c3214.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "355b3bf8a9a38c3214d371aea201cc1b283b04b0a80666cef541da33a0db53c6",
+        "url": "https://clinicaltrials.gov/study/NCT04916470"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04916470 — cópia de 2026-11-02",
+        "href": "fontes/c3d7a1c5e7c47a91f5.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "c3d7a1c5e7c47a91f5d3d947ec2415a68e17f4d0d23a1de41421ec0adf8fbce5",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT04916470"
+      },
+      {
+        "label": "EU Clinical Trials Register NCT04916470",
+        "href": "fontes/228999893dc28ba0da.html",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "228999893dc28ba0daf9f5f6f047821c955994bde63c21871234dd676145f150",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-004170-22/results"
+      },
+      {
+        "label": "NEJM main-trial appendix",
+        "href": "fontes/114b4e2b8c315c787a.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "114b4e2b8c315c787ac5920b21a2d9ee4cc72d91946cf95387b14715356d291e",
+        "url": "https://doi.org/10.1056/NEJMoa2313917"
+      },
+      {
+        "label": "Semaglutide and diuretic use in obesity-related heart failure with preserved ejection fraction: a pooled analysis of the STEP-HFpEF and STEP-HFpEF-DM trials. — linked supplement ehae322_supplementary_data.docx",
+        "href": "fontes/2377a82ec9c2145853.docx",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "2377a82ec9c21458539cc3ad0ac4113afc3a02084252514f379e76fc3472f14d",
+        "url": "https://doi.org/10.1093/eurheartj/ehae322"
+      }
+    ],
+    "NCT04184622:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04184622",
+        "href": "https://clinicaltrials.gov/study/NCT04184622",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Jastreboff AM, Aronne LJ, Ahmad NN, Wharton S, Connery L, Alves B, Kiyosue A, Zhang S, Liu B, Bunck MC, Stefanski A; SURMOUNT-1 Investigators. Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med. 2022 Jul 21;387(3):205-216. https://doi.org/10.1056/NEJMoa2206038. Epub 2022 Jun 4.",
+        "href": "https://doi.org/10.1056/NEJMoa2206038",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-1 SAP GPHK",
+        "href": "fontes/a52afc983946e5a33d.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "a52afc983946e5a33d8ec4273f0cb2fce17ea9b078e989291d5daab5b68193fa"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/72806f12307e19c01a.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "72806f12307e19c01ad6c3f741c3960090bde30f1ce4eb5c3aa9b2b0105d9e04"
+      },
+      {
+        "label": "Publicação ou outro documento · 7f36800d6925",
+        "href": "fontes/7f36800d69255768fa.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "7f36800d69255768fa2e500df497a216f434181b13f688a9771e64be54688e46"
+      },
+      {
+        "label": "Publicação ou outro documento · 9a78d99174b7",
+        "href": "fontes/9a78d99174b75f7504.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "9a78d99174b75f7504cb7313234921bb1ad456fb97329e2707a212f54976aede"
+      },
+      {
+        "label": "Wadden et al. — suplemento da análise de segurança",
+        "href": "fontes/afb53f40423bbc64bb.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "afb53f40423bbc64bbd6ef1bf8318c731a6e4301640c6aa91219b674876868ba",
+        "url": "https://doi.org/10.1002/oby.70122"
+      },
+      {
+        "label": "Wadden et al., Obesity 2026",
+        "href": "fontes/2beda1e5ae1e8b0a65.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "2beda1e5ae1e8b0a65b108e9b5cf7e53dec6b100b97e22535e5fdde63d9ad8e8"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04184622 — cópia de 2025-07-24",
+        "href": "fontes/d950bdc421e488550d.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "d950bdc421e488550d5f2642d3660311a726114cf377969c858f3767df10b0e3",
+        "url": "https://clinicaltrials.gov/study/NCT04184622"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04657003 — cópia de 2024-04-08",
+        "href": "fontes/928e5d0e0d010ed530.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "928e5d0e0d010ed5308d084087859cb7ca3cef707ad7a948a643aef81b529f36",
+        "url": "https://clinicaltrials.gov/study/NCT04657003"
+      },
+      {
+        "label": "FDA, NDA 217806, revisão integrada",
+        "href": "fontes/4ffc5bea3995829869.pdf",
+        "category": "Relatório regulatório",
+        "status": "copia_local",
+        "sha256": "4ffc5bea39958298693d4c7c340173b79647651c940c95b7cf4b4233e7ddda4e"
+      },
+      {
+        "label": "SURMOUNT-1, apêndice de Jastreboff et al.",
+        "href": "fontes/89affea5b5e992e4bc.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "89affea5b5e992e4bc555a2c69e12e213429a9ebc4777aaebfa76185c972ee88"
+      }
+    ],
+    "NCT04657003:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04657003",
+        "href": "https://clinicaltrials.gov/study/NCT04657003",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Garvey WT, Frias JP, Jastreboff AM, le Roux CW, Sattar N, Aizenberg D, Mao H, Zhang S, Ahmad NN, Bunck MC, Benabbad I, Zhang XM; SURMOUNT-2 investigators. Tirzepatide once weekly for the treatment of obesity in people with type 2 diabetes (SURMOUNT-2): a double-blind, randomised, multicentre, placebo-controlled, phase 3 trial. Lancet. 2023 Aug 19;402(10402):613-626. https://doi.org/10.1016/S0140-6736(23)01200-X. Epub 2023 Jun 26.",
+        "href": "https://doi.org/10.1016/S0140-6736(23)01200-X",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-2, plano GPHL v2",
+        "href": "fontes/8a2b43ea6c74c69348.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "8a2b43ea6c74c69348014483d6b46fc3e451104d89fb7cfe084cc0cdce304e46"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/19a137115bb9bb1c00.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "19a137115bb9bb1c00ec67b578ee486bb315fa3698e8384371bf1c040648e6e2"
+      },
+      {
+        "label": "Publicação ou outro documento · 9a78d99174b7",
+        "href": "fontes/9a78d99174b75f7504.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "9a78d99174b75f7504cb7313234921bb1ad456fb97329e2707a212f54976aede"
+      },
+      {
+        "label": "SURMOUNT-2, suplemento",
+        "href": "fontes/5eaa07a62f45e2a8ca.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "5eaa07a62f45e2a8cafd403ad4553bb58ba88a324859b2f616724384fc643f65"
+      },
+      {
+        "label": "SURMOUNT2_artigo_principal.pdf",
+        "href": "fontes/309815fc7ea758643f.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "309815fc7ea758643ff59e8f6a71c933f700c2f148626d18c071f12353647582"
+      },
+      {
+        "label": "Wadden et al., Obesity 2026",
+        "href": "fontes/2beda1e5ae1e8b0a65.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "2beda1e5ae1e8b0a65b108e9b5cf7e53dec6b100b97e22535e5fdde63d9ad8e8"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04184622 — cópia de 2025-07-24",
+        "href": "fontes/d950bdc421e488550d.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "d950bdc421e488550d5f2642d3660311a726114cf377969c858f3767df10b0e3",
+        "url": "https://clinicaltrials.gov/study/NCT04184622"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04657003 — cópia de 2024-04-08",
+        "href": "fontes/928e5d0e0d010ed530.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "928e5d0e0d010ed5308d084087859cb7ca3cef707ad7a948a643aef81b529f36",
+        "url": "https://clinicaltrials.gov/study/NCT04657003"
+      },
+      {
+        "label": "FDA, NDA 217806, revisão integrada",
+        "href": "fontes/4ffc5bea3995829869.pdf",
+        "category": "Relatório regulatório",
+        "status": "copia_local",
+        "sha256": "4ffc5bea39958298693d4c7c340173b79647651c940c95b7cf4b4233e7ddda4e"
+      }
+    ],
+    "NCT04657016:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04657016",
+        "href": "https://clinicaltrials.gov/study/NCT04657016",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Wadden TA, Chao AM, Machineni S, Kushner R, Ard J, Srivastava G, Halpern B, Zhang S, Chen J, Bunck MC, Ahmad NN, Forrester T. Tirzepatide after intensive lifestyle intervention in adults with overweight or obesity: the SURMOUNT-3 phase 3 trial. Nat Med. 2023 Nov;29(11):2909-2918. https://doi.org/10.1038/s41591-023-02597-w. Epub 2023 Oct 15.",
+        "href": "https://doi.org/10.1038/s41591-023-02597-w",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-3, plano GPHM v3",
+        "href": "fontes/0d930dd43d8b297deb.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "0d930dd43d8b297debc0d0969a3860773f084a89e9614e57f2c82dc9f340d881",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/16/NCT04657016/SAP_001.pdf"
+      },
+      {
+        "label": "Lilly. GPHM protocol; approved 2020-11-19. NCT04657016.",
+        "href": "fontes/d1337bf02803fc62c8.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "d1337bf02803fc62c84c72216e566275f67f559d37b341e6bdc457d02a51d1b1",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/16/NCT04657016/Prot_000.pdf"
+      },
+      {
+        "label": "SURMOUNT-3, Wadden et al., Nature Medicine 2023",
+        "href": "fontes/9d114b4c454f554f31.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "9d114b4c454f554f31f65f7d336e1136dd02c02afddf7f3e20c4604159e468ab",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667099/"
+      },
+      {
+        "label": "Wadden et al. — suplemento da análise de segurança",
+        "href": "fontes/afb53f40423bbc64bb.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "afb53f40423bbc64bbd6ef1bf8318c731a6e4301640c6aa91219b674876868ba",
+        "url": "https://doi.org/10.1002/oby.70122"
+      },
+      {
+        "label": "Wadden et al., Obesity 2026",
+        "href": "fontes/2beda1e5ae1e8b0a65.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "2beda1e5ae1e8b0a65b108e9b5cf7e53dec6b100b97e22535e5fdde63d9ad8e8"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04657016 — cópia de 2024-05-16",
+        "href": "fontes/ebfd128bebb56a6ad5.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "ebfd128bebb56a6ad5dbd996489e30619827adb6739cf700b5885a8c29afcfbe"
+      }
+    ],
+    "NCT05024032:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05024032",
+        "href": "https://clinicaltrials.gov/study/NCT05024032",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Zhao L, Cheng Z, Lu Y, Liu M, Chen H, Zhang M, Wang R, Yuan Y, Li X. Tirzepatide for Weight Reduction in Chinese Adults With Obesity: The SURMOUNT-CN Randomized Clinical Trial. JAMA. 2024 Aug 20;332(7):551-560. https://doi.org/10.1001/jama.2024.9217.",
+        "href": "https://doi.org/10.1001/jama.2024.9217",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-CN, plano GPIA v1",
+        "href": "fontes/c274583efd82596d47.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "c274583efd82596d47e6118b73e6470a088644ff540ca5d3c7456d48243e4816",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/32/NCT05024032/SAP_001.pdf"
+      },
+      {
+        "label": "SURMOUNT-CN, protocolo GPIA",
+        "href": "fontes/fe0b5e18bdd21cda87.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "fe0b5e18bdd21cda878ead4e7603830c0bf1d1b3aa5d115b6b82d39a4d4bfdb6",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/32/NCT05024032/Prot_000.pdf"
+      },
+      {
+        "label": "SURMOUNT-CN, apêndice de Zhao et al.",
+        "href": "fontes/fea46a13a023ffb22f.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "fea46a13a023ffb22f40281c7719e2ecc712acc108a342e2be630a7bf3c5f949"
+      },
+      {
+        "label": "Zhao et al., SURMOUNT-CN, JAMA, DOI 10.1001/jama.2024.9217",
+        "href": "fontes/be13dced29182094f0.html",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "be13dced29182094f0d41b78b6bcefada99a97f24db62b96c4e36eb183f345f0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11337071/"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05024032 — cópia de 2024-01-19",
+        "href": "fontes/df873650eb6978ed4e.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "df873650eb6978ed4e78bf20397525724893131e521f4a39cdf78f15ef6efb87"
+      }
+    ],
+    "NCT04844918:CANDIDATE_BLOCK": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT04844918",
+        "href": "https://clinicaltrials.gov/study/NCT04844918",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Kadowaki T, Kiyosue A, Shingaki T, Oura T, Yokote K. Efficacy and safety of once-weekly tirzepatide in Japanese patients with obesity disease (SURMOUNT-J): a multicentre, randomised, double-blind, placebo-controlled phase 3 trial. Lancet Diabetes Endocrinol. 2025 May;13(5):384-396. https://doi.org/10.1016/S2213-8587(24)00377-2. Epub 2025 Feb 28.",
+        "href": "https://doi.org/10.1016/S2213-8587(24)00377-2",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-J, plano GPHZ v1",
+        "href": "fontes/b2e785354d8798db26.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "b2e785354d8798db263d5f71d00b5a87e706838b16f94cef45f822ad52a162e9"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/196dc9164a16e7a00d.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "196dc9164a16e7a00d4880b185724c568f0e9eb784657057c868068a13b5e432"
+      },
+      {
+        "label": "SURMOUNT-J, Kadowaki et al., 2025",
+        "href": "fontes/c42430d9f50c5a41d3.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "c42430d9f50c5a41d31690753af262574abf082e10eb1c3b0dd04fc6633b86f7"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04844918 — cópia de 2024-07-16",
+        "href": "fontes/90b24e8288f8b26f71.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "90b24e8288f8b26f7199d114924704bd172b61319a7cd5f1c6760e6e2cd3a59e",
+        "url": "https://clinicaltrials.gov/study/NCT04844918"
+      },
+      {
+        "label": "Kadowaki et al., SURMOUNT-J, apêndice suplementar 2",
+        "href": "fontes/84ecc4bf50218bd942.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "84ecc4bf50218bd94285355a8b28dc7682693696072987838bb88723c5c42061",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2213858724003772-mmc2.pdf"
+      }
+    ],
+    "NCT05412004:GPI1": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05412004",
+        "href": "https://clinicaltrials.gov/study/NCT05412004",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Malhotra A, Grunstein RR, Fietze I, Weaver TE, Redline S, Azarbarzin A, Sands SA, Schwab RJ, Dunn JP, Chakladar S, Bunck MC, Bednarik J; SURMOUNT-OSA Investigators. Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity. N Engl J Med. 2024 Oct 3;391(13):1193-1205. https://doi.org/10.1056/NEJMoa2404881. Epub 2024 Jun 21.",
+        "href": "https://doi.org/10.1056/NEJMoa2404881",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-OSA, plano estatístico",
+        "href": "fontes/fe1c41b90f27a4591c.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "fe1c41b90f27a4591cfc2a6e1f36ba0b686074d2c3a73d33bdc68f00bea90d94"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/7d43af56ae2a8c3c53.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "7d43af56ae2a8c3c53f63000f6c530a8cd4954416fe8ec5d0a9394963466b14c"
+      },
+      {
+        "label": "nejmoa2404881_protocol.pdf",
+        "href": "fontes/77354cd3cdae013fb2.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "77354cd3cdae013fb2521e01dfdee9e3082ca453aafb41ebc8288f9f08454a41"
+      },
+      {
+        "label": "Association between early body weight reduction and treatment outcomes in participants with obstructive sleep apnoea and obesity: a post hoc analysis of SURMOUNT-OSA trials",
+        "href": "fontes/68ecab0a0f2947fb3c.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "68ecab0a0f2947fb3c6fefaf0946cc3a60d0df85fb0ec30c63e60157ce5bdf6d",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595002/"
+      },
+      {
+        "label": "Association of tirzepatide with changes in OSA-related measures based on baseline characteristics – post hoc analyses of SURMOUNT-OSA",
+        "href": "fontes/e463a648f46c2e780d.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "e463a648f46c2e780d3e1224c8e391b26b85b128d5089e215aad1253554ccfd8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13530102/"
+      },
+      {
+        "label": "Effect of tirzepatide treatment on patient-reported outcomes among SURMOUNT-OSA participants with obstructive sleep apnea and obesity",
+        "href": "fontes/da66639a0cbfddd486.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "da66639a0cbfddd4866a787023686f558d1fbe55a1651abb308d2a629bc37b39",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12720398/"
+      },
+      {
+        "label": "Patients’ Experiences of Obstructive Sleep Apnea and Tirzepatide Treatment: An Exit Interview Study",
+        "href": "fontes/122339be835cbfe890.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "122339be835cbfe890898b1b3999e9df3f1d8954d54d50a5654ac74d37b06856",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287229/"
+      },
+      {
+        "label": "SURMOUNT-OSA, Malhotra et al.",
+        "href": "fontes/b940ecca52e358709d.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "b940ecca52e358709dc68a6c00405dce5b240e6258b491c137dc55500fe5a945"
+      },
+      {
+        "label": "Tirzepatide on obstructive sleep apnea-related cardiometabolic risk: secondary outcomes of the SURMOUNT-OSA randomized trial",
+        "href": "fontes/daef4e4dbd31ff0d68.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "daef4e4dbd31ff0d687ac15127e61e88204f52bf88a18ee592fc00dd3733b678",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12920140/"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05412004 — cópia de 2025-04-30",
+        "href": "fontes/0a16d146000a107993.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "0a16d146000a107993cb580a48a928f5d28f4e176b288b171236a8985c81327e",
+        "url": "https://clinicaltrials.gov/study/NCT05412004"
+      },
+      {
+        "label": "nejmoa2404881_appendix.pdf",
+        "href": "fontes/d187537213ad745e3c.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "d187537213ad745e3c4457aea7cd542e0b413da2904dde78abba14fd960581ae"
+      }
+    ],
+    "NCT05412004:GPI2": [
+      {
+        "label": "Registro oficial ClinicalTrials.gov · NCT05412004",
+        "href": "https://clinicaltrials.gov/study/NCT05412004",
+        "category": "Registro",
+        "status": "link_publico"
+      },
+      {
+        "label": "Malhotra A, Grunstein RR, Fietze I, Weaver TE, Redline S, Azarbarzin A, Sands SA, Schwab RJ, Dunn JP, Chakladar S, Bunck MC, Bednarik J; SURMOUNT-OSA Investigators. Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity. N Engl J Med. 2024 Oct 3;391(13):1193-1205. https://doi.org/10.1056/NEJMoa2404881. Epub 2024 Jun 21.",
+        "href": "https://doi.org/10.1056/NEJMoa2404881",
+        "category": "Publicação primária",
+        "status": "link_bibliografico"
+      },
+      {
+        "label": "SURMOUNT-OSA, plano estatístico",
+        "href": "fontes/fe1c41b90f27a4591c.pdf",
+        "category": "Plano de análise",
+        "status": "copia_local",
+        "sha256": "fe1c41b90f27a4591cfc2a6e1f36ba0b686074d2c3a73d33bdc68f00bea90d94"
+      },
+      {
+        "label": "Prot_000.pdf",
+        "href": "fontes/7d43af56ae2a8c3c53.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "7d43af56ae2a8c3c53f63000f6c530a8cd4954416fe8ec5d0a9394963466b14c"
+      },
+      {
+        "label": "nejmoa2404881_protocol.pdf",
+        "href": "fontes/77354cd3cdae013fb2.pdf",
+        "category": "Protocolo",
+        "status": "copia_local",
+        "sha256": "77354cd3cdae013fb2521e01dfdee9e3082ca453aafb41ebc8288f9f08454a41"
+      },
+      {
+        "label": "Association between early body weight reduction and treatment outcomes in participants with obstructive sleep apnoea and obesity: a post hoc analysis of SURMOUNT-OSA trials",
+        "href": "fontes/68ecab0a0f2947fb3c.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "68ecab0a0f2947fb3c6fefaf0946cc3a60d0df85fb0ec30c63e60157ce5bdf6d",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595002/"
+      },
+      {
+        "label": "Association of tirzepatide with changes in OSA-related measures based on baseline characteristics – post hoc analyses of SURMOUNT-OSA",
+        "href": "fontes/e463a648f46c2e780d.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "e463a648f46c2e780d3e1224c8e391b26b85b128d5089e215aad1253554ccfd8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13530102/"
+      },
+      {
+        "label": "Effect of tirzepatide treatment on patient-reported outcomes among SURMOUNT-OSA participants with obstructive sleep apnea and obesity",
+        "href": "fontes/da66639a0cbfddd486.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "da66639a0cbfddd4866a787023686f558d1fbe55a1651abb308d2a629bc37b39",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12720398/"
+      },
+      {
+        "label": "Patients’ Experiences of Obstructive Sleep Apnea and Tirzepatide Treatment: An Exit Interview Study",
+        "href": "fontes/122339be835cbfe890.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "122339be835cbfe890898b1b3999e9df3f1d8954d54d50a5654ac74d37b06856",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287229/"
+      },
+      {
+        "label": "SURMOUNT-OSA, Malhotra et al.",
+        "href": "fontes/b940ecca52e358709d.pdf",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "b940ecca52e358709dc68a6c00405dce5b240e6258b491c137dc55500fe5a945"
+      },
+      {
+        "label": "Tirzepatide on obstructive sleep apnea-related cardiometabolic risk: secondary outcomes of the SURMOUNT-OSA randomized trial",
+        "href": "fontes/daef4e4dbd31ff0d68.xml",
+        "category": "Publicação ou outro documento",
+        "status": "copia_local",
+        "sha256": "daef4e4dbd31ff0d687ac15127e61e88204f52bf88a18ee592fc00dd3733b678",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12920140/"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT05412004 — cópia de 2025-04-30",
+        "href": "fontes/0a16d146000a107993.json",
+        "category": "Registro",
+        "status": "copia_local",
+        "sha256": "0a16d146000a107993cb580a48a928f5d28f4e176b288b171236a8985c81327e",
+        "url": "https://clinicaltrials.gov/study/NCT05412004"
+      },
+      {
+        "label": "nejmoa2404881_appendix.pdf",
+        "href": "fontes/d187537213ad745e3c.pdf",
+        "category": "Suplemento ou figura",
+        "status": "copia_local",
+        "sha256": "d187537213ad745e3c4457aea7cd542e0b413da2904dde78abba14fd960581ae"
+      }
+    ]
+  }
+}

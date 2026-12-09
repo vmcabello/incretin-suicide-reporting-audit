@@ -1,0 +1,7 @@
+REEXTRAÇÃO DE FONTES PRIMÁRIAS • uso de trabalho do avaliador
+
+1. Extraia todo o ZIP para uma pasta local e abra 01_PREENCHER.html no navegador. Mantenha a subpasta fontes junto da ficha.
+2. Antes de começar, confirme que você não produziu as classificações que vai examinar e não teve acesso às respostas anteriores, ao parecer com resultados ou a propostas de classificação. Se houve exposição, informe a coordenação antes do preenchimento.
+3. Leia REGRAS.txt e attempt_definition.json. Registre sua própria extração e os localizadores das fontes em cada uma das 19 fichas. O índice FONTES.html inclui cópias de consulta, registros e links para publicações e suplementos. As regras especificam como expressar documentação insuficiente.
+4. Use Salvar rascunho para interromper; use Retomar rascunho para continuar do JSON. Depois da última ficha, selecione Exportar avaliação final. Devolva apenas REEXTRACAO_FINAL.json à coordenação antes de discutir suas classificações.
+As cópias locais são material de consulta para esta avaliação. As versões citáveis continuam disponíveis em seus registros e editoras.

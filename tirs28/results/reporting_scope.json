@@ -1,0 +1,129 @@
+{
+  "applicable_classifications": 784,
+  "classifications": {
+    "bounded_not_complete": 129,
+    "complete_derived": 241,
+    "complete_direct": 8,
+    "unknown": 406
+  },
+  "historical_treated": {
+    "suicidal_ideation": {
+      "populations": 28,
+      "reconstructed": 14,
+      "all_arms_zero": 10,
+      "at_least_one_positive_arm": 4,
+      "complete_by_modality": {
+        "adverse_event_reports": 14
+      },
+      "coverage_through_planned_end_confirmed": 0
+    },
+    "suicide_attempt": {
+      "populations": 28,
+      "reconstructed": 13,
+      "all_arms_zero": 10,
+      "at_least_one_positive_arm": 3,
+      "complete_by_modality": {
+        "adverse_event_reports": 13
+      },
+      "coverage_through_planned_end_confirmed": 0
+    },
+    "suicide_death": {
+      "populations": 28,
+      "reconstructed": 22,
+      "all_arms_zero": 22,
+      "at_least_one_positive_arm": 0,
+      "complete_by_modality": {
+        "adverse_event_reports": 18,
+        "all_cause_mortality_derivation": 20
+      },
+      "coverage_through_planned_end_confirmed": 0
+    }
+  },
+  "death_support": {
+    "any": 22,
+    "mortality_records": 20,
+    "adverse_event_records": 18,
+    "both": 16,
+    "mortality_only": 4,
+    "adverse_events_only": [
+      "SURMOUNT-1",
+      "SURMOUNT-2"
+    ]
+  },
+  "source_defined_safety": {
+    "suicidal_ideation": {
+      "as_frozen": {
+        "reconstructed": 14,
+        "indeterminate": 14,
+        "incomplete_in_examined_sources": 0
+      },
+      "SURMOUNT_1_common_initial_window": {
+        "reconstructed": 15,
+        "indeterminate": 13,
+        "incomplete_in_examined_sources": 0
+      }
+    },
+    "suicide_attempt": {
+      "as_frozen": {
+        "reconstructed": 14,
+        "indeterminate": 14,
+        "incomplete_in_examined_sources": 0
+      },
+      "SURMOUNT_1_common_initial_window": {
+        "reconstructed": 14,
+        "indeterminate": 14,
+        "incomplete_in_examined_sources": 0
+      }
+    }
+  },
+  "SURMOUNT_1": {
+    "frozen_ideation": "Source safety analysis through week 193; ideation indeterminate.",
+    "common_window": "Use the 72-week initial phase and the applicable four-week safety window, as in the frozen attempt position.",
+    "ideation_initial_arms": [
+      {
+        "arm": "Placebo",
+        "n": 1,
+        "N": 643
+      },
+      {
+        "arm": "5 mg Tirzepatide",
+        "n": 0,
+        "N": 630
+      },
+      {
+        "arm": "10 mg Tirzepatide",
+        "n": 0,
+        "N": 636
+      },
+      {
+        "arm": "15 mg Tirzepatide",
+        "n": 0,
+        "N": 630
+      }
+    ],
+    "attempt_initial_arms": [
+      {
+        "arm": "Placebo",
+        "n": 0,
+        "N": 643
+      },
+      {
+        "arm": "5 mg Tirzepatide",
+        "n": 0,
+        "N": 630
+      },
+      {
+        "arm": "10 mg Tirzepatide",
+        "n": 1,
+        "N": 636
+      },
+      {
+        "arm": "15 mg Tirzepatide",
+        "n": 1,
+        "N": 630
+      }
+    ],
+    "extended_attempt": "Outside the paired extension comparison"
+  },
+  "strictly_assessed_historical_positions": 65
+}

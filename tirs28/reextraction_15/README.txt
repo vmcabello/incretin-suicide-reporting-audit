@@ -1,0 +1,11 @@
+Targeted check of the 15 SURMOUNT positions revised on December 8
+
+The source reviewer assessed adverse-event counts for 13 ideation and two attempt positions. Each position represents one trial population, reference definition, outcome and reporting method. The 44 numerator/denominator pairs are counted by position and original arm. The same people can appear under more than one reference. Treat these figures as a descriptive check of the revised positions.
+
+The November agreement calculation and the 19-position source check against the December 2 key are separate exercises. This set covers four populations, with three positions in SURMOUNT-1 and four each in SURMOUNT-2, SURMOUNT-3 and SURMOUNT-J. All 15 classifications in the comparison key were derived reconstructions. The single category precludes meaningful kappa estimation for this set.
+
+The author confirmed the final status and lack of prior knowledge of the earlier answers on December 9. See provenance.json for the exact scope of this statement, the preparation note, both versions of the tool-use label and the limitations of the form metadata. The date records the clarification. The original time of completion was left blank.
+
+issued_positions.json lists the 15 targets sent to the reviewer. returned_records.json retains the original scientific fields and the export metadata, including the superseded draft label. The source references S01 to S17 in those entries map to source_catalog.json. The catalog provides links, locations and hashes for the documents issued. The comparison key comes from results/rule_impact.json, source_review/ratification/consensus.json and results/current_position_ledger.json.
+
+From the extracted root, run python -B reextraction_15/verify.py --check to rebuild and compare comparison.json. Omit --check to print the full result. The script matches trial, reference, component, reporting method and original arm. It normalizes capitalization, spaces and the spelling of mg. It re-runs the summary with the returned category and arm counts substituted into a temporary copy of the ledger. The separately defined SURMOUNT-1 safety-window scenario and the strict follow-up evidence retain their own inputs. These 15 positions cover no death outcomes. All positions and arm counts matched, so no reclassification was required.

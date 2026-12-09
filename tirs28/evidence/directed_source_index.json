@@ -1,0 +1,107 @@
+[
+  {
+    "trial": "STEP 1",
+    "title": "NN9536-4373 v1.0",
+    "url": "https://s3.amazonaws.com/ctr-nvo-7271/NN9536-4373/c1309fcd-9eff-4b1a-b58c-52afe3ce30bc/605bc0c8-0374-4f2f-8f34-80c4184508b2/4373_ctr_nn-trials_redacted-v1.pdf",
+    "locator": "37, 58, 65–66, 69–70, 84, 133–134, 210, 547, 563",
+    "source_sha256": "7c231d3c278b40e3e354625b0502e8ca77ecdb82368efda2cbf357f2ed50ceed"
+  },
+  {
+    "trial": "SCALE Maintenance",
+    "title": "NN8022-1923 v3.0",
+    "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/1555_1923-ctr-redacted.pdf",
+    "locator": "97, 237–240, 989–996",
+    "source_sha256": "28e001e7898d9b238821cffe3b4e2e419ebad20a1ff49c1befb6e7f157f5597b"
+  },
+  {
+    "trial": "SCALE Maintenance",
+    "title": "Wadden et al. 2013",
+    "url": "https://doi.org/10.1038/ijo.2013.120",
+    "locator": "3 and 5, Fig. 1 and safety narrative",
+    "source_sha256": "761ed5f7baa578ebf3f1e6cceffe3542353b9a3ecb3b8c5d711c7c79b47c79f2"
+  },
+  {
+    "trial": "SCALE Diabetes",
+    "title": "NN8022-1922 v1.0",
+    "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/1554_1922-ctr-redacted.pdf",
+    "locator": "195, 203, 299–302; §12.6.4.2",
+    "source_sha256": "1e09dc2a545d683feacd0535e8a2fdadcff0bf31e7e645c419f2df31e7434c42"
+  },
+  {
+    "trial": "SCALE Diabetes",
+    "title": "Davies et al. 2015",
+    "url": "https://doi.org/10.1001/jama.2015.9676",
+    "locator": "4, Fig. 1",
+    "source_sha256": "c0622c3d1c810fde08cfbd42e6792f3d9b3bbe0b846361c0bf065b5116fd8dc4"
+  },
+  {
+    "trial": "STEP 2",
+    "title": "NN9536-4374 v1.0",
+    "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/4374-ctr-nn-trials-redacted.pdf",
+    "locator": "64, 73–74, 92, 150–151, 205, 611, 638, 764",
+    "source_sha256": "acdbe377e5b800cfe896d16a3ea90e72bb03d9c38b6100a644be0f2de612d925"
+  },
+  {
+    "trial": "STEP 5",
+    "title": "NN9536-4378 v1.0",
+    "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/4378-ctr-nn-trials-redacted.pdf",
+    "locator": "53, 69, 72; §§9.7, 10.5.5.2, 10.7; Table 14.3.6.8 p. 1111",
+    "source_sha256": "67e7f44ea8983028226cbf4dec8c841c5a5da167abe4946e1af773ff2cc1ace1"
+  },
+  {
+    "trial": "STEP 5",
+    "title": "STEP 5 statistical analysis plan",
+    "url": "https://clinicaltrials.gov/study/NCT03693430",
+    "locator": "11, 24; analysis populations",
+    "source_sha256": "defe8ca426006bce14004f638b8fe353214bd23453a6a94c9aa51a96e2491ce4"
+  },
+  {
+    "trial": "STEP 5",
+    "title": "Garvey et al. 2022",
+    "url": "https://doi.org/10.1038/s41591-022-02026-4",
+    "locator": "Fig. 1 and Table 3",
+    "source_sha256": "7e8b89568cd512d3647cbc8f19beb2112ec374373eb6ae35004d0ab67bd41faf"
+  },
+  {
+    "trial": "STEP 5",
+    "title": "Wadden et al. 2024, Supplemental Online Content",
+    "url": "https://doi.org/10.1001/jamainternmed.2024.4346",
+    "locator": "18, 20–21; eTable 8",
+    "source_sha256": "23e891d47a17c21baa1211bf9b6be180cd1aa2372650548602a4db3846e5f23c"
+  },
+  {
+    "trial": "SCALE Obesity and Prediabetes",
+    "title": "NN8022-1839 v1.0",
+    "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/1553_1839-ctr-redacted.pdf",
+    "locator": "217–218, 324",
+    "source_sha256": "a2a9e4ccc938c9bb913552c7017b0eca64961c34d42cd5326e1d2e6e7be31736"
+  },
+  {
+    "trial": "SCALE Obesity and Prediabetes / SCALE Sleep Apnea",
+    "title": "FDA NDA 206321 clinical review",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/206321Orig1s000MedR.pdf",
+    "locator": "240–243; suicidality case narratives",
+    "source_sha256": "47a3196699f4ad0c84d2e935424bd743d264da4f426a20c048f97eda2f5f9d66"
+  },
+  {
+    "trial": "SCALE Obesity and Prediabetes / SCALE Sleep Apnea",
+    "title": "O’Neil et al. 2017, supplementary Table S2",
+    "url": "https://doi.org/10.1111/dom.12963",
+    "locator": "Table S2 (first page); also see next page and table footnotes",
+    "source_sha256": "6eec09871120f9875d695ad452d1ff087cc79a994102adfbd736ab8ea1593ebd"
+  },
+  {
+    "trial": "SCALE Obesity and Prediabetes / SCALE Sleep Apnea",
+    "title": "O’Neil et al. 2017, supplementary Table S2 (continued)",
+    "url": "https://doi.org/10.1111/dom.12963",
+    "locator": "Table S2 (continued), footnote c",
+    "source_sha256": "b8da239ce1a48940238ae6b4f23e591b1e276e5d59ddbff345f35588e487a006"
+  },
+  {
+    "trial": "SCALE Sleep Apnea",
+    "title": "NN8022-3970 v1.0",
+    "url": "https://www.novonordisk-trials.com/content/dam/nntrials/global/en/studies/csr/1558_3970-ctr-redacted.pdf",
+    "locator": "98, 113, 124, 187, 243–246; Table 14.3.6.38",
+    "source_sha256": "2444875b096f6f124b01b66a3db5e87448ab7e373ac9d2d6fe5a2a26143a7f5c"
+  }
+]

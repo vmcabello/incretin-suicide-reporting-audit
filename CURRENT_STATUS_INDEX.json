@@ -1,44 +1,45 @@
 {
-  "schema": "current-versus-historical-status-index-v4",
-  "working_version": "v2.1.0",
-  "date": "2026-11-26",
-  "publication_date": "2026-11-30",
-  "current_analysis_path": "consensus784/",
-  "current_analysis_edition": "JPH28-20261126-CONSENSO-INTEGRAL-784-R1-EXPOSURE-DECLARATION",
+  "schema": "current-versus-historical-status-index-v5",
+  "working_version": "v2.2.0",
+  "date": "2026-12-09",
+  "publication_date": "2026-12-09",
+  "current_analysis_path": "tirs28/",
+  "current_analysis_edition": "TIRS28-20261209-REEXTRACTION15",
+  "underlying_study_edition": "JPH28-20261208-STEP11-WEEK49-CONSENSUS",
   "trial_populations": 28,
   "registry_ids": 27,
   "references": 4,
   "applicable_positions": 784,
   "position_counts": {
-    "complete_direct": 16,
-    "complete_derived": 224,
+    "complete_derived": 241,
+    "unknown": 406,
+    "not_applicable": 224,
     "bounded_not_complete": 129,
-    "unknown": 415,
-    "not_applicable": 224
+    "complete_direct": 8
   },
   "current_secondary_unions": [
     {
       "reference_id": "REF_HISTORICAL_TREATED",
       "component": "suicidal_ideation",
       "N": 28,
-      "complete": 10,
-      "complete_direct_supported": 2,
-      "complete_requires_derivation": 8,
+      "complete": 14,
+      "complete_direct_supported": 1,
+      "complete_requires_derivation": 13,
       "bounded_not_complete": 0,
-      "unknown": 18,
-      "identification_lower": 0.35714285714285715,
+      "unknown": 14,
+      "identification_lower": 0.5,
       "identification_upper": 1.0
     },
     {
       "reference_id": "REF_HISTORICAL_TREATED",
       "component": "suicide_attempt",
       "N": 28,
-      "complete": 12,
-      "complete_direct_supported": 0,
+      "complete": 13,
+      "complete_direct_supported": 1,
       "complete_requires_derivation": 12,
       "bounded_not_complete": 0,
-      "unknown": 16,
-      "identification_lower": 0.42857142857142855,
+      "unknown": 15,
+      "identification_lower": 0.4642857142857143,
       "identification_upper": 1.0
     },
     {
@@ -57,12 +58,12 @@
       "reference_id": "REF_ITT",
       "component": "suicidal_ideation",
       "N": 28,
-      "complete": 5,
+      "complete": 8,
       "complete_direct_supported": 1,
-      "complete_requires_derivation": 4,
+      "complete_requires_derivation": 7,
       "bounded_not_complete": 0,
-      "unknown": 23,
-      "identification_lower": 0.17857142857142858,
+      "unknown": 20,
+      "identification_lower": 0.2857142857142857,
       "identification_upper": 1.0
     },
     {
@@ -93,12 +94,12 @@
       "reference_id": "REF_ON_TREATMENT",
       "component": "suicidal_ideation",
       "N": 28,
-      "complete": 13,
-      "complete_direct_supported": 2,
-      "complete_requires_derivation": 11,
+      "complete": 15,
+      "complete_direct_supported": 1,
+      "complete_requires_derivation": 14,
       "bounded_not_complete": 0,
-      "unknown": 15,
-      "identification_lower": 0.4642857142857143,
+      "unknown": 13,
+      "identification_lower": 0.5357142857142857,
       "identification_upper": 1.0
     },
     {
@@ -129,12 +130,12 @@
       "reference_id": "REF_SAFETY_SOURCE",
       "component": "suicidal_ideation",
       "N": 28,
-      "complete": 13,
-      "complete_direct_supported": 5,
-      "complete_requires_derivation": 8,
+      "complete": 14,
+      "complete_direct_supported": 1,
+      "complete_requires_derivation": 13,
       "bounded_not_complete": 0,
-      "unknown": 15,
-      "identification_lower": 0.4642857142857143,
+      "unknown": 14,
+      "identification_lower": 0.5,
       "identification_upper": 1.0
     },
     {
@@ -142,8 +143,8 @@
       "component": "suicide_attempt",
       "N": 28,
       "complete": 14,
-      "complete_direct_supported": 3,
-      "complete_requires_derivation": 11,
+      "complete_direct_supported": 1,
+      "complete_requires_derivation": 13,
       "bounded_not_complete": 0,
       "unknown": 14,
       "identification_lower": 0.5,
@@ -162,20 +163,62 @@
       "identification_upper": 1.0
     }
   ],
-  "primary_tables": "consensus784/results/current_documentary_results.json#primary_modality_tables",
+  "primary_tables": "tirs28/results/current_documentary_results.json#primary_modality_tables",
+  "position_ledger": "tirs28/results/current_position_ledger.json",
+  "reporting_scope": "tirs28/results/reporting_scope.json",
+  "strict_followup": {
+    "path": "tirs28/followup/END_WINDOW_ASSESSMENT.json",
+    "assessed_positions": 65,
+    "populations_with_confirmed_coverage": {
+      "suicidal_ideation": 0,
+      "suicide_attempt": 0,
+      "suicide_death": 0
+    }
+  },
   "agreement": {
-    "path": "consensus784/results/pre_consensus_agreement.json",
+    "path": "tirs28/results/pre_consensus_agreement.json",
+    "scope": "November pre-consensus ratings only",
+    "procedure": "tirs28/data/pre_consensus_procedure_clarification.json",
     "agreeing_pre_consensus_ratings": 720,
     "paired_positions": 784,
     "cohen_kappa_nominal": 0.8650174054804397
   },
-  "joint_consensus": "consensus784/data/author_consensus.json",
+  "targeted_reextraction": {
+    "path": "tirs28/reextraction_15/comparison.json",
+    "provenance": "tirs28/reextraction_15/provenance.json",
+    "checked_positions": 15,
+    "matching_classifications": 15,
+    "by_component": {
+      "suicidal_ideation": 13,
+      "suicide_attempt": 2
+    },
+    "by_trial": {
+      "SURMOUNT-1": 3,
+      "SURMOUNT-2": 4,
+      "SURMOUNT-3": 4,
+      "SURMOUNT-J": 4
+    },
+    "by_returned_class": {
+      "complete_derived": 15
+    },
+    "position_arm_pairs": 44,
+    "matching_n_N_pairs": 44,
+    "previous_check_positions": 19,
+    "overlap_with_previous_check": [],
+    "reporting_totals_identical": true
+  },
+  "historical_joint_consensus": "consensus784/data/author_consensus.json",
+  "rule_and_source_updates": [
+    "tirs28/data/rule_ratification.json",
+    "tirs28/source_review/ratification/consensus.json",
+    "tirs28/source_review/step11_ratification/consensus.json"
+  ],
   "public_projection": "RELEASE_METADATA.json",
-  "release_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.1.0",
-  "direct_zip_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/download/v2.1.0/ESM_2.zip",
-  "previous_core28_status": "https://github.com/vmcabello/incretin-suicide-reporting-audit/blob/v2.0.0/CURRENT_STATUS_INDEX.json",
+  "release_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/tag/v2.2.0",
+  "direct_zip_url": "https://github.com/vmcabello/incretin-suicide-reporting-audit/releases/download/v2.2.0/ESM_2.zip",
+  "previous_status": "https://github.com/vmcabello/incretin-suicide-reporting-audit/blob/v2.1.0/CURRENT_STATUS_INDEX.json",
   "historical_status_index": "history/v1.6.1/CURRENT_STATUS_INDEX.json",
-  "historical_dataset": "Different 182/159-unit corpus preserved in historical modules and earlier tags.",
+  "historical_dataset": "The 182/159-unit corpus is a separate historical analysis.",
   "clinical_effect_analysis": false,
   "unknowns_are_not_clinical_zeros": true,
   "source_ratings_modified_by_publication": false,

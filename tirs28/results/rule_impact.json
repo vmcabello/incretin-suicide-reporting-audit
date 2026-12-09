@@ -1,0 +1,2576 @@
+{
+  "edition": "JPH28-20261208-SURMOUNT-CONSENSUS",
+  "baseline_esm2_sha256": "dac0437914199d854a42780ad5525642a696ac7fd7d183dafd770e530a3190fb",
+  "technical_decisions": 15,
+  "changes": [
+    {
+      "judgment_id": "CJ28-3ba9fc63df1eb6193927",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "operation": "Assign the single placebo ideation preferred term in EMA Table 65 to SURMOUNT-1 using its explicit statement of trial origin; the same table and FDA review support zero in each active arm.",
+      "reason": "Assign the single placebo ideation preferred term in EMA Table 65 to SURMOUNT-1 using its explicit statement of trial origin; the same table and FDA review support zero in each active arm. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g1"
+    },
+    {
+      "judgment_id": "CJ28-2abe948cefc9e41d92ea",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "operation": "Assign the single placebo ideation preferred term in EMA Table 65 to SURMOUNT-1 using its explicit statement of trial origin; the same table and FDA review support zero in each active arm.",
+      "reason": "Assign the single placebo ideation preferred term in EMA Table 65 to SURMOUNT-1 using its explicit statement of trial origin; the same table and FDA review support zero in each active arm. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g1"
+    },
+    {
+      "judgment_id": "CJ28-5394135b02ebc4e36588",
+      "trial": "SURMOUNT-1",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 1,
+          "N": 643
+        },
+        {
+          "arm": "5 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 636
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 630
+        }
+      ],
+      "operation": "Assign the single placebo ideation preferred term in EMA Table 65 to SURMOUNT-1 using its explicit statement of trial origin; the same table and FDA review support zero in each active arm.",
+      "reason": "Assign the single placebo ideation preferred term in EMA Table 65 to SURMOUNT-1 using its explicit statement of trial origin; the same table and FDA review support zero in each active arm. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g1"
+    },
+    {
+      "judgment_id": "CJ28-eec857031734e5ce2814",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "operation": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject.",
+      "reason": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g2"
+    },
+    {
+      "judgment_id": "CJ28-8bd6f4194eecafa56c0a",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 Milligrams (mg) Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "operation": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject.",
+      "reason": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g2"
+    },
+    {
+      "judgment_id": "CJ28-1d7b12e37c523fcb7b34",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "operation": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject.",
+      "reason": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g2"
+    },
+    {
+      "judgment_id": "CJ28-7288099409df463264ee",
+      "trial": "SURMOUNT-2",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 315
+        },
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 312
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 311
+        }
+      ],
+      "operation": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject.",
+      "reason": "Remove the identified SURMOUNT-1 placebo case from the one FDA placebo case in trials 1 and 2. FDA found only two active subjects with attempts, and the three distinct pooled active SMQ subjects in Wadden Table S4 separate those two from the ideation subject. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g2"
+    },
+    {
+      "judgment_id": "CJ28-545df6c7346744851a74",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_HISTORICAL_TREATED",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "operation": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups.",
+      "reason": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g3"
+    },
+    {
+      "judgment_id": "CJ28-bdfdd7f2d6f1160c48f1",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_ITT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "operation": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups.",
+      "reason": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g3"
+    },
+    {
+      "judgment_id": "CJ28-edfa489109624f761091",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "operation": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups.",
+      "reason": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g3"
+    },
+    {
+      "judgment_id": "CJ28-9854e7f79cd9d6ccc884",
+      "trial": "SURMOUNT-3",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 292
+        },
+        {
+          "arm": "Tirzepatide",
+          "n": 1,
+          "N": 287
+        }
+      ],
+      "operation": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups.",
+      "reason": "Subtract the two-trial counts of people (active 0, placebo 1) from the corresponding three-trial counts (active 1, placebo 1). Subtracting the two-trial safety denominators from the pooled denominators independently recovers the SURMOUNT-3 randomized-and-dosed groups. Counts concern the treatment-emergent suicidal ideation preferred term in the initial safety window.",
+      "window_qualification": "Initial randomized phase with applicable off-treatment safety observation. The source-specific treatment-emergent period includes the follow-up defined by the source. This estimate excludes the selective SURMOUNT-1 extension and provides no certificate of full endpoint surveillance after loss.",
+      "strict_qualification": "The registry disposition and protocol document losses or discontinued observation in this trial. The sources giving the preferred-term count do not establish ascertainment of ideation for everyone after loss of contact through the planned endpoint. Vital-status tracing cannot recover that history.",
+      "source_locator": "Wadden et al., Obesity 2026, doi:10.1002/oby.70122, Supplement 1 Table S4, PDF p. 9; FDA NDA 217806 clinical review, printed pp. 194–196 and safety pooling methods; EMA/539700/2023, pp. 143–144, Table 65 and accompanying attribution. See source_review/surmount3/ for the trial-specific source locators, denominators and window.",
+      "author_consensus_group": "g3"
+    },
+    {
+      "judgment_id": "CJ28-059b02fbc8ede6f09eea",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "reason": "The Japanese CTD reports no treatment-emergent events in the narrow suicide/self-injury query in the 225-person safety set. Ideation and attempt are enumerated preferred terms within that query. A trial-wide zero distributes to each of the three original arms in that set.",
+      "operation": "Use the zero within the named, all-severity query and the source-specific original-arm safety denominators.",
+      "window_qualification": "The registered safety and treatment-emergent targets cover 225 exposed participants at 17 sites. The 42 participants at the excluded site are outside both of these reference-specific positions.",
+      "source_locator": "PMDA Zepbound dossier, CTD 2.7.4, K100 PDF p. 222 (scope); K101 PDF pp. 102–103, section 2.7.4.4.2.5.1.1 and Table 37 (narrow query 20000037 and preferred terms).",
+      "author_consensus_group": "g4"
+    },
+    {
+      "judgment_id": "CJ28-289c0f5bf347b595dd8b",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_SAFETY_SOURCE",
+      "component": "suicide_attempt",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "reason": "The Japanese CTD reports no treatment-emergent events in the narrow suicide/self-injury query in the 225-person safety set. Ideation and attempt are enumerated preferred terms within that query. A trial-wide zero distributes to each of the three original arms in that set.",
+      "operation": "Use the zero within the named, all-severity query and the source-specific original-arm safety denominators.",
+      "window_qualification": "The registered safety and treatment-emergent targets cover 225 exposed participants at 17 sites. The 42 participants at the excluded site are outside both of these reference-specific positions.",
+      "source_locator": "PMDA Zepbound dossier, CTD 2.7.4, K100 PDF p. 222 (scope); K101 PDF pp. 102–103, section 2.7.4.4.2.5.1.1 and Table 37 (narrow query 20000037 and preferred terms).",
+      "author_consensus_group": "g4"
+    },
+    {
+      "judgment_id": "CJ28-3e79a5cce5b6d1680270",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicidal_ideation",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "reason": "The Japanese CTD reports no treatment-emergent events in the narrow suicide/self-injury query in the 225-person safety set. Ideation and attempt are enumerated preferred terms within that query. A trial-wide zero distributes to each of the three original arms in that set.",
+      "operation": "Use the zero within the named, all-severity query and the source-specific original-arm safety denominators.",
+      "window_qualification": "The registered safety and treatment-emergent targets cover 225 exposed participants at 17 sites. The 42 participants at the excluded site are outside both of these reference-specific positions.",
+      "source_locator": "PMDA Zepbound dossier, CTD 2.7.4, K100 PDF p. 222 (scope); K101 PDF pp. 102–103, section 2.7.4.4.2.5.1.1 and Table 37 (narrow query 20000037 and preferred terms).",
+      "author_consensus_group": "g4"
+    },
+    {
+      "judgment_id": "CJ28-8f5a7bfbbe302458f7b1",
+      "trial": "SURMOUNT-J",
+      "reference_id": "REF_ON_TREATMENT",
+      "component": "suicide_attempt",
+      "before": "unknown",
+      "after": "complete_derived",
+      "arm_facts": [
+        {
+          "arm": "10 mg Tirzepatide",
+          "n": 0,
+          "N": 73
+        },
+        {
+          "arm": "15 mg Tirzepatide",
+          "n": 0,
+          "N": 77
+        },
+        {
+          "arm": "Placebo",
+          "n": 0,
+          "N": 75
+        }
+      ],
+      "reason": "The Japanese CTD reports no treatment-emergent events in the narrow suicide/self-injury query in the 225-person safety set. Ideation and attempt are enumerated preferred terms within that query. A trial-wide zero distributes to each of the three original arms in that set.",
+      "operation": "Use the zero within the named, all-severity query and the source-specific original-arm safety denominators.",
+      "window_qualification": "The registered safety and treatment-emergent targets cover 225 exposed participants at 17 sites. The 42 participants at the excluded site are outside both of these reference-specific positions.",
+      "source_locator": "PMDA Zepbound dossier, CTD 2.7.4, K100 PDF p. 222 (scope); K101 PDF pp. 102–103, section 2.7.4.4.2.5.1.1 and Table 37 (narrow query 20000037 and preferred terms).",
+      "author_consensus_group": "g4"
+    }
+  ],
+  "all_position_totals": {
+    "complete_derived": 241,
+    "unknown": 406,
+    "not_applicable": 224,
+    "bounded_not_complete": 129,
+    "complete_direct": 8
+  },
+  "changed_aggregate_rows": [
+    {
+      "table": "primary_modality_tables",
+      "key": [
+        "FULL28",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "primary_modality_tables",
+      "key": [
+        "FULL28",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 4,
+        "bounded_not_complete": 0,
+        "unknown": 23,
+        "N": 28
+      },
+      "after": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 20,
+        "N": 28
+      }
+    },
+    {
+      "table": "primary_modality_tables",
+      "key": [
+        "FULL28",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 15,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 14,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 28
+      }
+    },
+    {
+      "table": "primary_modality_tables",
+      "key": [
+        "FULL28",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "primary_modality_tables",
+      "key": [
+        "FULL28",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "primary_modality_tables",
+      "key": [
+        "FULL28",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "secondary_union_tables",
+      "key": [
+        "FULL28",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "secondary_union_tables",
+      "key": [
+        "FULL28",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 4,
+        "bounded_not_complete": 0,
+        "unknown": 23,
+        "N": 28
+      },
+      "after": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 20,
+        "N": 28
+      }
+    },
+    {
+      "table": "secondary_union_tables",
+      "key": [
+        "FULL28",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 15,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 14,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 28
+      }
+    },
+    {
+      "table": "secondary_union_tables",
+      "key": [
+        "FULL28",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "secondary_union_tables",
+      "key": [
+        "FULL28",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "secondary_union_tables",
+      "key": [
+        "FULL28",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 4,
+        "bounded_not_complete": 0,
+        "unknown": 23,
+        "N": 28
+      },
+      "after": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 20,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 15,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 14,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 4,
+        "bounded_not_complete": 0,
+        "unknown": 23,
+        "N": 28
+      },
+      "after": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 20,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 15,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 14,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "NO_MORTALITY_MODALITY",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 28
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 28
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 24
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 4,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 20,
+        "N": 24
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 18,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 24
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 24
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 24
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 4,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 20,
+        "N": 24
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 18,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 24
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 24
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "WITHOUT_FOUR_MEMBERSHIP_AMENDMENTS",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 11,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 24
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 24
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 2,
+        "bounded_not_complete": 0,
+        "unknown": 19,
+        "N": 22
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      },
+      "after": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 2,
+        "bounded_not_complete": 0,
+        "unknown": 19,
+        "N": 22
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      },
+      "after": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 12,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 6,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 16,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_SCALE",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 22
+      },
+      "after": {
+        "complete": 9,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 22
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 5,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 2,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 2,
+        "bounded_not_complete": 0,
+        "unknown": 11,
+        "N": 13
+      },
+      "after": {
+        "complete": 5,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 8,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 5,
+        "N": 13
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 3,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 5,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 3,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 5,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 2,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 2,
+        "bounded_not_complete": 0,
+        "unknown": 11,
+        "N": 13
+      },
+      "after": {
+        "complete": 5,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 8,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 5,
+        "N": 13
+      },
+      "after": {
+        "complete": 12,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 3,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 8,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 8,
+        "bounded_not_complete": 0,
+        "unknown": 5,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "LEAVE_OUT_STEP",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 10,
+        "bounded_not_complete": 0,
+        "unknown": 3,
+        "N": 13
+      },
+      "after": {
+        "complete": 11,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 13
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 0,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 0,
+        "bounded_not_complete": 0,
+        "unknown": 7,
+        "N": 7
+      },
+      "after": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      },
+      "after": {
+        "complete": 7,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 0,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 0,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 0,
+        "bounded_not_complete": 0,
+        "unknown": 7,
+        "N": 7
+      },
+      "after": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      },
+      "after": {
+        "complete": 7,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 0,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 3,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 3,
+        "bounded_not_complete": 0,
+        "unknown": 4,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "PROGRAM_SURMOUNT",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 5,
+        "bounded_not_complete": 0,
+        "unknown": 2,
+        "N": 7
+      },
+      "after": {
+        "complete": 6,
+        "complete_direct_supported": 0,
+        "complete_requires_derivation": 6,
+        "bounded_not_complete": 0,
+        "unknown": 1,
+        "N": 7
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_ITT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 4,
+        "bounded_not_complete": 0,
+        "unknown": 22,
+        "N": 27
+      },
+      "after": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 19,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 27
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "adverse_event_reports"
+      ],
+      "before": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_HISTORICAL_TREATED",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_ITT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 5,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 4,
+        "bounded_not_complete": 0,
+        "unknown": 22,
+        "N": 27
+      },
+      "after": {
+        "complete": 8,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 7,
+        "bounded_not_complete": 0,
+        "unknown": 19,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_ON_TREATMENT",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 27
+      },
+      "after": {
+        "complete": 14,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 13,
+        "bounded_not_complete": 0,
+        "unknown": 13,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_ON_TREATMENT",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_SAFETY_SOURCE",
+        "suicidal_ideation",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 10,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 9,
+        "bounded_not_complete": 0,
+        "unknown": 17,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    },
+    {
+      "table": "sensitivity_tables",
+      "key": [
+        "REGISTRY27_ALL_POPULATIONS",
+        "REF_SAFETY_SOURCE",
+        "suicide_attempt",
+        "secondary_any_modality"
+      ],
+      "before": {
+        "complete": 12,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 11,
+        "bounded_not_complete": 0,
+        "unknown": 15,
+        "N": 27
+      },
+      "after": {
+        "complete": 13,
+        "complete_direct_supported": 1,
+        "complete_requires_derivation": 12,
+        "bounded_not_complete": 0,
+        "unknown": 14,
+        "N": 27
+      }
+    }
+  ],
+  "approval": "Both authors ratified all 15 proposed reclassifications and confirmed the separate main-window decision.",
+  "consensus_path": "source_review/ratification/consensus.json",
+  "blinded_consensus_sha256": "2fc15bdf90c7d071a00dbef8b98dcec17892ae35e227fb0f9796b037a572bf3f",
+  "approval_scope": "Four trial groups (15 source classifications) and one decision on the SURMOUNT-1 safety window."
+}
